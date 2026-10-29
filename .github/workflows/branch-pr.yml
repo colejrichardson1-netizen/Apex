@@ -1,0 +1,25 @@
+name: Open pull request for team branch
+on:
+  push:
+    branches-ignore:
+      - main
+      - 'dependabot/**'
+permissions:
+  contents: read
+  pull-requests: write
+jobs:
+  open-pr:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Create pull request if one is not already open
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          HEAD_BRANCH: ${{ github.ref_name }}
+        run: |
+          count=$(gh pr list --head "$HEAD_BRANCH" --base main --state open --json number --jq 'length')
+          if [ "$count" = "0" ]; then
+            gh pr create --head "$HEAD_BRANCH" --base main \
+              --title "Update: $HEAD_BRANCH" \
+              --body "Opened automatically for team review. Please resolve any conflicts and wait for passing checks."
+          fi
