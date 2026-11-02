@@ -1,0 +1,100 @@
+name: Import uploaded Apex source ZIP
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'Apex_Team_GitHub_Ready.zip'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: apex-source-import
+  cancel-in-progress: false
+
+jobs:
+  import-source:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out existing private repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+
+      - name: Verify and import missing source files
+        run: |
+          python3 <<'PY'
+          from pathlib import Path, PurePosixPath
+          from zipfile import ZipFile
+          import hashlib
+          import stat
+
+          archive = Path("Apex_Team_GitHub_Ready.zip")
+          if not archive.is_file():
+              raise SystemExit("Upload the file Apex_Team_GitHub_Ready.zip at the repository root to start this import.")
+
+          expected_sha = "8405b73eaf894b822b8743b3360b041f3c945d48ae67565c9f90cb525a26cf62"
+          actual_sha = hashlib.sha256(archive.read_bytes()).hexdigest()
+          if actual_sha != expected_sha:
+              raise SystemExit(
+                  "The uploaded ZIP is not the verified Apex team source package. "
+                  "Expected SHA256 " + expected_sha + "; got " + actual_sha
+              )
+
+          required = {
+              "app/page.tsx", "app/core.js", "app/api/ask/route.ts",
+              "scripts/run-framework.mjs", "scripts/vite/sites-vite-plugin.ts",
+              ".openai/hosting.json", "components/ui/sidebar.tsx", "db/schema.ts",
+              "worker/index.ts",
+          }
+          created = []
+          preserved = []
+          with ZipFile(archive) as zipped:
+              if zipped.testzip():
+                  raise SystemExit("ZIP integrity test failed.")
+              names = {i.filename for i in zipped.infolist() if not i.is_dir()}
+              if not required.issubset(names) or len(names) != 126:
+                  raise SystemExit("ZIP does not contain the expected 126-file Apex source snapshot.")
+              for item in zipped.infolist():
+                  if item.is_dir():
+                      continue
+                  rel = PurePosixPath(item.filename)
+                  if (
+                      rel.is_absolute() or
+                      ".." in rel.parts or
+                      ".git" in rel.parts or
+                      "\\" in item.filename or
+                      item.filename.startswith("/")
+                  ):
+                      raise SystemExit("Unsafe path in source ZIP: " + item.filename)
+                  mode = (item.external_attr >> 16) & 0o170000
+                  if mode == stat.S_IFLNK:
+                      raise SystemExit("Symlink not allowed in source ZIP: " + item.filename)
+                  dest = Path(*rel.parts)
+                  contents = zipped.read(item)
+                  if dest.exists():
+                      preserved.append(item.filename)
+                      continue  # Existing tracked files are never overwritten.
+                  dest.parent.mkdir(parents=True, exist_ok=True)
+                  dest.write_bytes(contents)
+                  created.append(item.filename)
+
+          archive.unlink()  # Avoid leaving a redundant archive in the codebase.
+          print("Imported", len(created), "missing files.")
+          print("Preserved", len(preserved), "previously existing files.")
+          print("New files:", ", ".join(created))
+          PY
+
+      - name: Commit imported files to main
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+          else
+            git commit -m "Import Apex application source from verified ZIP"
+            git push origin HEAD:main
+          fi
