@@ -10,7 +10,7 @@ function pct(n:number,d:number){return d?(100*n/d).toFixed(1):'0.0'}
 function Badge({children,tone=''}:{children:React.ReactNode,tone?:string}){return <span className={'badge '+tone}>{children}</span>}
 function Progress({n,d}:{n:number,d:number}){return <div className="progress" aria-label={`${n} of ${d} complete`}><i style={{width:pct(n,d)+'%'}}/></div>}
 export default function Home(){
- const [state,setState]=useState<any>(makeSeed);const [ready,setReady]=useState(false);const [page,setPage]=useState(0);const [filters,setFilters]=useState({cohort:'',practice:'',stage:'',days:'7'});
+ const [state,setState]=useState<any>(makeSeed);const [,setReady]=useState(false);const [page,setPage]=useState(0);const [filters,setFilters]=useState({cohort:'',practice:'',stage:'',days:'7'});
  const [search,setSearch]=useState('');const [milestone,setMilestone]=useState('');const [supportOnly,setSupportOnly]=useState(false);const [sort,setSort]=useState('name');const [expanded,setExpanded]=useState('');
  const [modal,setModal]=useState<any>(null);const [status,setStatus]=useState<any>({configured:false,model:null});const [mode,setMode]=useState('preview');const [question,setQuestion]=useState('');const [hireContext,setHireContext]=useState<string|null>(null);const questionInput=useRef<HTMLTextAreaElement>(null);const [chat,setChat]=useState<any[]>([]);const [busy,setBusy]=useState(false);const [error,setError]=useState('');const [notice,setNotice]=useState('');
  useEffect(()=>{try{const raw=window.localStorage.getItem(STORAGE);if(raw){const x=JSON.parse(raw);if(x.hires?.length&&x.issues&&x.questions)setState(x)}}catch{}setReady(true);fetch('/api/status').then(r=>r.json()).then(setStatus).catch(()=>{});},[]);
