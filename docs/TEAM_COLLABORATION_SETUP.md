@@ -1,26 +1,29 @@
-# Apex team collaboration
+# Apex — owner-maintained code snapshots
 
-**Status:** The existing Apex application source is fully imported into this private repository. The live ChatGPT Site is a separate deployment; pushing GitHub commits does not publish the app.
+**Purpose:** This private GitHub repository is a reference and backup of the latest **synchronized** Apex Onboard source, so teammates can inspect shared interfaces and implementation details while building their own vertical slices. Each teammate can develop separately; they do **not** have to code in this repository.
 
-## How everyone works together
-1. Each teammate uses their own GitHub account and receives access to this repository.
-2. Start from the latest `main` and create a separate feature branch, such as `alex/filter-controls`.
-3. Work on that branch and push commits. The GitHub Actions workflow opens a pull request automatically after there is at least one new commit.
-4. The `checks` workflow installs dependencies, runs TypeScript validation and ESLint. Wait for a green result.
-5. Have another teammate review the changes, resolve any conflicts, and merge the PR. Pull-request creation is automatic; approvals and merges are intentionally not unattended.
-6. Sync the latest `main` before starting the next feature.
+**Important:** The latest commit in GitHub is not automatically the latest change made to the hosted ChatGPT Site. GitHub and Sites have separate source/version workflows. Snapshot freshness must be verified after each coding session.
 
-## Important protection limitation
-GitHub reports that this account is on GitHub Free. **Branch rules requiring PRs and checks are not enforced for this private repository on its current plan.** Keep the repository private. To guarantee that teammates cannot bypass the PR workflow by pushing directly to `main`, upgrade to a supported paid GitHub plan and configure an enforced rule requiring pull requests, one approving review, the passing `checks` job, and blocking force pushes/deletions. Until then, everyone must voluntarily follow the branch-first workflow.
+## At the end of each Apex coding session
+1. Finish and save the code changes in the environment where coding actually occurred.
+2. Say **"Sync Apex to GitHub now; verify source, push the final changes, and report the commit."** in that coding session. If working with an agent that can access both the final source and GitHub, it can do this for you.
+3. The agent should copy only actual changed application files, never secrets, onto a branch/commit, check for conflicts, run TypeScript and lint checks, and integrate verified changes into `main`.
+4. Confirm a GitHub commit SHA and a passing Actions run, or explicitly record any failed/blocked sync.
+5. Share the `main` commit link with teammates when they need a reference. A change is **not** synchronized merely because a ChatGPT session ended.
 
-## Access and deployment
-- Repository owner: `colejrichardson1-netizen`.
-- Invite teammates individually through GitHub repository Settings → Collaborators. Do not share account credentials or personal access tokens.
-- Designate one teammate as deployment owner; do not automatically deploy GitHub branches to the existing Site.
-- Preserve `.openai/hosting.json` for the existing Site connection.
-- Keep Hugging Face credentials, encryption keys, owner email settings, and `.env` secrets outside source control.
-- Demo records are stored in each user's browser localStorage. Shared GitHub source does not make demo records shared.
-- Verify the live Hugging Face configuration and class acceptance tests separately from code lint/type checks.
+The session-end handoff is also in `AGENTS.md` for repository-aware coding agents.
 
-## Check runs
-See the repository's **Actions** tab to review the `Apex source checks` workflow. A successful run validates TypeScript and ESLint, not the deployed app or all runtime behavior.
+## GitHub access for teammates
+This repository currently belongs to a **personal GitHub account** (`colejrichardson1-netizen`) and is **private**. GitHub does not permit read-only individual collaborators on a private personal repository: collaborator invitations include write access. If code must be visible without edit permission, consider a **private organization-owned repository with Read roles** or sharing curated source snapshots through a restricted shared folder instead. Do not make Apex public without an explicit team decision.
+
+## Existing automation
+- The `Apex source checks` workflow runs TypeScript and ESLint checks on commits/PRs.
+- The auto-pull-request workflow remains available if a coding agent pushes an owner-managed feature branch. Teammates do not need to use it.
+- Pushes to this GitHub repository **do not deploy** the existing ChatGPT Site.
+- Do not automatically merge failed checks or force-push unrelated changes.
+
+## Secrets and demo boundaries
+Preserve `.openai/hosting.json` for Site linkage, but do not commit `HF_TOKEN`, `HF_SECRET_KEY`, local `.env` credentials, or other sensitive configuration. Demo records currently use browser-local `localStorage`; source snapshots do not synchronize demo record edits.
+
+## Viewing the latest reference
+Open the `main` branch and its commit history. Check the last commit time and the session-end sync report before assuming it matches the newest Site edits.
