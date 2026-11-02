@@ -1,24 +1,26 @@
 # Apex team collaboration
 
-****Current installation status:** The complete Apex source has been imported into this private repository. Use `main` as the existing application's shared starting point.nd contains workflow configuration, but the complete Apex application source has not been imported. First import all files from `Apex_Team_GitHub_Ready.zip` at the repository root, preserving hidden directories, before treating it as runnable.
+**Status:** The existing Apex application source is fully imported into this private repository. The live ChatGPT Site is a separate deployment; pushing GitHub commits does not publish the app.
 
-## Daily development
-1. Start from the latest `main`; each teammate creates their own feature branch.
-2. Make code changes and push the feature branch.
-3. GitHub Actions attempts to create a pull request automatically. Changes on that branch update the same PR.
-4. TypeScript and lint checks run in CI. GitHub will not merge incompatible text changes automatically.
-5. After review and passing checks, an authorized teammate merges the PR and synchronizes the newest `main`.
+## How everyone works together
+1. Each teammate uses their own GitHub account and receives access to this repository.
+2. Start from the latest `main` and create a separate feature branch, such as `alex/filter-controls`.
+3. Work on that branch and push commits. The GitHub Actions workflow opens a pull request automatically after there is at least one new commit.
+4. The `checks` workflow installs dependencies, runs TypeScript validation and ESLint. Wait for a green result.
+5. Have another teammate review the changes, resolve any conflicts, and merge the PR. Pull-request creation is automatic; approvals and merges are intentionally not unattended.
+6. Sync the latest `main` before starting the next feature.
 
-## GitHub owner setup
-- In Settings > Actions > General, allow Actions to create pull requests. The workflow uses only the repository token.
-- GitHub Free does **not enforce** private repository branch protection rules on this account. Upgrade to a supported paid plan before claiming `main` is protected; then require pull requests, one approval, the `checks` status, and block force pushes/deletions.n`, require pull requests and successful `checks` CI, and block force pushes and deletions. Confirm that these rules are **active and enforced** on the private repository; plan limits may apply.
-- Keep unattended automatic merging off initially. Optional GitHub auto-merge can execute once approvals and checks pass, but a reviewer must still approve and conflicts still need resolution.
-- Invite teammates individually as collaborators. Do not share one GitHub password or token.
-- Designate a single deployment owner. GitHub changes do not automatically change the hosted Apex Site.
+## Important protection limitation
+GitHub reports that this account is on GitHub Free. **Branch rules requiring PRs and checks are not enforced for this private repository on its current plan.** Keep the repository private. To guarantee that teammates cannot bypass the PR workflow by pushing directly to `main`, upgrade to a supported paid GitHub plan and configure an enforced rule requiring pull requests, one approving review, the passing `checks` job, and blocking force pushes/deletions. Until then, everyone must voluntarily follow the branch-first workflow.
 
-## App-specific safeguards
-- Preserve `.openai/hosting.json`, which connects source to the existing Site.
-- Never commit actual `HF_TOKEN`, `HF_SECRET_KEY`, `SITE_OWNER_EMAIL`, private keys, or local `.env` files.
-- Demo records live in per-browser localStorage; repository sharing alone does not synchronize them.
-- Keep the seeded demonstration date fixed until the team intentionally decides to change it.
-- Verify model configuration, acceptance tests, and the existing Site deployment path before publishing.
+## Access and deployment
+- Repository owner: `colejrichardson1-netizen`.
+- Invite teammates individually through GitHub repository Settings → Collaborators. Do not share account credentials or personal access tokens.
+- Designate one teammate as deployment owner; do not automatically deploy GitHub branches to the existing Site.
+- Preserve `.openai/hosting.json` for the existing Site connection.
+- Keep Hugging Face credentials, encryption keys, owner email settings, and `.env` secrets outside source control.
+- Demo records are stored in each user's browser localStorage. Shared GitHub source does not make demo records shared.
+- Verify the live Hugging Face configuration and class acceptance tests separately from code lint/type checks.
+
+## Check runs
+See the repository's **Actions** tab to review the `Apex source checks` workflow. A successful run validates TypeScript and ESLint, not the deployed app or all runtime behavior.
