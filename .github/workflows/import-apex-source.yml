@@ -4,7 +4,8 @@ on:
   push:
     branches: [main]
     paths:
-      - 'Apex_Team_GitHub_Ready.zip'
+      - 'Apex_Team_GitHub_Ready*.zip'
+      - '.github/workflows/import-apex-source.yml'
   workflow_dispatch:
 
 permissions:
@@ -31,9 +32,9 @@ jobs:
           import hashlib
           import stat
 
-          archive = Path("Apex_Team_GitHub_Ready.zip")
+          archive = Path("Apex_Team_GitHub_Ready (2).zip")
           if not archive.is_file():
-              raise SystemExit("Upload the file Apex_Team_GitHub_Ready.zip at the repository root to start this import.")
+              raise SystemExit("The uploaded Apex_Team_GitHub_Ready (2).zip file is missing from the repository root.")
 
           expected_sha = "8405b73eaf894b822b8743b3360b041f3c945d48ae67565c9f90cb525a26cf62"
           actual_sha = hashlib.sha256(archive.read_bytes()).hexdigest()
