@@ -2,6 +2,12 @@
 
 Reconstruction of the public Base44 prototype, scoped to Daniel Rodriguez, Manager of Talent Development. Source app inspected October 21, 2026. This is an independent implementation, not an export of Base44 code or data.
 
+## How this repository is used
+
+**GitHub is an owner-maintained reference snapshot**, not the place where every teammate must build a vertical slice. After an Apex coding session, request **"Sync Apex to GitHub now"** in the session that has the updated source. Verify that the final code is committed to `main` and checks pass. Ending a chat or updating the live Site does **not** automatically update this repository.
+
+See [session-end instructions](AGENTS.md) and [reference/sync guide](docs/TEAM_COLLABORATION_SETUP.md). The private personal repository cannot grant read-only collaborator access; use a team organization with Read permissions or a restricted shared copy for read-only access.
+
 ## Included
 
 Overview with calculated cohort progress, filters, individual milestone records, local status/context edits, issue evidence, follow-up actions, CSV export, knowledge sources, and Ask Apex with retrieved evidence. Browser-local records persist across reloads. There is no shared database and no employee-facing workspace. Nothing sends messages or updates HR systems.
