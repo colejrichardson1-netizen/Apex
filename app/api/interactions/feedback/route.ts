@@ -1,0 +1,4 @@
+import {logConfig,logIdentity,jsonLog} from '../../../interaction-server';
+import {setFeedback} from '../../../interaction-store.js';
+export async function POST(request:Request){if(request.headers.get('origin')!==new URL(request.url).origin)return jsonLog({error:'Same-origin requests only.'},403);
+ try{const raw=await request.text();if(raw.length>2000)return jsonLog({error:'Feedback too large.'},413);const body=JSON.parse(raw);if(typeof body.interactionId!=='string')return jsonLog({error:'Interaction ID required.'},400);const identity=await logIdentity(request);const ok=await setFeedback(logConfig().DB,body.interactionId,identity.actorId,body);return jsonLog(ok?{ok:true,notice:'Feedback is a review signal, not proof of correctness.'}:{error:'Interaction not found.'},ok?200:404,identity.cookie);}catch{return jsonLog({error:'Feedback was invalid or could not be saved.'},400);}}

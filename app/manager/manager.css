@@ -1,0 +1,65 @@
+.manager {
+/* Manager-only additions. globals.css is Daniel's stylesheet, unchanged.
+   Use only the spec palette: #202321 #777d78 #e4e7e2 #f8f9f6 #53684e #edf2e8 #916b38 #f7f0e5 #293529 (and #fff). */
+.date-choices{display:grid;gap:8px;margin:15px 0 6px}
+.date-choices .checkbox{border:1px solid #e4e7e2;border-radius:5px;padding:11px 13px;font-size:12px;color:#202321}
+.date-choices .checkbox:has(input:checked){border-color:#53684e;background:#edf2e8}
+.warn-text{color:#916b38}
+.grow{flex:1;min-width:0}
+.queue-row .reason{line-height:1.5;margin-top:3px}
+.queue-row .row strong{margin-bottom:0}
+.queue-actions{margin-top:10px}
+.stack-panel{margin-bottom:20px}
+.question-group>div{display:flex;flex-direction:column}
+tr.clickable{cursor:pointer}
+td.wrap-cell{white-space:normal;min-width:220px;max-width:340px;line-height:1.5}
+td.wrap-cell.narrow{min-width:170px}
+.nowrap{flex-wrap:nowrap}
+.flag-banner p{margin:4px 0 0;line-height:1.5}
+.flag-banner strong{font-size:11px}
+.step-strip{gap:6px;margin-top:2px}
+.milestone>p.warn-text{margin:8px 0 0}
+.back-link{margin-bottom:14px}
+.talking-points{font-size:12px;line-height:1.8;padding-left:20px;margin:0 0 18px}
+.activity .row{gap:7px}
+.text-button.inline{font-size:inherit;padding:0}
+.legend{display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding:14px 20px;border-bottom:1px solid #e4e7e2}
+.ms{display:inline-flex;align-items:center;gap:3px;font-size:9px;line-height:1.4;padding:2px 5px;border-radius:3px;border:1px solid #e4e7e2;background:#fff;color:#777d78;white-space:nowrap}
+.ms.success{background:#edf2e8;border-color:#edf2e8;color:#53684e}
+.ms.attention{background:#f7f0e5;border-color:#f7f0e5;color:#916b38}
+.matrix td{vertical-align:top}
+.matrix-title{display:block;font-weight:500;white-space:normal;min-width:170px}
+.matrix-cell{display:flex;flex-direction:column;gap:7px;width:100%;padding:4px;border-radius:5px}
+.matrix-cell:hover{background:#edf2e8}
+.mini-steps{display:flex;gap:3px}
+.module-icon{background:#edf2e8;color:#53684e}
+.queue-row .grow>.small:not(.muted){display:block;margin-top:4px;color:#202321}
+.library-tools{padding:0;margin-bottom:20px}
+.library-tools .standalone{margin-bottom:0;flex:1}
+/* Ask Apex pop-up: round #293529 button bottom-right, compact panel about 380x520; full width at 750px and below. */
+.fab{position:fixed;right:22px;bottom:22px;z-index:60;width:52px;height:52px;border-radius:50%;background:#293529;color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 18px #20232140}
+.fab:hover{background:#53684e}
+.popup{position:fixed;right:22px;bottom:86px;z-index:60;width:380px;height:520px;max-height:calc(100vh - 110px);background:#fff;border:1px solid #e4e7e2;border-radius:8px;box-shadow:0 12px 50px #20232133;display:flex;flex-direction:column;overflow:hidden}
+.popup-head{display:flex;align-items:center;gap:10px;padding:12px 14px;border-bottom:1px solid #e4e7e2;font-size:12px}
+.popup-head .text-button{font-size:10px}
+.popup-body{flex:1;overflow:auto;padding:12px}
+.assistant.compact .assistant-toolbar{margin-bottom:10px}
+.assistant.compact .segmented button{padding:5px 9px;font-size:10px}
+.assistant.compact .chat-panel{min-height:0}
+.assistant.compact .chat-empty{padding:18px 6px 14px}
+.assistant.compact .chat-empty h2{font-size:16px}
+.assistant.compact .assistant-mark{width:40px;height:40px;margin-bottom:12px}
+.assistant.compact .suggestions{grid-template-columns:1fr;gap:6px;margin-bottom:12px}
+.assistant.compact .suggestions button{padding:9px 10px}
+.assistant.compact .chat-history{padding:10px;max-height:none}
+.assistant.compact .answer{padding:10px;font-size:11px}
+.assistant.compact .user-message{font-size:11px;max-width:90%}
+.assistant.compact .composer{padding:10px 12px}
+.assistant.compact .composer textarea{min-height:44px}
+.assistant.compact .chat-footer .small{font-size:8px;max-width:60%}
+.assistant .error-text{white-space:normal}
+main{padding-bottom:64px}
+@media(max-width:750px){.popup{left:0;right:0;bottom:0;width:100%;height:min(520px,calc(100vh - 70px));max-height:none;border-radius:8px 8px 0 0}.fab{right:16px;bottom:16px;width:48px;height:48px}.popup~.fab{bottom:auto;top:12px;right:12px;width:36px;height:36px}}
+main>footer{padding-right:66px}
+
+}

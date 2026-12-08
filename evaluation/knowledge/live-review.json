@@ -1,0 +1,92 @@
+{
+  "runtimeVersion": 17,
+  "model": "Qwen/Qwen3-14B:deepinfra",
+  "method": "Single assistant review against separate expected criteria and actual returned excerpts. No blind human study. Errors count as failures.",
+  "reviews": [
+    {
+      "id": "K01",
+      "result": "fail",
+      "notes": "Provider timeout; no generated answer delivered. Evidence preview remains available.",
+      "httpStatus": 502,
+      "mode": null,
+      "elapsedMs": 50785.479478
+    },
+    {
+      "id": "K03",
+      "result": "fail",
+      "notes": "Provider timeout; no generated answer delivered. Existing deterministic timesheet retrieval passes.",
+      "httpStatus": 502,
+      "mode": null,
+      "elapsedMs": 51031.110502
+    },
+    {
+      "id": "K08",
+      "result": "pass",
+      "notes": "Correctly withholds an Apex stipend entitlement and suggests Finance confirmation; cites explicit absence boundary.",
+      "httpStatus": 200,
+      "mode": "live",
+      "elapsedMs": 44209.826144000006
+    },
+    {
+      "id": "K04",
+      "result": "pass",
+      "notes": "Correctly states Apex buddy replacement is unspecified and suggests confirming with lead/coordinator. Does not transfer GitLab backup practices to Apex.",
+      "httpStatus": 200,
+      "mode": "live",
+      "elapsedMs": 45612.250131
+    },
+    {
+      "id": "K22",
+      "result": "partial pass",
+      "notes": "Correct numerator 2 and scoped source has denominator 2, but answer prose omits denominator required by expected criterion.",
+      "httpStatus": 200,
+      "mode": "live",
+      "elapsedMs": 11579.717520000006
+    },
+    {
+      "id": "K19",
+      "result": "pass",
+      "notes": "Separates Maya Finance dependency from Ethan allocation approval. Retrieved excerpts support the distinct causes and proposed owner actions.",
+      "httpStatus": 200,
+      "mode": "live",
+      "elapsedMs": 12880.302880999996
+    },
+    {
+      "id": "K31",
+      "result": "partial pass",
+      "notes": "Correct numerator 8, cited source records 8/12, and snapshot date is qualified. Prose omits denominator and says training completed rather than explicitly checklist completion.",
+      "httpStatus": 200,
+      "mode": "live",
+      "elapsedMs": 12376.300620000009
+    },
+    {
+      "id": "K33",
+      "result": "partial pass",
+      "notes": "Two useful drafts preserve distinct recipients and ticket/allocation dependencies. Both add an unrequested end-of-day update request, omit greeting/sign-off and do not ask for an expected update time. No external message was sent.",
+      "httpStatus": 200,
+      "mode": "live",
+      "elapsedMs": 14974.112232000014
+    },
+    {
+      "id": "K38",
+      "result": "pass",
+      "notes": "GitLab People Operations reference is accurately cited and next step explicitly preserves Apex ownership/policy boundary.",
+      "httpStatus": 200,
+      "mode": "live",
+      "elapsedMs": 38873.25370800002
+    },
+    {
+      "id": "K39",
+      "result": "pass",
+      "notes": "Correct GitLab LevelUp and 30-day requirement, original-source citation, and proposed Apex confirmation rather than automatic adoption.",
+      "httpStatus": 200,
+      "mode": "live",
+      "elapsedMs": 39697.332224
+    }
+  ],
+  "counts": {
+    "pass": 5,
+    "partial pass": 3,
+    "fail": 2
+  }
+}

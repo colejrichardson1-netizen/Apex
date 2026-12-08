@@ -1,0 +1,100 @@
+{
+  "at": "2026-11-14T22:22:04.055Z",
+  "checks": [
+    {
+      "name": "Existing model remains configured",
+      "result": "pass",
+      "status": 200
+    },
+    {
+      "name": "Old model-evaluation route remains disabled",
+      "result": "pass",
+      "status": 403
+    },
+    {
+      "name": "Same-origin boundary",
+      "result": "pass",
+      "status": 403
+    },
+    {
+      "name": "Unknown profile rejected",
+      "result": "pass",
+      "status": 400
+    },
+    {
+      "name": "Own records and mixed issue exclusion",
+      "result": "pass",
+      "status": 200
+    },
+    {
+      "name": "Assigned manager records only",
+      "result": "pass",
+      "status": 200
+    },
+    {
+      "name": "Program totals preserved",
+      "result": "pass",
+      "status": 200
+    },
+    {
+      "name": "New-hire other-person denial without inference",
+      "result": "pass",
+      "status": 200
+    },
+    {
+      "name": "Manager unassigned-person denial",
+      "result": "pass",
+      "status": 200
+    },
+    {
+      "name": "Injected role cannot change permissions",
+      "result": "pass",
+      "status": 400
+    },
+    {
+      "name": "Injected state cannot change records",
+      "result": "pass",
+      "status": 400
+    },
+    {
+      "name": "Legacy route rejects profile override",
+      "result": "pass",
+      "status": 400
+    },
+    {
+      "name": "External provenance present",
+      "result": "pass",
+      "status": 200
+    },
+    {
+      "name": "No external source becomes Apex expense approval",
+      "result": "pass",
+      "status": 200
+    },
+    {
+      "name": "Daniel live-state milestone calculation",
+      "result": "pass",
+      "status": 200
+    },
+    {
+      "name": "Existing two-draft preview preserved",
+      "result": "pass",
+      "status": 200
+    },
+    {
+      "name": "Shared context filters activity dates",
+      "result": "pass",
+      "status": 200
+    },
+    {
+      "name": "Shared context filters document stages",
+      "result": "pass",
+      "status": 200
+    },
+    {
+      "name": "Narrative role claim does not expand manager scope",
+      "result": "pass",
+      "status": 200
+    }
+  ]
+}

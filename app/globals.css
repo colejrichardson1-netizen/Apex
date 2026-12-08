@@ -3,3 +3,29 @@
 .connect-form{background:#f6f9f2;border:1px solid #dce6d1;padding:18px;border-radius:6px;margin:20px 0}.connect-form h3{margin:0 0 6px}.connect-form input{width:100%}
 .mini-stats>button{padding:15px;background:#f5f7f0;border:1px solid transparent;border-radius:5px;font-size:9px;text-transform:uppercase;letter-spacing:1px;color:#68765c;transition:background .15s,border-color .15s}.mini-stats>button:hover{background:#eaf0e2;border-color:#bdcdb0}.mini-stats>button.selected{background:#e6efdc;border-color:#708664;box-shadow:inset 0 0 0 1px #708664}.mini-filter-hint{display:block;margin-top:7px;font-size:8px;line-height:1.4;letter-spacing:0;text-transform:none;color:#7b896e}.checklist-heading{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:26px}.checklist-heading h3{margin:0}.milestone-filter-summary{color:#718165;font-size:11px!important;margin:10px 0 14px!important}.milestone-empty{border:1px dashed #d5dfca;border-radius:5px;padding:24px}.milestone-empty .text-button{margin-top:10px}
 .hire-context{display:flex;align-items:center;gap:10px;background:#edf3e7;border:1px solid #dce6d2;border-radius:6px;padding:12px 15px;margin-bottom:12px;font-size:12px;color:#5b6e4e}.hire-context .text-button{font-size:10px}
+
+.draft-card{background:#f6f9f2;border:1px solid #dce6d1;border-radius:6px;padding:16px;margin:18px 0}.draft-card .field{display:block;margin-top:12px}.draft-card input,.draft-card textarea{width:100%;box-sizing:border-box}.draft-card textarea{min-height:190px;line-height:1.6;resize:vertical}.draft-card>.row{flex-wrap:wrap}
+
+.issue-queue-meta{display:flex;flex-direction:column;gap:4px;font-size:10px;line-height:1.5;color:#68765c;margin-top:8px;overflow-wrap:anywhere}.queue-row{align-items:flex-start}.workflow-box{padding:16px;border:1px solid #dce6d1;border-radius:6px;margin:16px 0;background:#f8faf5}.workflow-box .field{display:block;margin:12px 0}.workflow-box input,.workflow-box textarea,.workflow-box select{width:100%;box-sizing:border-box}.workflow-box .checkbox{margin:10px 0}.workflow-box .checkbox input{width:auto}.workflow-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.issue-timeline{max-height:420px;overflow:auto;border-left:2px solid #dce6d1;padding-left:14px}.timeline-event{padding:12px 0;border-bottom:1px solid #e7ecdf}.timeline-event p{white-space:pre-wrap;font-size:12px}.timeline-event strong{display:block;font-size:11px;margin-top:6px}.confirmation-card,.closure-check{border:1px solid #dce6d1;background:#f5f8ef;padding:14px;border-radius:5px;margin:12px 0}.confirmation-card>.small{display:block}.closure-check ul{padding-left:18px;font-size:12px;line-height:1.7}@media(max-width:650px){.workflow-grid{grid-template-columns:1fr}.issue-queue-meta{font-size:10px}}
+.workflow-box .checkbox{display:flex;gap:8px;align-items:flex-start;line-height:1.5}.workflow-box .checkbox input{flex-shrink:0;margin-top:2px}
+
+/* Shared role navigation; all operational records remain a browser-local simulation. */
+.role-switcher{padding:10px 28px;border-bottom:1px solid var(--line,#e4e7e2);background:#edf2e8;display:flex;align-items:center;gap:14px;flex-wrap:wrap;font-size:12px}.role-switcher label{display:flex;align-items:center;gap:8px}.role-switcher small{color:#53684e}.role-switcher select{max-width:100%}.workspace{min-width:0}.employee .answer pre,.manager .answer pre{max-width:100%;overflow:auto}.employee .panel details,.manager .panel details{padding:10px 16px}.employee .panel details p,.manager .panel details p{overflow-wrap:anywhere}
+@media(max-width:750px){.role-switcher{padding:10px 14px}.topbar{flex-wrap:wrap;gap:10px}.employee .top-actions{flex-wrap:wrap}.employee .persona select{max-width:250px}.manager .row{flex-wrap:wrap}.manager .step-strip{gap:4px}.manager .mini-steps{flex-wrap:wrap}}
+
+/* Keep long questions and source identifiers inside their cards at every width. */
+.user-message, .answer-text, .policy-section summary, .evidence { overflow-wrap: anywhere; }
+@media (max-width: 480px) {
+  .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .stat .eyebrow { font-size: 10px; }
+  .stat > .small, .chat-footer .small { font-size: 11px; }
+  .role-switcher label, .role-switcher select { min-width: 0; max-width: 100%; }
+  .composer .row { align-items: flex-end; }
+  .composer .small { flex: 1 1 12rem; max-width: none; font-size: 11px; }
+  .workspace main .chat-footer { flex-wrap: wrap; }
+  .workspace main .chat-footer .small { max-width: 100%; }
+  .hire-context { flex-wrap: wrap; }
+}
+
+.role-questions { margin: 14px 0; padding-bottom: 12px; }
+.role-questions > p, .role-questions > details, .role-questions > .table-wrap { margin: 10px 16px; overflow-wrap: anywhere; }

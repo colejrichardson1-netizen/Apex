@@ -1,0 +1,2 @@
+"use client";
+export function RoleSwitcher({role}:{role:string}){return <div className="role-switcher"><label>Demo role <select aria-label="Demo role" value={role} onChange={e=>{const qa=new URLSearchParams(window.location.search).get('interactionTest')==='1'?'?interactionTest=1':'';window.location.assign(e.target.value+qa)}}><option value="/">Talent Development · Daniel</option><option value="/employee">New Hire</option><option value="/manager">Manager · Sarah</option></select></label><small>Simulated identity · same-browser records · no cross-device sync</small></div>}

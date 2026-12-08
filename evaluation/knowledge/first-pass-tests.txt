@@ -1,0 +1,169 @@
+✖ K01 retrieves evidence for new_hire · Compliance (24.458529ms)
+✔ K02 retrieves evidence for new_hire · IT access (9.041355ms)
+✔ K03 retrieves evidence for new_hire · Timesheets (1.657845ms)
+✔ K04 retrieves evidence for new_hire · Buddy support (2.602282ms)
+✔ K05 retrieves evidence for new_hire · Required learning (0.91157ms)
+✔ K06 retrieves evidence for new_hire · Own progress (0.879653ms)
+✔ K07 retrieves evidence for new_hire · Timesheets (0.434363ms)
+✔ K08 retrieves evidence for new_hire · Expenses (0.367945ms)
+✔ K09 retrieves evidence for new_hire · Benefits (0.660327ms)
+✔ K10 retrieves evidence for new_hire · Boundary (0.39813ms)
+✔ K11 retrieves evidence for new_hire · Own progress (0.423587ms)
+✖ K12 retrieves evidence for new_hire · Public FAQ (0.585096ms)
+✔ K13 retrieves evidence for new_hire · Public FAQ (1.077354ms)
+✔ K14 retrieves evidence for new_hire · Public FAQ (14.471134ms)
+✔ K15 retrieves evidence for manager · Team progress (1.580089ms)
+✔ K16 retrieves evidence for manager · IT support (1.597175ms)
+✔ K17 retrieves evidence for manager · Required learning (1.424759ms)
+✖ K18 retrieves evidence for manager · Escalation (0.867454ms)
+✔ K19 retrieves evidence for manager · Timesheets (1.943787ms)
+✔ K20 retrieves evidence for manager · Boundary (0.680959ms)
+✔ K21 retrieves evidence for manager · Boundary (0.635902ms)
+✔ K22 retrieves evidence for manager · Training denominator (0.461473ms)
+✖ K23 retrieves evidence for manager · Manager responsibilities (0.238974ms)
+✖ K24 retrieves evidence for manager · Buddy support (0.225313ms)
+✔ K25 retrieves evidence for manager · Training effectiveness (0.341065ms)
+✔ K26 retrieves evidence for talent_development · Recurring questions (0.969926ms)
+✔ K27 retrieves evidence for talent_development · Training gaps (2.572648ms)
+✔ K28 retrieves evidence for talent_development · Search analytics (2.350399ms)
+✔ K29 retrieves evidence for talent_development · Content gaps (2.424469ms)
+✖ K30 retrieves evidence for talent_development · Policy review (1.855477ms)
+✔ K31 retrieves evidence for talent_development · Training denominator (0.90484ms)
+✔ K32 retrieves evidence for talent_development · Cohort summary (0.661479ms)
+✔ K33 retrieves evidence for talent_development · Timesheets (0.800546ms)
+✔ K34 retrieves evidence for talent_development · Historical support (0.690211ms)
+✔ K35 retrieves evidence for talent_development · Expenses (0.52008ms)
+✔ K36 retrieves evidence for talent_development · Missing guidance (0.614069ms)
+✔ K37 retrieves evidence for talent_development · Reference practice (0.450427ms)
+✔ K38 retrieves evidence for talent_development · Reference practice (0.375506ms)
+✔ K39 retrieves evidence for talent_development · Reference practice (0.72308ms)
+✔ K40 retrieves evidence for talent_development · Provenance (1.130103ms)
+✔ eight attributed sources have unique stable IDs, original URLs, license and explicit unknown dates (0.400272ms)
+✔ all original seed records preserved after shared queries and local updates stay in Daniel path (2.223482ms)
+✔ training numerator and denominator calculated by milestone not overall totals (0.314175ms)
+✔ new hire query and shared snapshot exclude all other hires, their question events and mixed issues (0.778853ms)
+✔ manager assignment set comes from existing Sarah lead relationship, not all hires (0.569423ms)
+✔ unknown profile and missing principal fail closed (0.255838ms)
+✔ explicit forbidden hire ID and mixed authorized/unauthorized names reveal no records (0.466471ms)
+✔ scope filters narrow but never expand manager access (0.273475ms)
+✔ manager-only reference passages are excluded from new hire retrieval and document snapshot (0.111115ms)
+✔ external-only question does not send Apex employee data (0.328917ms)
+✔ external references cannot silently become Apex policy in cited answer (0.749299ms)
+✔ expected answer dataset is never imported by runtime code (0.457136ms)
+✔ existing fictional expense policy is retained beside separate GitLab references (0.685485ms)
+ℹ tests 53
+ℹ suites 0
+ℹ pass 47
+ℹ fail 6
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 241.136278
+
+✖ failing tests:
+
+test at tests/knowledge.test.mjs:9:22
+✖ K01 retrieves evidence for new_hire · Compliance (24.458529ms)
+  AssertionError [ERR_ASSERTION]: Missing IT-1
+      at TestContext.<anonymous> (file:///workspace/sites/apex-daniel-workspace/tests/knowledge.test.mjs:11:60)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.start (node:internal/test_runner/test:1262:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:387:17) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/knowledge.test.mjs:9:22
+✖ K12 retrieves evidence for new_hire · Public FAQ (0.585096ms)
+  AssertionError [ERR_ASSERTION]: Missing GL-SECURITY-S3
+      at TestContext.<anonymous> (file:///workspace/sites/apex-daniel-workspace/tests/knowledge.test.mjs:11:60)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/knowledge.test.mjs:9:22
+✖ K18 retrieves evidence for manager · Escalation (0.867454ms)
+  AssertionError [ERR_ASSERTION]: Missing GL-SUPPORT-S4
+      at TestContext.<anonymous> (file:///workspace/sites/apex-daniel-workspace/tests/knowledge.test.mjs:11:60)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/knowledge.test.mjs:9:22
+✖ K23 retrieves evidence for manager · Manager responsibilities (0.238974ms)
+  AssertionError [ERR_ASSERTION]: Missing GL-ONBOARD-S3
+      at TestContext.<anonymous> (file:///workspace/sites/apex-daniel-workspace/tests/knowledge.test.mjs:11:60)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/knowledge.test.mjs:9:22
+✖ K24 retrieves evidence for manager · Buddy support (0.225313ms)
+  AssertionError [ERR_ASSERTION]: Missing GL-BUDDY-S3
+      at TestContext.<anonymous> (file:///workspace/sites/apex-daniel-workspace/tests/knowledge.test.mjs:11:60)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/knowledge.test.mjs:9:22
+✖ K30 retrieves evidence for talent_development · Policy review (1.855477ms)
+  AssertionError [ERR_ASSERTION]: Missing QUESTIONS
+      at TestContext.<anonymous> (file:///workspace/sites/apex-daniel-workspace/tests/knowledge.test.mjs:11:60)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }

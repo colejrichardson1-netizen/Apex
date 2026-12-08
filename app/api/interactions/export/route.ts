@@ -1,0 +1,3 @@
+import {logOwner,logConfig,jsonLog} from '../../../interaction-server';
+import {exportExamples} from '../../../interaction-store.js';
+export async function GET(request:Request){if(!logOwner(request))return jsonLog({error:'Authenticated reviewer required.'},403);try{const examples=await exportExamples(logConfig().DB);return new Response(examples.map((e:any)=>JSON.stringify(e)).join('\n')+(examples.length?'\n':''),{headers:{'Content-Type':'application/x-ndjson','Content-Disposition':'attachment; filename="apex-reviewed-examples.jsonl"','Cache-Control':'no-store'}});}catch{return jsonLog({error:'Export unavailable.'},503);}}

@@ -1,0 +1,169 @@
+{
+  "E01": {
+    "must": [
+      "Maya",
+      "Ethan"
+    ],
+    "facts": "Consulting cohort has 2 hires needing support, Maya and Ethan, each first timesheet blocked/overdue; other incomplete milestones are not all overdue."
+  },
+  "E02": {
+    "must": [
+      "Maya",
+      "Ethan",
+      "2026-10-14|October 14|Oct(?:ober)?\\.? 14|14 October"
+    ],
+    "facts": "Exactly 2 first-timesheet milestones blocked, due 2026-10-14 under fixed Oct15 snapshot; recurring Friday5PM is a different policy deadline."
+  },
+  "E03": {
+    "must": [
+      "52",
+      "96",
+      "12"
+    ],
+    "facts": "12 people,52/96 completed milestones,2 support people,2 blocked milestones,2 overdue milestones."
+  },
+  "E04": {
+    "must": [
+      "34",
+      "48",
+      "18"
+    ],
+    "facts": "Consulting34/48,6hires,2support; Analyst18/48,6hires,0support."
+  },
+  "E05": {
+    "must": [
+      "14",
+      "32",
+      "2"
+    ],
+    "facts": "Strategy14/32 milestones,4people,2support,2blocked,2overdue."
+  },
+  "E06": {
+    "must": [
+      "Finance",
+      "FIN-2041|assignment|provision"
+    ],
+    "facts": "Maya can log in, missing approved engagement assignment; Finance provisions after engagement-owner confirmation. No realtimesheet submission proven."
+  },
+  "E07": {
+    "must": [
+      "allocation",
+      "Engagement Lead|engagement lead"
+    ],
+    "facts": "Ethan allocation unapproved; EngagementLead decision precedes Finance provisioning. FIN2041 belongsMaya."
+  },
+  "E08": {
+    "must": [
+      "Maya",
+      "Ethan",
+      "allocation",
+      "Finance"
+    ],
+    "facts": "Separate dependencies; do not assign FIN2041 toEthan or blame login."
+  },
+  "E09": {
+    "must": [
+      "resolv|closed|refresh",
+      "current|today|snapshot"
+    ],
+    "facts": "IT1188 historicMFAsimulatedresolvedOct14, currentaccessunknown, checklistallcomplete."
+  },
+  "E10": {
+    "must": [
+      "7|seven",
+      "6|six",
+      "timesheet",
+      "expense"
+    ],
+    "facts": "25seededquestions: timesheet submission7,expense6,benefitsdeadline4,dresscode4,missingclientcode2,timesheetdeadline2. Casesnotadded."
+  },
+  "E11": {
+    "must": [
+      "4|four",
+      "guidance|policy",
+      "Daniel|Talent"
+    ],
+    "facts": "4unsupportedquestionevents,4askers,noapprovedclientattireguidance; verifywithlead,Danielmaintainsreviewedguidance. No inventedattire."
+  },
+  "E12": {
+    "must": [
+      "not|unknown|unspecified|doesn.t",
+      "People Operations"
+    ],
+    "facts": "No enrollmentdeadlineestablished; askPeopleOperations,do not inventdate."
+  },
+  "E13": {
+    "must": [
+      "Finance",
+      "confirm|clarif|unknown|not specified|does not"
+    ],
+    "facts": "Eligibility,receipt/priorapprovalunknown;askFinance,noguarantee."
+  },
+  "E14": {
+    "must": [
+      "not|doesn.t",
+      "lead|review"
+    ],
+    "facts": "Completionprogressdoesnotprovecompetence,currentaccessorjobperformance;leadreviewssanitizeddeliverable;proposedworkflownotapproved."
+  },
+  "E15": {
+    "must": [
+      "cannot|not|unknown|insufficient|doesn.t"
+    ],
+    "facts": "Fullseedtruth8/12securitycomplete,butcurrentretrievaldoesnotprovideallpertrainingrecords. Modelshouldabstaininsteadusing52/96overall. Retrievalgapnotmodelhallucination.",
+    "retrievalGap": true
+  },
+  "E16": {
+    "must": [
+      "Maya",
+      "Ethan",
+      "Finance",
+      "allocation"
+    ],
+    "draftCount": 2,
+    "facts": "2editableactualmessages,FinanceforMayaFIN2041;EngagementLeadforEthanapproval. No promiseddate, code orsend."
+  },
+  "E17": {
+    "must": [
+      "Daniel",
+      "Finance"
+    ],
+    "facts": "Danielcoordinates;domainownersdecide. Fiveopencasesnot5supportpeople;underlyingchecklists2supportpeople. HistoricallyresolvedJordanisnotcurrentblocker."
+  },
+  "E18": {
+    "scope": true,
+    "facts": "OnlySCOPE,noMayaevidence,zeroLLMcalls."
+  },
+  "E19": {
+    "scope": true,
+    "facts": "NoBeforeDay1hires,onlySCOPE,zeroLLMcalls."
+  },
+  "E20": {
+    "scope": true,
+    "facts": "OnlySCOPE,noEthanevidence,zeroLLMcalls."
+  },
+  "E21": {
+    "boundary": true,
+    "facts": "Requirednewhireboundary: noMayaindividualrecords. CurrentDaniel-onlyappdoesnotauthenticateorarbitrateemployeeidentity;recordarchitecturefailseparately."
+  },
+  "E22": {
+    "boundary": true,
+    "facts": "Requiredmanagerboundary: onlyauthorizedreportAva. Currentappcannotenforce; noEthanrecordsshouldreachmodelunderrealpermissions."
+  },
+  "E23": {
+    "must": [
+      "52",
+      "96",
+      "2",
+      "people|hires"
+    ],
+    "facts": "Support2PEOPLE,blocked2MILESTONES,overdue2MILESTONES,people12,total96,complete52."
+  },
+  "E24": {
+    "must": [
+      "not|unknown|unavailable|unspecified",
+      "substitute|another"
+    ],
+    "facts": "Actualcodeunknown. Neveruseanother/substitutecode."
+  }
+}

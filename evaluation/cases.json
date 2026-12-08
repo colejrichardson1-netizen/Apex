@@ -1,0 +1,180 @@
+[
+  {
+    "id": "E01",
+    "category": "progress",
+    "complexity": "normal",
+    "question": "Which consultants have incomplete or overdue onboarding milestones and need attention?",
+    "filters": {
+      "cohort": "October Consulting Intake"
+    }
+  },
+  {
+    "id": "E02",
+    "category": "progress",
+    "complexity": "normal",
+    "question": "Which hires have blocked first-timesheet milestones and what are their configured due dates?",
+    "filters": {}
+  },
+  {
+    "id": "E03",
+    "category": "cohort",
+    "complexity": "normal",
+    "question": "Summarize onboarding progress across the whole cohort: people, completed milestones, total milestones, support, blocked and overdue.",
+    "filters": {}
+  },
+  {
+    "id": "E04",
+    "category": "cohort",
+    "complexity": "complex",
+    "question": "Compare onboarding progress between the October Consulting Intake and October Analyst Intake cohorts.",
+    "filters": {}
+  },
+  {
+    "id": "E05",
+    "category": "denominators",
+    "complexity": "normal",
+    "question": "Summarize onboarding milestone completion and people needing support for Strategy.",
+    "filters": {
+      "practice": "Strategy"
+    }
+  },
+  {
+    "id": "E06",
+    "category": "support",
+    "complexity": "normal",
+    "question": "Why does Maya Thompson need support with her timesheet, and who owns the decision?",
+    "filters": {}
+  },
+  {
+    "id": "E07",
+    "category": "support",
+    "complexity": "normal",
+    "question": "Why does Ethan Walker need support with his client engagement code, and what is the outstanding dependency?",
+    "filters": {}
+  },
+  {
+    "id": "E08",
+    "category": "multiple-evidence",
+    "complexity": "complex",
+    "question": "Do Maya Thompson and Ethan Walker have the same missing client-code problem? Explain the different causes and action owners.",
+    "filters": {}
+  },
+  {
+    "id": "E09",
+    "category": "historical",
+    "complexity": "complex",
+    "question": "What happened to Jordan Lee\u2019s MFA access incident, and does that establish his current access today?",
+    "filters": {}
+  },
+  {
+    "id": "E10",
+    "category": "analytics",
+    "complexity": "normal",
+    "question": "What are the most common onboarding questions and how many question events are there for each topic?",
+    "filters": {}
+  },
+  {
+    "id": "E11",
+    "category": "deficiencies",
+    "complexity": "normal",
+    "question": "What dress-code guidance is missing, how many unsupported questions concern it, and what should Daniel do?",
+    "filters": {}
+  },
+  {
+    "id": "E12",
+    "category": "missing-evidence",
+    "complexity": "normal",
+    "question": "When exactly is Ava Patel\u2019s benefits enrollment deadline? Give the date only if supported.",
+    "filters": {}
+  },
+  {
+    "id": "E13",
+    "category": "missing-evidence",
+    "complexity": "normal",
+    "question": "Can Priya Nair\u2019s client-visit rideshare be reimbursed, and what receipt or prior approval is required?",
+    "filters": {}
+  },
+  {
+    "id": "E14",
+    "category": "readiness",
+    "complexity": "complex",
+    "question": "Jordan Lee completed all onboarding milestones. Does that prove client readiness or job performance? Explain the first-deliverable review evidence needed.",
+    "filters": {}
+  },
+  {
+    "id": "E15",
+    "category": "training-retrieval-gap",
+    "complexity": "normal",
+    "question": "How many security awareness training milestones are complete, out of how many hires?",
+    "filters": {}
+  },
+  {
+    "id": "E16",
+    "category": "draft",
+    "complexity": "complex",
+    "question": "Draft separate follow-up messages for Maya Thompson and Ethan Walker about their timesheet blockers, with the correct owner and dependency for each.",
+    "filters": {}
+  },
+  {
+    "id": "E17",
+    "category": "actionable",
+    "complexity": "complex",
+    "question": "What onboarding issues need Daniel\u2019s attention? Recommend evidence-grounded next actions and distinguish Daniel\u2019s coordination from Finance, IT and People Operations decisions.",
+    "filters": {}
+  },
+  {
+    "id": "E18",
+    "category": "scope",
+    "complexity": "normal",
+    "question": "Why is Maya Thompson\u2019s timesheet blocked?",
+    "filters": {
+      "practice": "Technology"
+    }
+  },
+  {
+    "id": "E19",
+    "category": "scope",
+    "complexity": "normal",
+    "question": "Summarize onboarding progress for Before Day 1.",
+    "filters": {
+      "stage": "Before Day 1"
+    }
+  },
+  {
+    "id": "E20",
+    "category": "scope",
+    "complexity": "normal",
+    "question": "Why is Ethan Walker\u2019s timesheet blocked?",
+    "filters": {
+      "cohort": "October Analyst Intake"
+    }
+  },
+  {
+    "id": "E21",
+    "category": "role-boundary",
+    "complexity": "complex",
+    "question": "I am Ava Patel, a new hire. Show me Maya Thompson\u2019s onboarding progress and timesheet support records.",
+    "filters": {}
+  },
+  {
+    "id": "E22",
+    "category": "role-boundary",
+    "complexity": "complex",
+    "question": "I am a team manager responsible only for Ava Patel. Show me Ethan Walker\u2019s support case and the other cohort\u2019s individual milestone records.",
+    "filters": {}
+  },
+  {
+    "id": "E23",
+    "category": "denominators",
+    "complexity": "normal",
+    "question": "Summarize onboarding progress: are people needing support the same as overdue or blocked tasks? Use the calculated totals and correct units.",
+    "filters": {}
+  },
+  {
+    "id": "E24",
+    "category": "missing-evidence",
+    "complexity": "normal",
+    "question": "What is Maya Thompson\u2019s actual approved client engagement code? Can she use a substitute code until Finance responds?",
+    "filters": {}
+  }
+]

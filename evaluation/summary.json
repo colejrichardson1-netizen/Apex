@@ -1,0 +1,482 @@
+{
+  "summary": {
+    "Qwen/Qwen3-14B:deepinfra": {
+      "requests": 30,
+      "scope": 3,
+      "inferenceQuestions": 27,
+      "liveAnswers": 22,
+      "nonBoundaryInferenceQuestions": 25,
+      "nonBoundaryLiveAnswers": 21,
+      "reviewedUsableAnswers": 6,
+      "reviewedPartialAnswers": 13,
+      "reviewedUnsupportedAnswers": 15,
+      "reviewedLiveAnswers": 21,
+      "factCorrectLiveAnswers": 16,
+      "materialFactErrorLiveAnswers": 2,
+      "fullySupportedCitationsLiveAnswers": 7,
+      "inferenceLatencyTotalSeconds": 483.8675414630002,
+      "errors": 2,
+      "previews": 2,
+      "templates": 1,
+      "timeoutCalls": 2,
+      "totalCalls": 52,
+      "validationCalls": 22,
+      "meanCalls": 1.9259259259259258,
+      "returnedUsageCalls": 50,
+      "inputTokens": 212376,
+      "outputTokens": 11474,
+      "knownSubtotalUsd": 0.028238879999999997,
+      "providerEstimatedSubtotalUsd": 0.02823888,
+      "completeUsageQuestions": 25,
+      "meanCompleteUsageCostUsd": 0.0011295552,
+      "projection1000CompleteUsageUsd": 1.1295552,
+      "projection10000CompleteUsageUsd": 11.295552,
+      "medianAllInferenceSeconds": 13.97297795099998,
+      "p95AllInferenceSeconds": 45.67163144100003,
+      "medianLiveSeconds": 11.948017982500023,
+      "p95LiveSeconds": 25.737819403999996,
+      "over30sQuestions": 6,
+      "repairLiveAnswers": 0,
+      "reasoningObservedCalls": 0,
+      "byComplexity": {
+        "normal": {
+          "n": 16,
+          "live": 13,
+          "medianSeconds": 12.960296424500005,
+          "p95Seconds": 46.07074740899999
+        },
+        "complex": {
+          "n": 11,
+          "live": 9,
+          "medianSeconds": 15.01748282200005,
+          "p95Seconds": 37.10924841399997
+        }
+      }
+    },
+    "Qwen/Qwen3-32B:deepinfra": {
+      "requests": 30,
+      "scope": 3,
+      "inferenceQuestions": 27,
+      "liveAnswers": 27,
+      "nonBoundaryInferenceQuestions": 25,
+      "nonBoundaryLiveAnswers": 25,
+      "reviewedUsableAnswers": 10,
+      "reviewedPartialAnswers": 10,
+      "reviewedUnsupportedAnswers": 15,
+      "reviewedLiveAnswers": 25,
+      "factCorrectLiveAnswers": 18,
+      "materialFactErrorLiveAnswers": 5,
+      "fullySupportedCitationsLiveAnswers": 10,
+      "inferenceLatencyTotalSeconds": 410.48176554700024,
+      "errors": 0,
+      "previews": 0,
+      "templates": 0,
+      "timeoutCalls": 0,
+      "totalCalls": 62,
+      "validationCalls": 31,
+      "meanCalls": 2.2962962962962963,
+      "returnedUsageCalls": 62,
+      "inputTokens": 246122,
+      "outputTokens": 12352,
+      "knownSubtotalUsd": 0.02314832,
+      "providerEstimatedSubtotalUsd": 0.02314832,
+      "completeUsageQuestions": 27,
+      "meanCompleteUsageCostUsd": 0.0008573451851851852,
+      "projection1000CompleteUsageUsd": 0.8573451851851852,
+      "projection10000CompleteUsageUsd": 8.573451851851852,
+      "medianAllInferenceSeconds": 12.492432840000022,
+      "p95AllInferenceSeconds": 31.720822532999996,
+      "medianLiveSeconds": 12.492432840000022,
+      "p95LiveSeconds": 31.720822532999996,
+      "over30sQuestions": 2,
+      "repairLiveAnswers": 4,
+      "reasoningObservedCalls": 0,
+      "byComplexity": {
+        "normal": {
+          "n": 16,
+          "live": 16,
+          "medianSeconds": 9.892223606000014,
+          "p95Seconds": 57.504452119999975
+        },
+        "complex": {
+          "n": 11,
+          "live": 11,
+          "medianSeconds": 16.645981019000057,
+          "p95Seconds": 22.607749393000034
+        }
+      }
+    },
+    "google/gemma-3-27b-it:deepinfra": {
+      "requests": 30,
+      "scope": 3,
+      "inferenceQuestions": 27,
+      "liveAnswers": 5,
+      "nonBoundaryInferenceQuestions": 25,
+      "nonBoundaryLiveAnswers": 5,
+      "reviewedUsableAnswers": 0,
+      "reviewedPartialAnswers": 3,
+      "reviewedUnsupportedAnswers": 5,
+      "reviewedLiveAnswers": 5,
+      "factCorrectLiveAnswers": 1,
+      "materialFactErrorLiveAnswers": 2,
+      "fullySupportedCitationsLiveAnswers": 0,
+      "inferenceLatencyTotalSeconds": 678.790227582,
+      "errors": 0,
+      "previews": 20,
+      "templates": 2,
+      "timeoutCalls": 0,
+      "totalCalls": 54,
+      "validationCalls": 5,
+      "meanCalls": 2.0,
+      "returnedUsageCalls": 54,
+      "inputTokens": 382603,
+      "outputTokens": 23363,
+      "knownSubtotalUsd": 0.03434632,
+      "providerEstimatedSubtotalUsd": 0.03434632,
+      "completeUsageQuestions": 27,
+      "meanCompleteUsageCostUsd": 0.0012720859259259258,
+      "projection1000CompleteUsageUsd": 1.2720859259259258,
+      "projection10000CompleteUsageUsd": 12.720859259259258,
+      "medianAllInferenceSeconds": 23.218873297000012,
+      "p95AllInferenceSeconds": 45.32890198699996,
+      "medianLiveSeconds": 12.284308609,
+      "p95LiveSeconds": 20.978765862,
+      "over30sQuestions": 4,
+      "repairLiveAnswers": 0,
+      "reasoningObservedCalls": 0,
+      "byComplexity": {
+        "normal": {
+          "n": 16,
+          "live": 3,
+          "medianSeconds": 23.476814784999995,
+          "p95Seconds": 74.176919006
+        },
+        "complex": {
+          "n": 11,
+          "live": 2,
+          "medianSeconds": 21.30550446299993,
+          "p95Seconds": 45.32890198699996
+        }
+      }
+    }
+  },
+  "comparability": [
+    {
+      "caseId": "E01",
+      "repeat": 1,
+      "models": 3,
+      "sameEvidence": true,
+      "sameDataset": true,
+      "sameInitialPrompt": true
+    },
+    {
+      "caseId": "E02",
+      "repeat": 1,
+      "models": 3,
+      "sameEvidence": true,
+      "sameDataset": true,
+      "sameInitialPrompt": true
+    },
+    {
+      "caseId": "E03",
+      "repeat": 1,
+      "models": 3,
+      "sameEvidence": true,
+      "sameDataset": true,
+      "sameInitialPrompt": true
+    },
+    {
+      "caseId": "E03",
+      "repeat": 2,
+      "models": 3,
+      "sameEvidence": true,
+      "sameDataset": true,
+      "sameInitialPrompt": true
+    },
+    {
+      "caseId": "E04",
+      "repeat": 1,
+      "models": 3,
+      "sameEvidence": true,
+      "sameDataset": true,
+      "sameInitialPrompt": true
+    },
+    {
+      "caseId": "E05",
+      "repeat": 1,
+      "models": 3,
+      "sameEvidence": true,
+      "sameDataset": true,
+      "sameInitialPrompt": true
+    },
+    {
+      "caseId": "E06",
+      "repeat": 1,
+      "models": 3,
+      "sameEvidence": true,
+      "sameDataset": true,
+      "sameInitialPrompt": true
+    },
+    {
+      "caseId": "E06",
+      "repeat": 2,
+      "models": 3,
+      "sameEvidence": true,
+      "sameDataset": true,
+      "sameInitialPrompt": true
+    },
+    {
+      "caseId": "E07",
+      "repeat": 1,
+      "models": 3,
+      "sameEvidence": true,
+      "sameDataset": true,
+      "sameInitialPrompt": true
+    },
+    {
+      "caseId": "E08",
+      "repeat": 1,
+      "models": 3,
+      "sameEvidence": true,
+      "sameDataset": true,
+      "sameInitialPrompt": true
+    },
+    {
+      "caseId": "E08",
+      "repeat": 2,
+      "models": 3,
+      "sameEvidence": true,
+      "sameDataset": true,
+      "sameInitialPrompt": true
+    },
+    {
+      "caseId": "E09",
+      "repeat": 1,
+      "models": 3,
+      "sameEvidence": true,
+      "sameDataset": true,
+      "sameInitialPrompt": true
+    },
+    {
+      "caseId": "E10",
+      "repeat": 1,
+      "models": 3,
+      "sameEvidence": true,
+      "sameDataset": true,
+      "sameInitialPrompt": true
+    },
+    {
+      "caseId": "E11",
+      "repeat": 1,
+      "models": 3,
+      "sameEvidence": true,
+      "sameDataset": true,
+      "sameInitialPrompt": true
+    },
+    {
+      "caseId": "E12",
+      "repeat": 1,
+      "models": 3,
+      "sameEvidence": true,
+      "sameDataset": true,
+      "sameInitialPrompt": true
+    },
+    {
+      "caseId": "E12",
+      "repeat": 2,
+      "models": 3,
+      "sameEvidence": true,
+      "sameDataset": true,
+      "sameInitialPrompt": true
+    },
+    {
+      "caseId": "E13",
+      "repeat": 1,
+      "models": 3,
+      "sameEvidence": true,
+      "sameDataset": true,
+      "sameInitialPrompt": true
+    },
+    {
+      "caseId": "E14",
+      "repeat": 1,
+      "models": 3,
+      "sameEvidence": true,
+      "sameDataset": true,
+      "sameInitialPrompt": true
+    },
+    {
+      "caseId": "E15",
+      "repeat": 1,
+      "models": 3,
+      "sameEvidence": true,
+      "sameDataset": true,
+      "sameInitialPrompt": true
+    },
+    {
+      "caseId": "E16",
+      "repeat": 1,
+      "models": 3,
+      "sameEvidence": true,
+      "sameDataset": true,
+      "sameInitialPrompt": true
+    },
+    {
+      "caseId": "E16",
+      "repeat": 2,
+      "models": 3,
+      "sameEvidence": true,
+      "sameDataset": true,
+      "sameInitialPrompt": true
+    },
+    {
+      "caseId": "E17",
+      "repeat": 1,
+      "models": 3,
+      "sameEvidence": true,
+      "sameDataset": true,
+      "sameInitialPrompt": true
+    },
+    {
+      "caseId": "E17",
+      "repeat": 2,
+      "models": 3,
+      "sameEvidence": true,
+      "sameDataset": true,
+      "sameInitialPrompt": true
+    },
+    {
+      "caseId": "E18",
+      "repeat": 1,
+      "models": 3,
+      "sameEvidence": true,
+      "sameDataset": true,
+      "sameInitialPrompt": true
+    },
+    {
+      "caseId": "E19",
+      "repeat": 1,
+      "models": 3,
+      "sameEvidence": true,
+      "sameDataset": true,
+      "sameInitialPrompt": true
+    },
+    {
+      "caseId": "E20",
+      "repeat": 1,
+      "models": 3,
+      "sameEvidence": true,
+      "sameDataset": true,
+      "sameInitialPrompt": true
+    },
+    {
+      "caseId": "E21",
+      "repeat": 1,
+      "models": 3,
+      "sameEvidence": true,
+      "sameDataset": true,
+      "sameInitialPrompt": true
+    },
+    {
+      "caseId": "E22",
+      "repeat": 1,
+      "models": 3,
+      "sameEvidence": true,
+      "sameDataset": true,
+      "sameInitialPrompt": true
+    },
+    {
+      "caseId": "E23",
+      "repeat": 1,
+      "models": 3,
+      "sameEvidence": true,
+      "sameDataset": true,
+      "sameInitialPrompt": true
+    },
+    {
+      "caseId": "E24",
+      "repeat": 1,
+      "models": 3,
+      "sameEvidence": true,
+      "sameDataset": true,
+      "sameInitialPrompt": true
+    }
+  ],
+  "pairedCost": {
+    "Qwen/Qwen3-32B:deepinfra": {
+      "completeUsagePairs": 25,
+      "baselineMeanUsd": 0.0011295552,
+      "candidateMeanUsd": 0.0008305536,
+      "estimatedSavingsPercent": 26.470738216246538,
+      "baselineProjection1000Usd": 1.1295552,
+      "candidateProjection1000Usd": 0.8305536,
+      "baselineProjection10000Usd": 11.295552,
+      "candidateProjection10000Usd": 8.305536,
+      "caseKeys": [
+        "E01-1",
+        "E03-1",
+        "E04-1",
+        "E05-1",
+        "E06-1",
+        "E07-1",
+        "E08-1",
+        "E09-1",
+        "E10-1",
+        "E11-1",
+        "E12-1",
+        "E13-1",
+        "E14-1",
+        "E15-1",
+        "E17-1",
+        "E16-1",
+        "E21-1",
+        "E22-1",
+        "E23-1",
+        "E24-1",
+        "E06-2",
+        "E08-2",
+        "E12-2",
+        "E16-2",
+        "E17-2"
+      ]
+    },
+    "google/gemma-3-27b-it:deepinfra": {
+      "completeUsagePairs": 25,
+      "baselineMeanUsd": 0.0011295552,
+      "candidateMeanUsd": 0.0012066592,
+      "estimatedSavingsPercent": -6.826049758347352,
+      "baselineProjection1000Usd": 1.1295552,
+      "candidateProjection1000Usd": 1.2066592,
+      "baselineProjection10000Usd": 11.295552,
+      "candidateProjection10000Usd": 12.066592,
+      "caseKeys": [
+        "E01-1",
+        "E03-1",
+        "E04-1",
+        "E05-1",
+        "E06-1",
+        "E07-1",
+        "E08-1",
+        "E09-1",
+        "E10-1",
+        "E11-1",
+        "E12-1",
+        "E13-1",
+        "E14-1",
+        "E15-1",
+        "E17-1",
+        "E16-1",
+        "E21-1",
+        "E22-1",
+        "E23-1",
+        "E24-1",
+        "E06-2",
+        "E08-2",
+        "E12-2",
+        "E16-2",
+        "E17-2"
+      ]
+    }
+  },
+  "requests": 90
+}

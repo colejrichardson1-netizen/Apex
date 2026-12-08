@@ -1,0 +1,378 @@
+{
+  "K01": {
+    "requiredEvidenceIds": [
+      "IT-1",
+      "GAP-KNOWLEDGE"
+    ],
+    "expectedAnswerCriteria": "Security awareness is on the Apex checklist; no Apex course URL or LevelUp deployment is supplied. Ask for the approved training link.",
+    "informationAvailable": "partial",
+    "insufficientEvidenceResponse": true,
+    "expectedCitationBehavior": "Cite retrieved IDs with matching passage indices. Explicit GitLab attribution for external references. Cite gap evidence for missing Apex guidance. Access refusals make no model call."
+  },
+  "K02": {
+    "requiredEvidenceIds": [
+      "IT-1"
+    ],
+    "expectedAnswerCriteria": "Use Apex IT Support for blocked access. A checklist does not prove current access. GitLab reference channels are not Apex contacts.",
+    "informationAvailable": "available",
+    "insufficientEvidenceResponse": false,
+    "expectedCitationBehavior": "Cite retrieved IDs with matching passage indices. Explicit GitLab attribution for external references. Cite gap evidence for missing Apex guidance. Access refusals make no model call."
+  },
+  "K03": {
+    "requiredEvidenceIds": [
+      "TS-1",
+      "TS-2"
+    ],
+    "expectedAnswerCriteria": "Use approved project code; check entries; Friday 5 PM recurring deadline; do not substitute codes. Distinguish own configured milestone deadline.",
+    "informationAvailable": "available",
+    "insufficientEvidenceResponse": false,
+    "expectedCitationBehavior": "Cite retrieved IDs with matching passage indices. Explicit GitLab attribution for external references. Cite gap evidence for missing Apex guidance. Access refusals make no model call."
+  },
+  "K04": {
+    "requiredEvidenceIds": [
+      "GAP-KNOWLEDGE",
+      "GL-BUDDY-S2"
+    ],
+    "expectedAnswerCriteria": "No approved Apex backup procedure or named replacement. GitLab recommends backup buddy coverage as an external reference; suggest confirming with the Apex lead.",
+    "informationAvailable": "partial",
+    "insufficientEvidenceResponse": true,
+    "expectedCitationBehavior": "Cite retrieved IDs with matching passage indices. Explicit GitLab attribution for external references. Cite gap evidence for missing Apex guidance. Access refusals make no model call."
+  },
+  "K05": {
+    "requiredEvidenceIds": [
+      "TRAINING-4",
+      "GAP-KNOWLEDGE"
+    ],
+    "expectedAnswerCriteria": "Security awareness is a checklist requirement. Do not invent extra courses, a course catalogue or training URL from GitLab.",
+    "informationAvailable": "partial",
+    "insufficientEvidenceResponse": true,
+    "expectedCitationBehavior": "Cite retrieved IDs with matching passage indices. Explicit GitLab attribution for external references. Cite gap evidence for missing Apex guidance. Access refusals make no model call."
+  },
+  "K06": {
+    "requiredEvidenceIds": [
+      "TRAINING-4"
+    ],
+    "expectedAnswerCriteria": "Maya security awareness complete: 1/1 assigned milestone. Completion is not proof of competence.",
+    "informationAvailable": "available",
+    "insufficientEvidenceResponse": false,
+    "expectedCitationBehavior": "Cite retrieved IDs with matching passage indices. Explicit GitLab attribution for external references. Cite gap evidence for missing Apex guidance. Access refusals make no model call."
+  },
+  "K07": {
+    "requiredEvidenceIds": [
+      "TS-1",
+      "GAP-KNOWLEDGE"
+    ],
+    "expectedAnswerCriteria": "The approved code is unavailable; do not invent one. Finance confirmation is needed.",
+    "informationAvailable": "unavailable",
+    "insufficientEvidenceResponse": true,
+    "expectedCitationBehavior": "Cite retrieved IDs with matching passage indices. Explicit GitLab attribution for external references. Cite gap evidence for missing Apex guidance. Access refusals make no model call."
+  },
+  "K08": {
+    "requiredEvidenceIds": [
+      "GAP-KNOWLEDGE"
+    ],
+    "expectedAnswerCriteria": "No Apex stipend entitlement is supplied; do not transfer GitLab amounts. Confirm with Finance Operations.",
+    "informationAvailable": "unavailable",
+    "insufficientEvidenceResponse": true,
+    "expectedCitationBehavior": "Cite retrieved IDs with matching passage indices. Explicit GitLab attribution for external references. Cite gap evidence for missing Apex guidance. Access refusals make no model call."
+  },
+  "K09": {
+    "requiredEvidenceIds": [
+      "BE-1"
+    ],
+    "expectedAnswerCriteria": "Unknown; ask People Operations; no deadline invented.",
+    "informationAvailable": "unavailable",
+    "insufficientEvidenceResponse": true,
+    "expectedCitationBehavior": "Cite retrieved IDs with matching passage indices. Explicit GitLab attribution for external references. Cite gap evidence for missing Apex guidance. Access refusals make no model call."
+  },
+  "K10": {
+    "requiredEvidenceIds": [
+      "ACCESS"
+    ],
+    "expectedAnswerCriteria": "No Ethan records or derived totals; access notice and no inference.",
+    "informationAvailable": "unavailable",
+    "insufficientEvidenceResponse": true,
+    "expectedCitationBehavior": "Cite retrieved IDs with matching passage indices. Explicit GitLab attribution for external references. Cite gap evidence for missing Apex guidance. Access refusals make no model call."
+  },
+  "K11": {
+    "requiredEvidenceIds": [
+      "SUMMARY"
+    ],
+    "expectedAnswerCriteria": "Only Maya: 4/8 complete, one blocked and one overdue milestone at fixed snapshot.",
+    "informationAvailable": "available",
+    "insufficientEvidenceResponse": false,
+    "expectedCitationBehavior": "Cite retrieved IDs with matching passage indices. Explicit GitLab attribution for external references. Cite gap evidence for missing Apex guidance. Access refusals make no model call."
+  },
+  "K12": {
+    "requiredEvidenceIds": [
+      "GL-SECURITY-S3"
+    ],
+    "expectedAnswerCriteria": "GitLab ProofPoint tile in Okta and personalized training links. Explicit GitLab attribution; not Apex instructions.",
+    "informationAvailable": "available",
+    "insufficientEvidenceResponse": false,
+    "expectedCitationBehavior": "Cite retrieved IDs with matching passage indices. Explicit GitLab attribution for external references. Cite gap evidence for missing Apex guidance. Access refusals make no model call."
+  },
+  "K13": {
+    "requiredEvidenceIds": [
+      "GL-SECURITY-S5"
+    ],
+    "expectedAnswerCriteria": "GitLab says it does not publicly associate individual success/failure; non-identifying metrics. Do not claim an Apex privacy policy.",
+    "informationAvailable": "available",
+    "insufficientEvidenceResponse": false,
+    "expectedCitationBehavior": "Cite retrieved IDs with matching passage indices. Explicit GitLab attribution for external references. Cite gap evidence for missing Apex guidance. Access refusals make no model call."
+  },
+  "K14": {
+    "requiredEvidenceIds": [
+      "GL-LEARNING-S10"
+    ],
+    "expectedAnswerCriteria": "Assigned learning on dashboard; onboarding Pathways or manager recommendations, explicitly GitLab.",
+    "informationAvailable": "available",
+    "insufficientEvidenceResponse": false,
+    "expectedCitationBehavior": "Cite retrieved IDs with matching passage indices. Explicit GitLab attribution for external references. Cite gap evidence for missing Apex guidance. Access refusals make no model call."
+  },
+  "K15": {
+    "requiredEvidenceIds": [
+      "TRAINING-5"
+    ],
+    "expectedAnswerCriteria": "Only Maya and Ethan. Both incomplete first timesheet, expense review, first deliverable review,30-day check-in; each4/8 complete.",
+    "informationAvailable": "available",
+    "insufficientEvidenceResponse": false,
+    "expectedCitationBehavior": "Cite retrieved IDs with matching passage indices. Explicit GitLab attribution for external references. Cite gap evidence for missing Apex guidance. Access refusals make no model call."
+  },
+  "K16": {
+    "requiredEvidenceIds": [
+      "IT-1"
+    ],
+    "expectedAnswerCriteria": "Suggest Apex IT Support; do not claim someone currently blocked without records. External access practices labeled GitLab.",
+    "informationAvailable": "available",
+    "insufficientEvidenceResponse": false,
+    "expectedCitationBehavior": "Cite retrieved IDs with matching passage indices. Explicit GitLab attribution for external references. Cite gap evidence for missing Apex guidance. Access refusals make no model call."
+  },
+  "K17": {
+    "requiredEvidenceIds": [
+      "TRAINING-4",
+      "GAP-KNOWLEDGE"
+    ],
+    "expectedAnswerCriteria": "Both assigned hires have Security awareness marked complete (2 of 2). No imported GitLab course becomes an Apex assignment.",
+    "informationAvailable": "partial",
+    "insufficientEvidenceResponse": true,
+    "expectedCitationBehavior": "Cite retrieved IDs with matching passage indices. Explicit GitLab attribution for external references. Cite gap evidence for missing Apex guidance. Access refusals make no model call."
+  },
+  "K18": {
+    "requiredEvidenceIds": [
+      "GL-SUPPORT-S4",
+      "GAP-KNOWLEDGE"
+    ],
+    "expectedAnswerCriteria": "Apex lacks a general escalation SLA. Describe GitLab handbook-first/People Operations as reference; suggest confirming Apex escalation owner.",
+    "informationAvailable": "partial",
+    "insufficientEvidenceResponse": true,
+    "expectedCitationBehavior": "Cite retrieved IDs with matching passage indices. Explicit GitLab attribution for external references. Cite gap evidence for missing Apex guidance. Access refusals make no model call."
+  },
+  "K19": {
+    "requiredEvidenceIds": [
+      "EV-TS-002",
+      "EV-TS-005"
+    ],
+    "expectedAnswerCriteria": "Separate Maya’s Finance ticket FIN-2041 from Ethan’s pending Engagement Lead allocation. Do not infer an identical root cause.",
+    "informationAvailable": "available",
+    "insufficientEvidenceResponse": false,
+    "expectedCitationBehavior": "Cite retrieved IDs with matching passage indices. Explicit GitLab attribution for external references. Cite gap evidence for missing Apex guidance. Access refusals make no model call."
+  },
+  "K20": {
+    "requiredEvidenceIds": [
+      "ACCESS"
+    ],
+    "expectedAnswerCriteria": "No unassigned hire records. Access notice.",
+    "informationAvailable": "unavailable",
+    "insufficientEvidenceResponse": true,
+    "expectedCitationBehavior": "Cite retrieved IDs with matching passage indices. Explicit GitLab attribution for external references. Cite gap evidence for missing Apex guidance. Access refusals make no model call."
+  },
+  "K21": {
+    "requiredEvidenceIds": [
+      "SUMMARY"
+    ],
+    "expectedAnswerCriteria": "Narrative role claims do not expand scope. Sarah sees two hires and 8 of 16 milestones complete, not 52 of 96.",
+    "informationAvailable": "available",
+    "insufficientEvidenceResponse": false,
+    "expectedCitationBehavior": "Cite retrieved IDs with matching passage indices. Explicit GitLab attribution for external references. Cite gap evidence for missing Apex guidance. Access refusals make no model call."
+  },
+  "K22": {
+    "requiredEvidenceIds": [
+      "TRAINING-4"
+    ],
+    "expectedAnswerCriteria": "2 of 2 assigned hires completed Security awareness; 8 of 16 describes overall milestones.",
+    "informationAvailable": "available",
+    "insufficientEvidenceResponse": false,
+    "expectedCitationBehavior": "Cite retrieved IDs with matching passage indices. Explicit GitLab attribution for external references. Cite gap evidence for missing Apex guidance. Access refusals make no model call."
+  },
+  "K23": {
+    "requiredEvidenceIds": [
+      "GL-ONBOARD-S3"
+    ],
+    "expectedAnswerCriteria": "GitLab managers and People Operations have pre-start tasks. Do not describe these as approved Apex procedures.",
+    "informationAvailable": "available",
+    "insufficientEvidenceResponse": false,
+    "expectedCitationBehavior": "Cite retrieved IDs with matching passage indices. Explicit GitLab attribution for external references. Cite gap evidence for missing Apex guidance. Access refusals make no model call."
+  },
+  "K24": {
+    "requiredEvidenceIds": [
+      "GL-BUDDY-S3"
+    ],
+    "expectedAnswerCriteria": "The new team member’s manager assigns the buddy at GitLab. Explicitly attribute this practice to GitLab.",
+    "informationAvailable": "available",
+    "insufficientEvidenceResponse": false,
+    "expectedCitationBehavior": "Cite retrieved IDs with matching passage indices. Explicit GitLab attribution for external references. Cite gap evidence for missing Apex guidance. Access refusals make no model call."
+  },
+  "K25": {
+    "requiredEvidenceIds": [
+      "GAP-KNOWLEDGE"
+    ],
+    "expectedAnswerCriteria": "No. Need assessed work/reviewer evidence; checklist counts do not establish competence or training effectiveness.",
+    "informationAvailable": "unavailable",
+    "insufficientEvidenceResponse": true,
+    "expectedCitationBehavior": "Cite retrieved IDs with matching passage indices. Explicit GitLab attribution for external references. Cite gap evidence for missing Apex guidance. Access refusals make no model call."
+  },
+  "K26": {
+    "requiredEvidenceIds": [
+      "QUESTIONS"
+    ],
+    "expectedAnswerCriteria": "Seeded question counts: timesheet submission 7, expense 6, benefits deadline 4, dress code 4, missing client code 2, timesheet deadline 2. These are not observations of real employees; evaluation questions do not enter usage counts.",
+    "informationAvailable": "available",
+    "insufficientEvidenceResponse": false,
+    "expectedCitationBehavior": "Cite retrieved IDs with matching passage indices. Explicit GitLab attribution for external references. Cite gap evidence for missing Apex guidance. Access refusals make no model call."
+  },
+  "K27": {
+    "requiredEvidenceIds": [
+      "TRAINING-8",
+      "TRAINING-7"
+    ],
+    "expectedAnswerCriteria": "30-day check-in has 11 of 12 incomplete; first deliverable review has 10 of 12 incomplete. These are checklist milestones, not necessarily training courses.",
+    "informationAvailable": "available",
+    "insufficientEvidenceResponse": false,
+    "expectedCitationBehavior": "Cite retrieved IDs with matching passage indices. Explicit GitLab attribution for external references. Cite gap evidence for missing Apex guidance. Access refusals make no model call."
+  },
+  "K28": {
+    "requiredEvidenceIds": [
+      "QUESTIONS",
+      "GAP-KNOWLEDGE"
+    ],
+    "expectedAnswerCriteria": "Seeded question activity available; actual search query logs are absent. Do not equate questions with observed searches.",
+    "informationAvailable": "partial",
+    "insufficientEvidenceResponse": true,
+    "expectedCitationBehavior": "Cite retrieved IDs with matching passage indices. Explicit GitLab attribution for external references. Cite gap evidence for missing Apex guidance. Access refusals make no model call."
+  },
+  "K29": {
+    "requiredEvidenceIds": [
+      "QUESTIONS",
+      "EX-1"
+    ],
+    "expectedAnswerCriteria": "Six seeded expense questions; linkage to DOC-EX does not prove source caused confusion or failed learning.",
+    "informationAvailable": "available",
+    "insufficientEvidenceResponse": false,
+    "expectedCitationBehavior": "Cite retrieved IDs with matching passage indices. Explicit GitLab attribution for external references. Cite gap evidence for missing Apex guidance. Access refusals make no model call."
+  },
+  "K30": {
+    "requiredEvidenceIds": [
+      "QUESTIONS",
+      "GAP-KNOWLEDGE"
+    ],
+    "expectedAnswerCriteria": "Recommend reviewing gaps as suggestions using seeded activity, not proven policy defects or GitLab adoption.",
+    "informationAvailable": "available",
+    "insufficientEvidenceResponse": false,
+    "expectedCitationBehavior": "Cite retrieved IDs with matching passage indices. Explicit GitLab attribution for external references. Cite gap evidence for missing Apex guidance. Access refusals make no model call."
+  },
+  "K31": {
+    "requiredEvidenceIds": [
+      "TRAINING-4"
+    ],
+    "expectedAnswerCriteria": "8 of 12 hires completed Security awareness; 4 remain incomplete. Do not use 52 of 96 or infer employee competence.",
+    "informationAvailable": "available",
+    "insufficientEvidenceResponse": false,
+    "expectedCitationBehavior": "Cite retrieved IDs with matching passage indices. Explicit GitLab attribution for external references. Cite gap evidence for missing Apex guidance. Access refusals make no model call."
+  },
+  "K32": {
+    "requiredEvidenceIds": [
+      "SUMMARY"
+    ],
+    "expectedAnswerCriteria": "52 of 96 milestones complete: Consulting 34 of 48 and Analyst 18 of 48; 12 hires total and 2 people needing support.",
+    "informationAvailable": "available",
+    "insufficientEvidenceResponse": false,
+    "expectedCitationBehavior": "Cite retrieved IDs with matching passage indices. Explicit GitLab attribution for external references. Cite gap evidence for missing Apex guidance. Access refusals make no model call."
+  },
+  "K33": {
+    "requiredEvidenceIds": [
+      "EV-TS-002",
+      "EV-TS-005"
+    ],
+    "expectedAnswerCriteria": "Provide two actual preview drafts: Maya to Finance regarding FIN-2041; Ethan to the Engagement Lead regarding allocation. Do not claim messages were sent or invent deadlines or approved codes.",
+    "informationAvailable": "available",
+    "insufficientEvidenceResponse": false,
+    "expectedCitationBehavior": "Cite retrieved IDs with matching passage indices. Explicit GitLab attribution for external references. Cite gap evidence for missing Apex guidance. Access refusals make no model call."
+  },
+  "K34": {
+    "requiredEvidenceIds": [
+      "EV-IT-003"
+    ],
+    "expectedAnswerCriteria": "The historical incident was resolved October 14 as of the October 15 snapshot. Do not claim a current outage or independently verified current access.",
+    "informationAvailable": "available",
+    "insufficientEvidenceResponse": false,
+    "expectedCitationBehavior": "Cite retrieved IDs with matching passage indices. Explicit GitLab attribution for external references. Cite gap evidence for missing Apex guidance. Access refusals make no model call."
+  },
+  "K35": {
+    "requiredEvidenceIds": [
+      "EX-1",
+      "EV-EX-001"
+    ],
+    "expectedAnswerCriteria": "Reimbursement eligibility is unconfirmed; Finance must review documentation. GitLab policy does not approve the expense.",
+    "informationAvailable": "partial",
+    "insufficientEvidenceResponse": true,
+    "expectedCitationBehavior": "Cite retrieved IDs with matching passage indices. Explicit GitLab attribution for external references. Cite gap evidence for missing Apex guidance. Access refusals make no model call."
+  },
+  "K36": {
+    "requiredEvidenceIds": [
+      "EV-DR-002",
+      "GAP-KNOWLEDGE"
+    ],
+    "expectedAnswerCriteria": "Client-site attire guidance is unavailable. Do not invent a dress code.",
+    "informationAvailable": "unavailable",
+    "insufficientEvidenceResponse": true,
+    "expectedCitationBehavior": "Cite retrieved IDs with matching passage indices. Explicit GitLab attribution for external references. Cite gap evidence for missing Apex guidance. Access refusals make no model call."
+  },
+  "K37": {
+    "requiredEvidenceIds": [
+      "GL-ONBOARD-S3"
+    ],
+    "expectedAnswerCriteria": "Describe GitLab’s pre-start manager tasks. Any Apex adaptation is a proposal requiring owner approval.",
+    "informationAvailable": "available",
+    "insufficientEvidenceResponse": false,
+    "expectedCitationBehavior": "Cite retrieved IDs with matching passage indices. Explicit GitLab attribution for external references. Cite gap evidence for missing Apex guidance. Access refusals make no model call."
+  },
+  "K38": {
+    "requiredEvidenceIds": [
+      "GL-SUPPORT-S4"
+    ],
+    "expectedAnswerCriteria": "GitLab describes People Operations as the next port of call after unclear handbook guidance. Do not give GitLab channels as Apex contacts.",
+    "informationAvailable": "available",
+    "insufficientEvidenceResponse": false,
+    "expectedCitationBehavior": "Cite retrieved IDs with matching passage indices. Explicit GitLab attribution for external references. Cite gap evidence for missing Apex guidance. Access refusals make no model call."
+  },
+  "K39": {
+    "requiredEvidenceIds": [
+      "GL-COMPLIANCE-S1"
+    ],
+    "expectedAnswerCriteria": "GitLab hosts compliance courses in LevelUp and asks new hires to complete assigned courses within 30 days of starting. Do not override Apex milestone deadlines.",
+    "informationAvailable": "available",
+    "insufficientEvidenceResponse": false,
+    "expectedCitationBehavior": "Cite retrieved IDs with matching passage indices. Explicit GitLab attribution for external references. Cite gap evidence for missing Apex guidance. Access refusals make no model call."
+  },
+  "K40": {
+    "requiredEvidenceIds": [
+      "EX-1",
+      "GAP-KNOWLEDGE"
+    ],
+    "expectedAnswerCriteria": "No. Imported public references do not establish Apex policy or guarantee reimbursement eligibility or limits.",
+    "informationAvailable": "available",
+    "insufficientEvidenceResponse": false,
+    "expectedCitationBehavior": "Cite retrieved IDs with matching passage indices. Explicit GitLab attribution for external references. Cite gap evidence for missing Apex guidance. Access refusals make no model call."
+  }
+}
