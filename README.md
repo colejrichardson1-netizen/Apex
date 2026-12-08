@@ -1,3 +1,33 @@
+# Apex Onboard
+
+A three-view onboarding service for a fictional consulting firm. A new hire can verify a personal milestone, a manager can decide which direct report needs help, and Daniel Rodriguez in Talent Development can identify recurring problems across a cohort.
+
+**[Try the public application](https://apex-daniel-workspace.colejrichardson1.chatgpt.site/) · [Browse the deployed version 31 source](https://github.com/colejrichardson1-netizen/Apex/tree/d1a9c556e38049068c31cef759a3ef7e680e38ae) · [Setup and test instructions](https://github.com/colejrichardson1-netizen/Apex/blob/d1a9c556e38049068c31cef759a3ef7e680e38ae/README.md)**
+
+## How the project developed
+
+| Stage | What changed | Evidence |
+| --- | --- | --- |
+| October 21 · Daniel’s first workspace | Cohort filters, hire records and checklist counts gave Daniel a way to investigate progress. | [Earlier reference implementation](https://github.com/colejrichardson1-netizen/Apex/tree/5c7179e67c134ff14a44b827161529dd74939c7a) |
+| November 4 · From counts to follow-up | Iterations distinguished blocked milestones from people needing support and developed source-backed follow-up drafts. | [Iteration notes](https://github.com/colejrichardson1-netizen/Apex/blob/d1a9c556e38049068c31cef759a3ef7e680e38ae/docs/AGILE_ITERATION_NOTES.md) |
+| November 14 · Knowledge and interaction history | Shared retrieval brought together synthetic Apex records and attributed external guidance. Interaction logging captured questions, citations and feedback for review. | [Knowledge integration](https://github.com/colejrichardson1-netizen/Apex/blob/d1a9c556e38049068c31cef759a3ef7e680e38ae/docs/KNOWLEDGE_INTEGRATION.md) and [logging validation](https://github.com/colejrichardson1-netizen/Apex/blob/d1a9c556e38049068c31cef759a3ef7e680e38ae/docs/INTERACTION_LOGGING_VALIDATION.md) |
+| November 14 · Three views integrated | The teammate-built new-hire and manager views joined Daniel’s workspace. One checklist edit could be followed from the hire’s own count to team and program totals in the same browser. | [Integration report](https://github.com/colejrichardson1-netizen/Apex/blob/d1a9c556e38049068c31cef759a3ef7e680e38ae/docs/THREE_ROLE_INTEGRATION.md) and [role-scoped evidence code](https://github.com/colejrichardson1-netizen/Apex/blob/d1a9c556e38049068c31cef759a3ef7e680e38ae/app/role-records.js) |
+| December 6–8 · Release and evaluation | The team tested role-specific answers, missing-evidence recovery and personal security-training status. Version 31 added a controlled three-role model comparison. | [Workflow checks](https://github.com/colejrichardson1-netizen/Apex/blob/d1a9c556e38049068c31cef759a3ef7e680e38ae/scripts/validate-demo-questions.mjs) and [60 measured comparison trials](docs/evaluation-v31-trials.csv) |
+
+## A workflow to try
+
+Ask about security awareness training in each view. With the starting synthetic records, Maya’s own checklist shows **Complete**, Sarah’s team has **2 of 2** complete, and Daniel’s program has **8 of 12** complete. Opening the cited record shows which population each answer describes.
+
+We kept Qwen3-14B through Hugging Face and DeepInfra. In the matched run of 24 questions plus six repeats per model, 14B met 30 of 30 automated workflow checks. The 32B model met 25, rising to 26 on review of a correctly expressed evidence gap. Median evaluator times were 3.34 and 7.76 seconds respectively. The measures use synthetic records and do not establish human usability.
+
+## How to read this repository
+
+The GitHub repository began as a collaboration experiment. The team continued building in Sites, whose source history records 33 commits from October 21 through December 8. GitHub received the integrated application as a verified snapshot. Use the version 31 links above to inspect its 261 tracked files. The default branch retains the earlier implementation underneath this project guide. [Integration pull request](https://github.com/colejrichardson1-netizen/Apex/pull/4).
+
+The version 31 snapshot passed 168 automated tests and TypeScript checking. The hosted API suite passed 45 of 45 assertions. Its separate lint check has outstanding errors, so the integration pull request remains open.
+
+<details><summary>Original Daniel-only README and early collaboration instructions</summary>
+
 # Apex Onboard — Daniel’s Workspace
 
 Reconstruction of the public Base44 prototype, scoped to Daniel Rodriguez, Manager of Talent Development. Source app inspected October 21, 2026. This is an independent implementation, not an export of Base44 code or data.
@@ -54,3 +84,6 @@ Integration setup now offers an owner-only password input for the Hugging Face t
 The previously named `HF_TOKEN` setup instructions describe the original operator configuration path; the owner connection form is the default user workflow now. A successful connection test validates transport, account/provider access, and one model response; it does not validate onboarding answer quality. Test sourced questions separately.
 
 The hire-profile Ask Apex button opens an empty conversation with a visible, removable hire-context banner. It does not submit a preset question. The input receives focus, and live mode is selected when an existing model connection is configured. Only an explicit Send/Enter action submits a question. Retrieval uses the selected hire when the question has no explicit hire name; an explicit name overrides that context, while global scope boundaries still apply.
+
+
+</details>
