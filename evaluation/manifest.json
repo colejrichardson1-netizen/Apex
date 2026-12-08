@@ -1,0 +1,36 @@
+{
+  "snapshot": "2026-10-15T16:00:00Z",
+  "requestAt": "2026-11-14T20:00:00.000Z",
+  "sourceBaseline": "782f744f4e558fa0e79198eafd46ce0293a789ef",
+  "evaluationCommit": "d7daf2a859a9ef3a67138ef5c2bdfd3a04b7c119",
+  "datasetHash": "f680861abab801a3cc03b26316b288eeb7b0e860fd8728921ea5bdf6685e4e0b",
+  "generationTemperature": 0.1,
+  "validationTemperature": 0,
+  "answerMaxTokens": 1800,
+  "draftMaxTokens": 2200,
+  "validationMaxTokens": 700,
+  "timeoutPerCallMs": 45000,
+  "maxGenerationAttempts": 2,
+  "concurrency": 2,
+  "seed": "not set; sampling remains nondeterministic",
+  "pricingVerified": "2026-11-14",
+  "ratesPerMillion": {
+    "Qwen/Qwen3-14B:deepinfra": {
+      "input": 0.12,
+      "output": 0.24
+    },
+    "Qwen/Qwen3-32B:deepinfra": {
+      "input": 0.08,
+      "output": 0.28
+    },
+    "google/gemma-3-27b-it:deepinfra": {
+      "input": 0.08,
+      "output": 0.16
+    }
+  },
+  "sources": [
+    "https://deepinfra.com/pricing",
+    "https://huggingface.co/inference/models",
+    "https://huggingface.co/docs/inference-providers/pricing"
+  ]
+}

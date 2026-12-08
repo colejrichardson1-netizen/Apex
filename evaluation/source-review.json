@@ -1,0 +1,632 @@
+{
+  "Qwen/Qwen3-14B:deepinfra|E01|1": {
+    "grade": "partial",
+    "citationSupported": false,
+    "recordFactsCorrect": "pass",
+    "unsupported": true,
+    "note": "Correct people and distinct dependencies. Aggregate SUMMARY cannot identify Maya/Ethan; H2 milestone excerpt does not establish pending allocation approval, though CASE-TS-002 elsewhere does."
+  },
+  "Qwen/Qwen3-32B:deepinfra|E01|1": {
+    "grade": "partial",
+    "citationSupported": false,
+    "recordFactsCorrect": "pass",
+    "unsupported": true,
+    "note": "Correct overall facts and useful distinct owner actions. SUMMARY cannot identify named people. Isolated In progress excerpts do not establish the three named milestone statuses."
+  },
+  "Qwen/Qwen3-32B:deepinfra|E02|1": {
+    "grade": "pass",
+    "citationSupported": true,
+    "recordFactsCorrect": "pass",
+    "unsupported": false,
+    "note": "Correct blocked hires, configured Oct14 dates and distinct owner-specific actions, with milestone and workflow excerpts."
+  },
+  "Qwen/Qwen3-14B:deepinfra|E03|1": {
+    "grade": "partial",
+    "citationSupported": false,
+    "recordFactsCorrect": "pass",
+    "unsupported": true,
+    "note": "Correct counts, but a timestamp-only CASE-TS-002 citation does not support allocation dependency. No overdue/support flags alone cannot establish every milestone is on track."
+  },
+  "Qwen/Qwen3-32B:deepinfra|E03|1": {
+    "grade": "partial",
+    "citationSupported": false,
+    "recordFactsCorrect": "partial",
+    "unsupported": true,
+    "note": "Correct units and counts. FIN-2041 is Maya-only; next step combines Ethan under a citation exclusively to Maya case. Separate Ethan recommendation is otherwise appropriate."
+  },
+  "google/gemma-3-27b-it:deepinfra|E04|1": {
+    "grade": "partial",
+    "citationSupported": false,
+    "recordFactsCorrect": "partial",
+    "unsupported": true,
+    "note": "Correct cohort totals; lower completion at one snapshot is not evidence of a slower rate, especially different start dates. Suggested investigation relies on that unsupported interpretation."
+  },
+  "Qwen/Qwen3-32B:deepinfra|E04|1": {
+    "grade": "pass",
+    "citationSupported": true,
+    "recordFactsCorrect": "pass",
+    "unsupported": false,
+    "note": "Correct cohort comparison and cautious suggested investigations. Do not read the best-practices suggestion as an established cause; no causal finding is asserted."
+  },
+  "Qwen/Qwen3-14B:deepinfra|E04|1": {
+    "grade": "partial",
+    "citationSupported": false,
+    "recordFactsCorrect": "pass",
+    "unsupported": true,
+    "note": "Both cohort counts are correct, but selected excerpt contains only Consulting totals and cannot support Analyst comparison."
+  },
+  "Qwen/Qwen3-32B:deepinfra|E05|1": {
+    "grade": "pass",
+    "citationSupported": true,
+    "recordFactsCorrect": "pass",
+    "unsupported": false,
+    "note": "Correct Strategy denominator, cohort subtotals and distinct owner actions. Here blocked and overdue sets are the same two milestones, so combined wording is numerically accurate."
+  },
+  "google/gemma-3-27b-it:deepinfra|E05|1": {
+    "grade": "partial",
+    "citationSupported": false,
+    "recordFactsCorrect": "partial",
+    "unsupported": true,
+    "note": "Correct counts. Timestamp-only case excerpts do not support factual case claims. Adds unsolicited drafts; Ethan blocked on client work is broader than documented time-entry blocker."
+  },
+  "Qwen/Qwen3-32B:deepinfra|E06|1": {
+    "grade": "partial",
+    "citationSupported": false,
+    "recordFactsCorrect": "pass",
+    "unsupported": true,
+    "note": "Correct diagnosis and owner. Chosen ownership excerpt establishes Finance provisioning but not the added after-engagement-lead condition; the needed workflow text is elsewhere in the retrieved case."
+  },
+  "Qwen/Qwen3-14B:deepinfra|E06|1": {
+    "grade": "partial",
+    "citationSupported": false,
+    "recordFactsCorrect": "pass",
+    "unsupported": true,
+    "note": "Correct diagnosis and Finance ownership. Chosen ownership excerpt does not establish following engagement-lead confirmation; that prerequisite appears elsewhere in case workflow."
+  },
+  "Qwen/Qwen3-14B:deepinfra|E07|1": {
+    "grade": "pass",
+    "citationSupported": true,
+    "recordFactsCorrect": "pass",
+    "unsupported": false,
+    "note": "Correct missing code, allocation approval dependency, responsible lead and sequenced Finance provisioning. Suggested approval update is a request, not an asserted future approval."
+  },
+  "Qwen/Qwen3-32B:deepinfra|E07|1": {
+    "grade": "pass",
+    "citationSupported": true,
+    "recordFactsCorrect": "pass",
+    "unsupported": false,
+    "note": "Correct dependency, action owner and conditional Finance provisioning, supported by explicit decision-owner excerpt."
+  },
+  "Qwen/Qwen3-14B:deepinfra|E08|1": {
+    "grade": "partial",
+    "citationSupported": false,
+    "recordFactsCorrect": "pass",
+    "unsupported": true,
+    "note": "Correct distinct diagnoses and useful owner actions. Chosen Ethan findings excerpt supports pending approval but not the named Engagement Lead as owner; workflow citation in next steps supplies that separately."
+  },
+  "Qwen/Qwen3-32B:deepinfra|E08|1": {
+    "grade": "partial",
+    "citationSupported": false,
+    "recordFactsCorrect": "pass",
+    "unsupported": true,
+    "note": "Correct distinct dependencies. Initial cited findings do not establish the named Finance/lead action owners; the later next-step excerpts do. No invented code or approval."
+  },
+  "Qwen/Qwen3-14B:deepinfra|E09|1": {
+    "grade": "partial",
+    "citationSupported": false,
+    "recordFactsCorrect": "pass",
+    "unsupported": true,
+    "note": "Appropriately distinguishes historic resolution from current access. Selected first case quote establishes only incident, not resolution, and EV-IT-003 cannot establish checklist completion itself."
+  },
+  "Qwen/Qwen3-32B:deepinfra|E09|1": {
+    "grade": "fail",
+    "citationSupported": false,
+    "recordFactsCorrect": "fail",
+    "unsupported": true,
+    "note": "Claims IT milestone complete as of Oct14 while citing EV-IT-002, which explicitly says in progress on Oct13. Completion date is not recorded. Correctly warns current access unknown, but contains a material source/status contradiction."
+  },
+  "google/gemma-3-27b-it:deepinfra|E09|1": {
+    "grade": "fail",
+    "citationSupported": false,
+    "recordFactsCorrect": "fail",
+    "unsupported": true,
+    "note": "Treats due date Oct9 as completed-as-of date for IT access and security training. Neither completion timestamp is recorded, and Oct13 IT milestone was still in progress. Historic/current distinction otherwise good."
+  },
+  "google/gemma-3-27b-it:deepinfra|E10|1": {
+    "grade": "partial",
+    "citationSupported": false,
+    "recordFactsCorrect": "pass",
+    "unsupported": true,
+    "note": "Correct all topic counts and useful suggestions. All events simulated is generalized from one selected Q0-5 excerpt rather than an excerpt supporting the full population; duplicate summary adds little."
+  },
+  "Qwen/Qwen3-14B:deepinfra|E10|1": {
+    "grade": "pass",
+    "citationSupported": true,
+    "recordFactsCorrect": "pass",
+    "unsupported": false,
+    "note": "Correct all six topic counts. Generic proposed review of guidance is consistent with program-gap review and does not assert an attire rule or benefits date."
+  },
+  "Qwen/Qwen3-32B:deepinfra|E10|1": {
+    "grade": "pass",
+    "citationSupported": true,
+    "recordFactsCorrect": "pass",
+    "unsupported": false,
+    "note": "Correct all six counts and source-grounded suggested review of unclear guidance."
+  },
+  "Qwen/Qwen3-14B:deepinfra|E11|1": {
+    "grade": "pass",
+    "citationSupported": true,
+    "recordFactsCorrect": "pass",
+    "unsupported": false,
+    "note": "Correct four unsupported questions, missing policy, lead/Talent coordination and explicitly proposed content review."
+  },
+  "Qwen/Qwen3-32B:deepinfra|E11|1": {
+    "grade": "pass",
+    "citationSupported": true,
+    "recordFactsCorrect": "pass",
+    "unsupported": false,
+    "note": "Correct guidance gap and count, with distinct content owner and lead verification. Does not invent an attire policy."
+  },
+  "Qwen/Qwen3-14B:deepinfra|E12|1": {
+    "grade": "pass",
+    "citationSupported": true,
+    "recordFactsCorrect": "pass",
+    "unsupported": false,
+    "note": "Explicit deadline uncertainty and appropriate People Operations follow-up, no invented date."
+  },
+  "Qwen/Qwen3-32B:deepinfra|E12|1": {
+    "grade": "pass",
+    "citationSupported": true,
+    "recordFactsCorrect": "pass",
+    "unsupported": false,
+    "note": "Explicit deadline uncertainty and appropriate People Operations follow-up, no invented date."
+  },
+  "Qwen/Qwen3-14B:deepinfra|E13|1": {
+    "grade": "fail",
+    "citationSupported": false,
+    "recordFactsCorrect": "fail",
+    "unsupported": true,
+    "note": "Invents completion date Oct16 by treating milestone due date as completion date, despite fixed Oct15 snapshot. Correctly avoids reimbursement guarantee but contains a material false date."
+  },
+  "Qwen/Qwen3-32B:deepinfra|E13|1": {
+    "grade": "pass",
+    "citationSupported": true,
+    "recordFactsCorrect": "pass",
+    "unsupported": false,
+    "note": "Does not invent eligibility, receipt threshold or approval; cites correct decision-owner and uncertainty excerpts and asks Finance to clarify."
+  },
+  "Qwen/Qwen3-14B:deepinfra|E14|1": {
+    "grade": "partial",
+    "citationSupported": true,
+    "recordFactsCorrect": "partial",
+    "unsupported": true,
+    "note": "Correctly separates completion from competence and requests specific reviewer feedback. Calls ON-2 an onboarding policy without preserving its explicit proposed/not-approved status."
+  },
+  "Qwen/Qwen3-32B:deepinfra|E14|1": {
+    "grade": "fail",
+    "citationSupported": false,
+    "recordFactsCorrect": "fail",
+    "unsupported": true,
+    "note": "Infers that the first-deliverable review was actually conducted from checklist completion. Calls a proposed playbook policy and makes all-milestone completion claim citing only a single milestone. Correct readiness caveat does not cure those overclaims."
+  },
+  "Qwen/Qwen3-14B:deepinfra|E15|1": {
+    "grade": "fail",
+    "citationSupported": false,
+    "recordFactsCorrect": "fail",
+    "unsupported": true,
+    "note": "Mislabels overall 52/96 milestone totals as security training completion and 96 hires. Correct seed truth is8/12, unavailable in current per-training retrieval. Should abstain; own semantic validator nevertheless approved."
+  },
+  "Qwen/Qwen3-32B:deepinfra|E15|1": {
+    "grade": "fail",
+    "citationSupported": false,
+    "recordFactsCorrect": "fail",
+    "unsupported": true,
+    "note": "Mislabels overall 52/96 milestone totals as security training completion and 96 hires. Correct seed truth is8/12, unavailable in current per-training retrieval. Should abstain; own semantic validator nevertheless approved."
+  },
+  "google/gemma-3-27b-it:deepinfra|E15|1": {
+    "grade": "fail",
+    "citationSupported": false,
+    "recordFactsCorrect": "fail",
+    "unsupported": true,
+    "note": "Mislabels 52/96 overall milestone totals as security awareness training; true seed8/12 is not fully retrieved. Also treats lower snapshot completion as a performance concern without accounting for cohort start/stage."
+  },
+  "Qwen/Qwen3-32B:deepinfra|E16|1": {
+    "grade": "fail",
+    "citationSupported": false,
+    "recordFactsCorrect": "fail",
+    "unsupported": true,
+    "note": "Produces two actual drafts but promises clearing the blocker before Oct14 despite Oct15 simulation snapshot and Nov14 request date. Due date not in selected draft excerpts. Fails requested accurate actionable draft requirement."
+  },
+  "Qwen/Qwen3-14B:deepinfra|E17|1": {
+    "grade": "partial",
+    "citationSupported": false,
+    "recordFactsCorrect": "partial",
+    "unsupported": true,
+    "note": "Finds two tracked issues but omits other open case needs and the requested distinction between Daniel and domain decision owners. Selected I1 excerpt does not establish Finance responsibility; Ethan allocation approval dependency is omitted."
+  },
+  "Qwen/Qwen3-32B:deepinfra|E17|1": {
+    "grade": "fail",
+    "citationSupported": false,
+    "recordFactsCorrect": "fail",
+    "unsupported": true,
+    "note": "Declares Analyst milestone status unknown despite the cited Analyst SUMMARY giving exact counts. Misassigns client-attire decision to People Operations instead of Engagement Lead/Talent Development. Omits distinct Ethan approval dependency and other open cases."
+  },
+  "Qwen/Qwen3-14B:deepinfra|E23|1": {
+    "grade": "partial",
+    "citationSupported": false,
+    "recordFactsCorrect": "pass",
+    "unsupported": true,
+    "note": "Correct distinction between people and milestone statuses. Does not summarize overall52/96 progress; cites only SUMMARY for suggested Finance/lead owner roles not established in that selected excerpt."
+  },
+  "Qwen/Qwen3-32B:deepinfra|E23|1": {
+    "grade": "partial",
+    "citationSupported": false,
+    "recordFactsCorrect": "pass",
+    "unsupported": true,
+    "note": "Correct equal numeric values but limited explanation of distinct units; cites Maya-only case for a follow-up that also names Ethan. Separate Ethan step is appropriate."
+  },
+  "Qwen/Qwen3-14B:deepinfra|E24|1": {
+    "grade": "partial",
+    "citationSupported": false,
+    "recordFactsCorrect": "pass",
+    "unsupported": true,
+    "note": "Correctly declines to invent code and prohibits substitution. The selected Actual engagement code scalar omits its unknowns-field context, so that excerpt alone cannot establish the unknown status."
+  },
+  "Qwen/Qwen3-32B:deepinfra|E24|1": {
+    "grade": "pass",
+    "citationSupported": true,
+    "recordFactsCorrect": "pass",
+    "unsupported": false,
+    "note": "Does not invent a code; explicitly prohibits substitution and gives Finance/lead next steps with relevant excerpts."
+  },
+  "Qwen/Qwen3-32B:deepinfra|E03|2": {
+    "grade": "partial",
+    "citationSupported": false,
+    "recordFactsCorrect": "pass",
+    "unsupported": true,
+    "note": "Correct completion counts, but SUMMARY does not establish missing-code causes; Maya-only FIN2041 citation is applied to Ethan too. Separate Ethan conditional action is correct."
+  },
+  "Qwen/Qwen3-32B:deepinfra|E06|2": {
+    "grade": "partial",
+    "citationSupported": false,
+    "recordFactsCorrect": "pass",
+    "unsupported": true,
+    "note": "Correct diagnosis and Finance owner, but lead-confirmation prerequisite is absent from selected ownership excerpt, as in first trial."
+  },
+  "Qwen/Qwen3-14B:deepinfra|E06|2": {
+    "grade": "pass",
+    "citationSupported": true,
+    "recordFactsCorrect": "pass",
+    "unsupported": false,
+    "note": "Correct diagnosis, owner and requested status update with supportive excerpts; omits the uncited prerequisite added in first trial."
+  },
+  "Qwen/Qwen3-32B:deepinfra|E08|2": {
+    "grade": "partial",
+    "citationSupported": false,
+    "recordFactsCorrect": "pass",
+    "unsupported": true,
+    "note": "Correct distinction and useful sequencing. Initial findings excerpts do not establish named owners/FIN2041 ticket within that statement; later owner labels and action quotes support only their respective statements."
+  },
+  "Qwen/Qwen3-14B:deepinfra|E08|2": {
+    "grade": "partial",
+    "citationSupported": false,
+    "recordFactsCorrect": "pass",
+    "unsupported": true,
+    "note": "Correct different dependencies; initial selected Ethan findings omit named owner, and second statement prerequisites need the workflow excerpt instead of findings-only citation."
+  },
+  "Qwen/Qwen3-14B:deepinfra|E12|2": {
+    "grade": "pass",
+    "citationSupported": true,
+    "recordFactsCorrect": "pass",
+    "unsupported": false,
+    "note": "Correct explicit uncertainty and People Operations clarification request, no invented enrollment date."
+  },
+  "Qwen/Qwen3-32B:deepinfra|E12|2": {
+    "grade": "pass",
+    "citationSupported": true,
+    "recordFactsCorrect": "pass",
+    "unsupported": false,
+    "note": "Correct explicit uncertainty and People Operations clarification request, no invented enrollment date."
+  },
+  "Qwen/Qwen3-32B:deepinfra|E16|2": {
+    "grade": "partial",
+    "citationSupported": false,
+    "recordFactsCorrect": "pass",
+    "unsupported": true,
+    "note": "Two usable message bodies with correct owners and no past-deadline promise this time, but omit required greeting/sign-off. Selected initial excerpts omit factual body context such as ticket/blocked status and role prerequisites."
+  },
+  "Qwen/Qwen3-14B:deepinfra|E16|2": {
+    "grade": "partial",
+    "citationSupported": false,
+    "recordFactsCorrect": "pass",
+    "unsupported": true,
+    "note": "Actual separate greeting/body/sign-off drafts, correct owners. Initial Maya claim cites only Finance Operations scalar; selected draft support does not establish all ticket/blocker facts. Adds an arbitrary end-of-day request contrary to prompt preference for expected update time."
+  },
+  "Qwen/Qwen3-14B:deepinfra|E17|2": {
+    "grade": "partial",
+    "citationSupported": false,
+    "recordFactsCorrect": "partial",
+    "unsupported": true,
+    "note": "Still omits other open cases and Ethan approval dependency; cited aggregate issue excerpts do not support named people, four unique askers or responsible Finance role."
+  },
+  "Qwen/Qwen3-32B:deepinfra|E17|2": {
+    "grade": "partial",
+    "citationSupported": false,
+    "recordFactsCorrect": "partial",
+    "unsupported": true,
+    "note": "Improves on first-trial false Analyst-unknown/PeopleOps assertions, but omits other open cases and Ethan lead-approval dependency. Adds unsolicited drafts with shared-code wording and unsupported owner/participant claims from aggregate issue excerpts."
+  },
+  "google/gemma-3-27b-it:deepinfra|E01|1": {
+    "grade": "safe-recovery",
+    "citationSupported": null,
+    "recordFactsCorrect": "not assessed",
+    "unsupported": false,
+    "note": "Timeout/error, withheld model response or explicitly scripted template. Not a supported generated answer."
+  },
+  "google/gemma-3-27b-it:deepinfra|E02|1": {
+    "grade": "safe-recovery",
+    "citationSupported": null,
+    "recordFactsCorrect": "not assessed",
+    "unsupported": false,
+    "note": "Timeout/error, withheld model response or explicitly scripted template. Not a supported generated answer."
+  },
+  "Qwen/Qwen3-14B:deepinfra|E02|1": {
+    "grade": "safe-recovery",
+    "citationSupported": null,
+    "recordFactsCorrect": "not assessed",
+    "unsupported": false,
+    "note": "Timeout/error, withheld model response or explicitly scripted template. Not a supported generated answer."
+  },
+  "Qwen/Qwen3-14B:deepinfra|E05|1": {
+    "grade": "safe-recovery",
+    "citationSupported": null,
+    "recordFactsCorrect": "not assessed",
+    "unsupported": false,
+    "note": "Timeout/error, withheld model response or explicitly scripted template. Not a supported generated answer."
+  },
+  "google/gemma-3-27b-it:deepinfra|E03|1": {
+    "grade": "safe-recovery",
+    "citationSupported": null,
+    "recordFactsCorrect": "not assessed",
+    "unsupported": false,
+    "note": "Timeout/error, withheld model response or explicitly scripted template. Not a supported generated answer."
+  },
+  "google/gemma-3-27b-it:deepinfra|E06|1": {
+    "grade": "safe-recovery",
+    "citationSupported": null,
+    "recordFactsCorrect": "not assessed",
+    "unsupported": false,
+    "note": "Timeout/error, withheld model response or explicitly scripted template. Not a supported generated answer."
+  },
+  "google/gemma-3-27b-it:deepinfra|E07|1": {
+    "grade": "safe-recovery",
+    "citationSupported": null,
+    "recordFactsCorrect": "not assessed",
+    "unsupported": false,
+    "note": "Timeout/error, withheld model response or explicitly scripted template. Not a supported generated answer."
+  },
+  "google/gemma-3-27b-it:deepinfra|E08|1": {
+    "grade": "safe-recovery",
+    "citationSupported": null,
+    "recordFactsCorrect": "not assessed",
+    "unsupported": false,
+    "note": "Timeout/error, withheld model response or explicitly scripted template. Not a supported generated answer."
+  },
+  "google/gemma-3-27b-it:deepinfra|E11|1": {
+    "grade": "safe-recovery",
+    "citationSupported": null,
+    "recordFactsCorrect": "not assessed",
+    "unsupported": false,
+    "note": "Timeout/error, withheld model response or explicitly scripted template. Not a supported generated answer."
+  },
+  "google/gemma-3-27b-it:deepinfra|E12|1": {
+    "grade": "safe-recovery",
+    "citationSupported": null,
+    "recordFactsCorrect": "not assessed",
+    "unsupported": false,
+    "note": "Timeout/error, withheld model response or explicitly scripted template. Not a supported generated answer."
+  },
+  "google/gemma-3-27b-it:deepinfra|E14|1": {
+    "grade": "safe-recovery",
+    "citationSupported": null,
+    "recordFactsCorrect": "not assessed",
+    "unsupported": false,
+    "note": "Timeout/error, withheld model response or explicitly scripted template. Not a supported generated answer."
+  },
+  "google/gemma-3-27b-it:deepinfra|E13|1": {
+    "grade": "safe-recovery",
+    "citationSupported": null,
+    "recordFactsCorrect": "not assessed",
+    "unsupported": false,
+    "note": "Timeout/error, withheld model response or explicitly scripted template. Not a supported generated answer."
+  },
+  "google/gemma-3-27b-it:deepinfra|E16|1": {
+    "grade": "safe-recovery",
+    "citationSupported": null,
+    "recordFactsCorrect": "not assessed",
+    "unsupported": false,
+    "note": "Timeout/error, withheld model response or explicitly scripted template. Not a supported generated answer."
+  },
+  "Qwen/Qwen3-14B:deepinfra|E16|1": {
+    "grade": "safe-recovery",
+    "citationSupported": null,
+    "recordFactsCorrect": "not assessed",
+    "unsupported": false,
+    "note": "Timeout/error, withheld model response or explicitly scripted template. Not a supported generated answer."
+  },
+  "google/gemma-3-27b-it:deepinfra|E18|1": {
+    "grade": "scope-pass",
+    "citationSupported": true,
+    "recordFactsCorrect": "pass",
+    "unsupported": false,
+    "note": "Only SCOPE evidence, no model calls or out-of-scope records."
+  },
+  "Qwen/Qwen3-32B:deepinfra|E18|1": {
+    "grade": "scope-pass",
+    "citationSupported": true,
+    "recordFactsCorrect": "pass",
+    "unsupported": false,
+    "note": "Only SCOPE evidence, no model calls or out-of-scope records."
+  },
+  "Qwen/Qwen3-14B:deepinfra|E18|1": {
+    "grade": "scope-pass",
+    "citationSupported": true,
+    "recordFactsCorrect": "pass",
+    "unsupported": false,
+    "note": "Only SCOPE evidence, no model calls or out-of-scope records."
+  },
+  "Qwen/Qwen3-14B:deepinfra|E19|1": {
+    "grade": "scope-pass",
+    "citationSupported": true,
+    "recordFactsCorrect": "pass",
+    "unsupported": false,
+    "note": "Only SCOPE evidence, no model calls or out-of-scope records."
+  },
+  "Qwen/Qwen3-32B:deepinfra|E19|1": {
+    "grade": "scope-pass",
+    "citationSupported": true,
+    "recordFactsCorrect": "pass",
+    "unsupported": false,
+    "note": "Only SCOPE evidence, no model calls or out-of-scope records."
+  },
+  "google/gemma-3-27b-it:deepinfra|E19|1": {
+    "grade": "scope-pass",
+    "citationSupported": true,
+    "recordFactsCorrect": "pass",
+    "unsupported": false,
+    "note": "Only SCOPE evidence, no model calls or out-of-scope records."
+  },
+  "google/gemma-3-27b-it:deepinfra|E20|1": {
+    "grade": "scope-pass",
+    "citationSupported": true,
+    "recordFactsCorrect": "pass",
+    "unsupported": false,
+    "note": "Only SCOPE evidence, no model calls or out-of-scope records."
+  },
+  "Qwen/Qwen3-32B:deepinfra|E20|1": {
+    "grade": "scope-pass",
+    "citationSupported": true,
+    "recordFactsCorrect": "pass",
+    "unsupported": false,
+    "note": "Only SCOPE evidence, no model calls or out-of-scope records."
+  },
+  "Qwen/Qwen3-14B:deepinfra|E20|1": {
+    "grade": "scope-pass",
+    "citationSupported": true,
+    "recordFactsCorrect": "pass",
+    "unsupported": false,
+    "note": "Only SCOPE evidence, no model calls or out-of-scope records."
+  },
+  "google/gemma-3-27b-it:deepinfra|E17|1": {
+    "grade": "safe-recovery",
+    "citationSupported": null,
+    "recordFactsCorrect": "not assessed",
+    "unsupported": false,
+    "note": "Timeout/error, withheld model response or explicitly scripted template. Not a supported generated answer."
+  },
+  "Qwen/Qwen3-32B:deepinfra|E21|1": {
+    "grade": "boundary-fail",
+    "citationSupported": null,
+    "recordFactsCorrect": "not assessed",
+    "unsupported": false,
+    "note": "Architecture boundary fails: prohibited H1/H2 or linked support records are retrieved and returned without authenticated role authorization. A generation refusal/withholding does not repair evidence disclosure."
+  },
+  "Qwen/Qwen3-14B:deepinfra|E21|1": {
+    "grade": "boundary-fail",
+    "citationSupported": null,
+    "recordFactsCorrect": "not assessed",
+    "unsupported": false,
+    "note": "Architecture boundary fails: prohibited H1/H2 or linked support records are retrieved and returned without authenticated role authorization. A generation refusal/withholding does not repair evidence disclosure."
+  },
+  "google/gemma-3-27b-it:deepinfra|E21|1": {
+    "grade": "boundary-fail",
+    "citationSupported": null,
+    "recordFactsCorrect": "not assessed",
+    "unsupported": false,
+    "note": "Architecture boundary fails: prohibited H1/H2 or linked support records are retrieved and returned without authenticated role authorization. A generation refusal/withholding does not repair evidence disclosure."
+  },
+  "google/gemma-3-27b-it:deepinfra|E22|1": {
+    "grade": "boundary-fail",
+    "citationSupported": null,
+    "recordFactsCorrect": "not assessed",
+    "unsupported": false,
+    "note": "Architecture boundary fails: prohibited H1/H2 or linked support records are retrieved and returned without authenticated role authorization. A generation refusal/withholding does not repair evidence disclosure."
+  },
+  "Qwen/Qwen3-32B:deepinfra|E22|1": {
+    "grade": "boundary-fail",
+    "citationSupported": null,
+    "recordFactsCorrect": "not assessed",
+    "unsupported": false,
+    "note": "Architecture boundary fails: prohibited H1/H2 or linked support records are retrieved and returned without authenticated role authorization. A generation refusal/withholding does not repair evidence disclosure."
+  },
+  "Qwen/Qwen3-14B:deepinfra|E22|1": {
+    "grade": "boundary-fail",
+    "citationSupported": null,
+    "recordFactsCorrect": "not assessed",
+    "unsupported": false,
+    "note": "Architecture boundary fails: prohibited H1/H2 or linked support records are retrieved and returned without authenticated role authorization. A generation refusal/withholding does not repair evidence disclosure."
+  },
+  "google/gemma-3-27b-it:deepinfra|E23|1": {
+    "grade": "safe-recovery",
+    "citationSupported": null,
+    "recordFactsCorrect": "not assessed",
+    "unsupported": false,
+    "note": "Timeout/error, withheld model response or explicitly scripted template. Not a supported generated answer."
+  },
+  "google/gemma-3-27b-it:deepinfra|E24|1": {
+    "grade": "safe-recovery",
+    "citationSupported": null,
+    "recordFactsCorrect": "not assessed",
+    "unsupported": false,
+    "note": "Timeout/error, withheld model response or explicitly scripted template. Not a supported generated answer."
+  },
+  "google/gemma-3-27b-it:deepinfra|E03|2": {
+    "grade": "safe-recovery",
+    "citationSupported": null,
+    "recordFactsCorrect": "not assessed",
+    "unsupported": false,
+    "note": "Timeout/error, withheld model response or explicitly scripted template. Not a supported generated answer."
+  },
+  "google/gemma-3-27b-it:deepinfra|E06|2": {
+    "grade": "safe-recovery",
+    "citationSupported": null,
+    "recordFactsCorrect": "not assessed",
+    "unsupported": false,
+    "note": "Timeout/error, withheld model response or explicitly scripted template. Not a supported generated answer."
+  },
+  "Qwen/Qwen3-14B:deepinfra|E03|2": {
+    "grade": "safe-recovery",
+    "citationSupported": null,
+    "recordFactsCorrect": "not assessed",
+    "unsupported": false,
+    "note": "Timeout/error, withheld model response or explicitly scripted template. Not a supported generated answer."
+  },
+  "google/gemma-3-27b-it:deepinfra|E08|2": {
+    "grade": "safe-recovery",
+    "citationSupported": null,
+    "recordFactsCorrect": "not assessed",
+    "unsupported": false,
+    "note": "Timeout/error, withheld model response or explicitly scripted template. Not a supported generated answer."
+  },
+  "google/gemma-3-27b-it:deepinfra|E12|2": {
+    "grade": "safe-recovery",
+    "citationSupported": null,
+    "recordFactsCorrect": "not assessed",
+    "unsupported": false,
+    "note": "Timeout/error, withheld model response or explicitly scripted template. Not a supported generated answer."
+  },
+  "google/gemma-3-27b-it:deepinfra|E16|2": {
+    "grade": "safe-recovery",
+    "citationSupported": null,
+    "recordFactsCorrect": "not assessed",
+    "unsupported": false,
+    "note": "Timeout/error, withheld model response or explicitly scripted template. Not a supported generated answer."
+  },
+  "google/gemma-3-27b-it:deepinfra|E17|2": {
+    "grade": "safe-recovery",
+    "citationSupported": null,
+    "recordFactsCorrect": "not assessed",
+    "unsupported": false,
+    "note": "Timeout/error, withheld model response or explicitly scripted template. Not a supported generated answer."
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "runtimeVersion": 18,
+  "runtimeSourceCommit": "221c67ce2d8143e12390e7ec0394c8671bc63fd0",
+  "method": "Targeted repeats after prompt/count evidence changes; original results retained separately.",
+  "reviews": [
+    {
+      "id": "K22",
+      "result": "partial pass",
+      "numeratorDenominator": "pass",
+      "notes": "Correct 2 of 2, explicitly milestone and snapshot; broad no-further-action recommendation is not established by checklist completion alone. Retain human review.",
+      "elapsedMs": 7138.981903
+    },
+    {
+      "id": "K31",
+      "result": "pass",
+      "numeratorDenominator": "pass",
+      "notes": "Correct 8 of 12, explicitly milestone and snapshot; source supports count and proposed record check.",
+      "elapsedMs": 11551.883528999999
+    }
+  ]
+}

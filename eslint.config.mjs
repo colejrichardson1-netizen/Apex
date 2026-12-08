@@ -14,14 +14,6 @@ const eslintConfig = defineConfig([
     "work/**",
   ]),
   {
-    // Existing demo code uses dynamic fixture and API shapes. Enforce strict
-    // no-explicit-any for new code, while preserving the imported app.
-    files: ["app/**/*.{ts,tsx,js}"],
-    rules: {
-      "@typescript-eslint/no-explicit-any": "off",
-    },
-  },
-  {
     files: ["components/ui/**/*.{ts,tsx}", "hooks/use-mobile.ts"],
     rules: {
       // These files are vendored verbatim from shadcn@4.17.0. Keep the

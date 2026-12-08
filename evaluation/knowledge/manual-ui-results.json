@@ -1,0 +1,18 @@
+{
+  "environment": "managed local browser preview",
+  "checks": [
+    {
+      "name": "Knowledge Library shows five original policies and eight separately labeled GitLab references",
+      "result": "pass"
+    },
+    {
+      "name": "Search GitLab Onboarding then open source dialog: excerpts, original URL, license, modification notice and unverified metadata visible",
+      "result": "pass"
+    },
+    {
+      "name": "Ask Apex preview retrieves Security awareness counts complete8/assigned12 alongside unchanged52/96SUMMARY",
+      "result": "pass"
+    }
+  ],
+  "limitations": "Desktop preview inspection; not a new-hire/manager UI or mobile usability study."
+}

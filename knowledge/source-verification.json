@@ -1,0 +1,10 @@
+{
+ "importedAt":"2026-11-14",
+ "method":"Direct retrieval of eight public handbook HTML pages; selection of 43 paragraphs/list items; navigation stripped and whitespace normalized. All 43 imported strings compared exactly to their retrieved source text.",
+ "originalSourceMatchCount":43,
+ "licenseVerificationUrl":"https://handbook.gitlab.com/handbook/about/handbook-usage/",
+ "license":"CC-BY-SA-4.0",
+ "ownerPublicationReviewDates":"Page-level owners and publication/review dates not verified; null fields retained rather than guessed.",
+ "notImported":"Entire handbook, private GitLab resources, employee data or actual training completion records.",
+ "approval":"External references only; no GitLab procedure adopted as Apex policy."
+}

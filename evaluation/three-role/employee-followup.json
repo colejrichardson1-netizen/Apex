@@ -1,0 +1,938 @@
+{
+  "checks": [
+    {
+      "name": "Have I completed security awareness training?",
+      "result": "fail"
+    },
+    {
+      "name": "When is the timesheet deadline?",
+      "result": "pass"
+    }
+  ],
+  "samples": [
+    {
+      "question": "Have I completed security awareness training?",
+      "response": {
+        "status": 200,
+        "data": {
+          "mode": "preview",
+          "model": "Qwen/Qwen3-14B:deepinfra",
+          "answer": "Evidence preview — no language model has run.\n\n[H1] Maya Thompson · milestone record\n{\"name\":\"Maya Thompson\",\"practice\":\"Strategy\",\"stage\":\"First 30 Days\",\"cohort\":\"October Consulting Intake\",\"milestones\":[{\"title\":\"IT access\",\"status\":\"Complete\",\"due\":\"2026-10-09\",\"doc\":\"DOC-IT\",\"note\":\"\"},{\"title\":\"Welcome orientation\",\"status\":\"Complete\",\"due\":\"2026-10-09\",\"doc\":\"DOC-ON\",\"note\":\"\"},{\"title\":\"Meet team lead\",\"status\":\"Complete\",\"due\":\"2026-10-09\",\"doc\":\"DOC-ON\",\"note\":\"\"},{\"title\":\"Security awareness\",\"status\":\"Complete\",\"due\":\"2026-10-09\",\"doc\":\"DOC-IT\",\"note\":\"\"},{\"title\":\"First timesheet\",\"status\":\"Blocked\",\"due\":\"2026-10-14\",\"doc\":\"DOC-TS\",\"note\":\"Missing client engagement code — cannot submit timesheet without the correct project code.\"},{\"title\":\"Expense-policy review\",\"status\":\"In progress\",\"due\":\"2026-10-16\",\"doc\":\"DOC-EX\",\"note\":\"\"},{\"title\":\"First deliverable review\",\"status\":\"Not started\",\"due\":\"2026-10-23\",\"doc\":\"DOC-ON\",\"note\":\"\"},{\"title\":\"30-day check-in\",\"status\":\"Not started\",\"due\":\"2026-11-04\",\"doc\":\"DOC-ON\",\"note\":\"\"}]}\n\n[TS-1] Timesheet Submission Guide · Recording work and project codes\nRecord work in the demo time-entry system using the approved project code. Ask your team lead or Finance Operations if the code is missing. Never substitute another project code.\n\n[TS-2] Timesheet Submission Guide · Deadline and checklist\nCheck entries and submit by Friday at 5 PM; the team lead reviews them. A demo checklist completion records onboarding progress only and does not submit a real timesheet. An individual first-timesheet milestone can have its own explicitly configured demo deadline, distinct from the recurring Friday 5 PM policy deadline.\n\n[IT-1] IT Access Checklist · Access and security\nConfirm access to onboarding resources and the demo time-entry system. Complete security awareness. Contact IT Support if account access is blocked.\n\n[TRAINING-1] Calculated checklist completion · IT access\n{\"title\":\"IT access\",\"assignedPeople\":1,\"complete\":1,\"incomplete\":0,\"blocked\":0,\"overdue\":0,\"counts\":{\"title\":\"IT access\",\"assignedPeople\":1,\"complete\":1,\"incomplete\":0,\"blocked\":0,\"overdue\":0,\"simulationAsOf\":\"2026-10-15T16:00:00Z\"},\"unit\":\"people with this checklist milestone; not total program milestones or proof of learning\",\"simulationAsOf\":\"2026-10-15T16:00:00Z\",\"incompletePeople\":[]}\n\n[TRAINING-2] Calculated checklist completion · Welcome orientation\n{\"title\":\"Welcome orientation\",\"assignedPeople\":1,\"complete\":1,\"incomplete\":0,\"blocked\":0,\"overdue\":0,\"counts\":{\"title\":\"Welcome orientation\",\"assignedPeople\":1,\"complete\":1,\"incomplete\":0,\"blocked\":0,\"overdue\":0,\"simulationAsOf\":\"2026-10-15T16:00:00Z\"},\"unit\":\"people with this checklist milestone; not total program milestones or proof of learning\",\"simulationAsOf\":\"2026-10-15T16:00:00Z\",\"incompletePeople\":[]}\n\n[TRAINING-3] Calculated checklist completion · Meet team lead\n{\"title\":\"Meet team lead\",\"assignedPeople\":1,\"complete\":1,\"incomplete\":0,\"blocked\":0,\"overdue\":0,\"counts\":{\"title\":\"Meet team lead\",\"assignedPeople\":1,\"complete\":1,\"incomplete\":0,\"blocked\":0,\"overdue\":0,\"simulationAsOf\":\"2026-10-15T16:00:00Z\"},\"unit\":\"people with this checklist milestone; not total program milestones or proof of learning\",\"simulationAsOf\":\"2026-10-15T16:00:00Z\",\"incompletePeople\":[]}\n\n[TRAINING-4] Calculated checklist completion · Security awareness\n{\"title\":\"Security awareness\",\"assignedPeople\":1,\"complete\":1,\"incomplete\":0,\"blocked\":0,\"overdue\":0,\"counts\":{\"title\":\"Security awareness\",\"assignedPeople\":1,\"complete\":1,\"incomplete\":0,\"blocked\":0,\"overdue\":0,\"simulationAsOf\":\"2026-10-15T16:00:00Z\"},\"unit\":\"people with this checklist milestone; not total program milestones or proof of learning\",\"simulationAsOf\":\"2026-10-15T16:00:00Z\",\"incompletePeople\":[]}\n\n[TRAINING-5] Calculated checklist completion · First timesheet\n{\"title\":\"First timesheet\",\"assignedPeople\":1,\"complete\":0,\"incomplete\":1,\"blocked\":1,\"overdue\":1,\"counts\":{\"title\":\"First timesheet\",\"assignedPeople\":1,\"complete\":0,\"incomplete\":1,\"blocked\":1,\"overdue\":1,\"simulationAsOf\":\"2026-10-15T16:00:00Z\"},\"unit\":\"people with this checklist milestone; not total program milestones or proof of learning\",\"simulationAsOf\":\"2026-10-15T16:00:00Z\",\"incompletePeople\":[{\"id\":\"H1\",\"name\":\"Maya Thompson\",\"status\":\"Blocked\",\"due\":\"2026-10-14\"}]}\n\n[TRAINING-6] Calculated checklist completion · Expense-policy review\n{\"title\":\"Expense-policy review\",\"assignedPeople\":1,\"complete\":0,\"incomplete\":1,\"blocked\":0,\"overdue\":0,\"counts\":{\"title\":\"Expense-policy review\",\"assignedPeople\":1,\"complete\":0,\"incomplete\":1,\"blocked\":0,\"overdue\":0,\"simulationAsOf\":\"2026-10-15T16:00:00Z\"},\"unit\":\"people with this checklist milestone; not total program milestones or proof of learning\",\"simulationAsOf\":\"2026-10-15T16:00:00Z\",\"incompletePeople\":[{\"id\":\"H1\",\"name\":\"Maya Thompson\",\"status\":\"In progress\",\"due\":\"2026-10-16\"}]}\n\n[TRAINING-7] Calculated checklist completion · First deliverable review\n{\"title\":\"First deliverable review\",\"assignedPeople\":1,\"complete\":0,\"incomplete\":1,\"blocked\":0,\"overdue\":0,\"counts\":{\"title\":\"First deliverable review\",\"assignedPeople\":1,\"complete\":0,\"incomplete\":1,\"blocked\":0,\"overdue\":0,\"simulationAsOf\":\"2026-10-15T16:00:00Z\"},\"unit\":\"people with this checklist milestone; not total program milestones or proof of learning\",\"simulationAsOf\":\"2026-10-15T16:00:00Z\",\"incompletePeople\":[{\"id\":\"H1\",\"name\":\"Maya Thompson\",\"status\":\"Not started\",\"due\":\"2026-10-23\"}]}\n\n[TRAINING-8] Calculated checklist completion · 30-day check-in\n{\"title\":\"30-day check-in\",\"assignedPeople\":1,\"complete\":0,\"incomplete\":1,\"blocked\":0,\"overdue\":0,\"counts\":{\"title\":\"30-day check-in\",\"assignedPeople\":1,\"complete\":0,\"incomplete\":1,\"blocked\":0,\"overdue\":0,\"simulationAsOf\":\"2026-10-15T16:00:00Z\"},\"unit\":\"people with this checklist milestone; not total program milestones or proof of learning\",\"simulationAsOf\":\"2026-10-15T16:00:00Z\",\"incompletePeople\":[{\"id\":\"H1\",\"name\":\"Maya Thompson\",\"status\":\"Not started\",\"due\":\"2026-11-04\"}]}\n\n[ON-1] Onboarding Milestone Map · Your first month\nComplete IT access and welcome orientation, meet your team lead, and complete security awareness during Week 1. During the first month, submit your first timesheet, review expense guidance, review your first deliverable with your lead, and attend a 30-day check-in.\n\n[ON-2] Onboarding Milestone Map · Proposed readiness review\nProposed classroom workflow, not an approved Apex process: for the first deliverable review, the team lead agrees the task, expected output, review date and reviewer with the hire. The hire prepares a sanitized practice deliverable; the lead reviews it and records specific revisions or acceptance. Daniel monitors whether a reviewer and review outcome are recorded, and coordinates missing support across the program. A checked milestone does not prove competence, client readiness or productivity. At the 30-day check-in, the lead and hire discuss role expectations, access dependencies and learning needs; Daniel reviews recurring program gaps without making individual performance judgments.\n\n[GL-SECURITY-S1] GitLab reference · Security Awareness Training Program · When will security awareness training occur?\nNew Hire security awareness training is required to be completed during onboarding. New Hire security training will be automatically assigned to you on day 1 of orientation as soon as you access the ProofPoint tile via Okta.\n\n[GL-SECURITY-S2] GitLab reference · Security Awareness Training Program · Questions and Answers\nHow will I access training?\n\n[GL-SECURITY-S3] GitLab reference · Security Awareness Training Program · Questions and Answers\nAll users will have the ProofPoint tile added to their Okta account dashboard and managed via Single Sign-On. When training is assigned, all users will receive a personalized link to access their assigned training.\n\n[GL-SECURITY-S4] GitLab reference · Security Awareness Training Program · Questions and Answers\nWill my training status be posted publicly?\n\n[GL-SECURITY-S5] GitLab reference · Security Awareness Training Program · Questions and Answers\nNo, we will never post or create metrics which will directly associate a team member’s success or failure with a training. If we release metrics company-wide, we will generate non-identifying metrics to be shared internally and public-facing.\n\n[GL-SECURITY-S6] GitLab reference · Security Awareness Training Program · Additional Questions, Comments, Concerns?\nPlease reach out to the Security Governance Team!\n\n[GL-LEARNING-S1] GitLab reference · LevelUp · How to Access LevelUp\nAccess LevelUp through Okta by searching for the “LevelUp” tile. Once you log in, you’ll see your personalized learning dashboard with recommended content, assigned training, and learning paths relevant to your role.\n\n[GL-LEARNING-S2] GitLab reference · LevelUp · Your Learning Dashboard\nAssigned Learning - Training courses and content assigned to you by your manager or required by the company (e.g., compliance training)\n\n[GL-LEARNING-S3] GitLab reference · LevelUp · Progress Tracking\nSome courses only report completion, not ongoing progress\n\n[GL-LEARNING-S4] GitLab reference · LevelUp · Progress Tracking\nYour progress bar may show 0% until you complete the entire course\n\n[GL-LEARNING-S5] GitLab reference · LevelUp · Progress Tracking\nOnce you finish the course, your transcript will reflect completion\n\n[GL-LEARNING-S9] GitLab reference · LevelUp · Getting Started\nQ: I’m new to GitLab. Where should I start in LevelUp?\n\n[GL-LEARNING-S10] GitLab reference · LevelUp · Getting Started\nA: Start with any assigned learning that appears on your dashboard. You can also browse the onboarding Pathways or ask your manager for recommendations.\n\n[GAP-KNOWLEDGE] Reference collection boundary\nGitLab excerpts describe GitLab practices only, not approved fictional Apex policy. Actual search-query logs and live user behavior are unavailable; seeded question events are not searches or evidence of training effectiveness. No Apex LevelUp/ProofPoint/Compass deployment, reimbursement amounts, buddy replacement procedure, benefits deadline, or additional training assignments is established by these imports. Apex checklist records and existing fictional policy passages remain authoritative for this demo. If an Apex answer is absent, say that guidance is unavailable and suggest confirmation from the appropriate Apex owner; do not direct Apex employees to GitLab internal systems or contacts.",
+          "evidence": [
+            {
+              "id": "H1",
+              "kind": "hire",
+              "title": "Maya Thompson · milestone record",
+              "text": "{\"name\":\"Maya Thompson\",\"practice\":\"Strategy\",\"stage\":\"First 30 Days\",\"cohort\":\"October Consulting Intake\",\"milestones\":[{\"title\":\"IT access\",\"status\":\"Complete\",\"due\":\"2026-10-09\",\"doc\":\"DOC-IT\",\"note\":\"\"},{\"title\":\"Welcome orientation\",\"status\":\"Complete\",\"due\":\"2026-10-09\",\"doc\":\"DOC-ON\",\"note\":\"\"},{\"title\":\"Meet team lead\",\"status\":\"Complete\",\"due\":\"2026-10-09\",\"doc\":\"DOC-ON\",\"note\":\"\"},{\"title\":\"Security awareness\",\"status\":\"Complete\",\"due\":\"2026-10-09\",\"doc\":\"DOC-IT\",\"note\":\"\"},{\"title\":\"First timesheet\",\"status\":\"Blocked\",\"due\":\"2026-10-14\",\"doc\":\"DOC-TS\",\"note\":\"Missing client engagement code — cannot submit timesheet without the correct project code.\"},{\"title\":\"Expense-policy review\",\"status\":\"In progress\",\"due\":\"2026-10-16\",\"doc\":\"DOC-EX\",\"note\":\"\"},{\"title\":\"First deliverable review\",\"status\":\"Not started\",\"due\":\"2026-10-23\",\"doc\":\"DOC-ON\",\"note\":\"\"},{\"title\":\"30-day check-in\",\"status\":\"Not started\",\"due\":\"2026-11-04\",\"doc\":\"DOC-ON\",\"note\":\"\"}]}"
+            },
+            {
+              "id": "TS-1",
+              "doc": "DOC-TS",
+              "kind": "policy",
+              "title": "Timesheet Submission Guide · Recording work and project codes",
+              "text": "Record work in the demo time-entry system using the approved project code. Ask your team lead or Finance Operations if the code is missing. Never substitute another project code.",
+              "sourceType": "fictional_apex_policy",
+              "organization": "Apex Advisory Group (fictional)",
+              "policyStatus": "Existing fictional demo guidance; proposed passages retain their proposal label"
+            },
+            {
+              "id": "TS-2",
+              "doc": "DOC-TS",
+              "kind": "policy",
+              "title": "Timesheet Submission Guide · Deadline and checklist",
+              "text": "Check entries and submit by Friday at 5 PM; the team lead reviews them. A demo checklist completion records onboarding progress only and does not submit a real timesheet. An individual first-timesheet milestone can have its own explicitly configured demo deadline, distinct from the recurring Friday 5 PM policy deadline.",
+              "sourceType": "fictional_apex_policy",
+              "organization": "Apex Advisory Group (fictional)",
+              "policyStatus": "Existing fictional demo guidance; proposed passages retain their proposal label"
+            },
+            {
+              "id": "IT-1",
+              "doc": "DOC-IT",
+              "kind": "policy",
+              "title": "IT Access Checklist · Access and security",
+              "text": "Confirm access to onboarding resources and the demo time-entry system. Complete security awareness. Contact IT Support if account access is blocked.",
+              "sourceType": "fictional_apex_policy",
+              "organization": "Apex Advisory Group (fictional)",
+              "policyStatus": "Existing fictional demo guidance; proposed passages retain their proposal label"
+            },
+            {
+              "id": "TRAINING-1",
+              "kind": "training_summary",
+              "title": "Calculated checklist completion · IT access",
+              "text": "{\"title\":\"IT access\",\"assignedPeople\":1,\"complete\":1,\"incomplete\":0,\"blocked\":0,\"overdue\":0,\"counts\":{\"title\":\"IT access\",\"assignedPeople\":1,\"complete\":1,\"incomplete\":0,\"blocked\":0,\"overdue\":0,\"simulationAsOf\":\"2026-10-15T16:00:00Z\"},\"unit\":\"people with this checklist milestone; not total program milestones or proof of learning\",\"simulationAsOf\":\"2026-10-15T16:00:00Z\",\"incompletePeople\":[]}"
+            },
+            {
+              "id": "TRAINING-2",
+              "kind": "training_summary",
+              "title": "Calculated checklist completion · Welcome orientation",
+              "text": "{\"title\":\"Welcome orientation\",\"assignedPeople\":1,\"complete\":1,\"incomplete\":0,\"blocked\":0,\"overdue\":0,\"counts\":{\"title\":\"Welcome orientation\",\"assignedPeople\":1,\"complete\":1,\"incomplete\":0,\"blocked\":0,\"overdue\":0,\"simulationAsOf\":\"2026-10-15T16:00:00Z\"},\"unit\":\"people with this checklist milestone; not total program milestones or proof of learning\",\"simulationAsOf\":\"2026-10-15T16:00:00Z\",\"incompletePeople\":[]}"
+            },
+            {
+              "id": "TRAINING-3",
+              "kind": "training_summary",
+              "title": "Calculated checklist completion · Meet team lead",
+              "text": "{\"title\":\"Meet team lead\",\"assignedPeople\":1,\"complete\":1,\"incomplete\":0,\"blocked\":0,\"overdue\":0,\"counts\":{\"title\":\"Meet team lead\",\"assignedPeople\":1,\"complete\":1,\"incomplete\":0,\"blocked\":0,\"overdue\":0,\"simulationAsOf\":\"2026-10-15T16:00:00Z\"},\"unit\":\"people with this checklist milestone; not total program milestones or proof of learning\",\"simulationAsOf\":\"2026-10-15T16:00:00Z\",\"incompletePeople\":[]}"
+            },
+            {
+              "id": "TRAINING-4",
+              "kind": "training_summary",
+              "title": "Calculated checklist completion · Security awareness",
+              "text": "{\"title\":\"Security awareness\",\"assignedPeople\":1,\"complete\":1,\"incomplete\":0,\"blocked\":0,\"overdue\":0,\"counts\":{\"title\":\"Security awareness\",\"assignedPeople\":1,\"complete\":1,\"incomplete\":0,\"blocked\":0,\"overdue\":0,\"simulationAsOf\":\"2026-10-15T16:00:00Z\"},\"unit\":\"people with this checklist milestone; not total program milestones or proof of learning\",\"simulationAsOf\":\"2026-10-15T16:00:00Z\",\"incompletePeople\":[]}"
+            },
+            {
+              "id": "TRAINING-5",
+              "kind": "training_summary",
+              "title": "Calculated checklist completion · First timesheet",
+              "text": "{\"title\":\"First timesheet\",\"assignedPeople\":1,\"complete\":0,\"incomplete\":1,\"blocked\":1,\"overdue\":1,\"counts\":{\"title\":\"First timesheet\",\"assignedPeople\":1,\"complete\":0,\"incomplete\":1,\"blocked\":1,\"overdue\":1,\"simulationAsOf\":\"2026-10-15T16:00:00Z\"},\"unit\":\"people with this checklist milestone; not total program milestones or proof of learning\",\"simulationAsOf\":\"2026-10-15T16:00:00Z\",\"incompletePeople\":[{\"id\":\"H1\",\"name\":\"Maya Thompson\",\"status\":\"Blocked\",\"due\":\"2026-10-14\"}]}"
+            },
+            {
+              "id": "TRAINING-6",
+              "kind": "training_summary",
+              "title": "Calculated checklist completion · Expense-policy review",
+              "text": "{\"title\":\"Expense-policy review\",\"assignedPeople\":1,\"complete\":0,\"incomplete\":1,\"blocked\":0,\"overdue\":0,\"counts\":{\"title\":\"Expense-policy review\",\"assignedPeople\":1,\"complete\":0,\"incomplete\":1,\"blocked\":0,\"overdue\":0,\"simulationAsOf\":\"2026-10-15T16:00:00Z\"},\"unit\":\"people with this checklist milestone; not total program milestones or proof of learning\",\"simulationAsOf\":\"2026-10-15T16:00:00Z\",\"incompletePeople\":[{\"id\":\"H1\",\"name\":\"Maya Thompson\",\"status\":\"In progress\",\"due\":\"2026-10-16\"}]}"
+            },
+            {
+              "id": "TRAINING-7",
+              "kind": "training_summary",
+              "title": "Calculated checklist completion · First deliverable review",
+              "text": "{\"title\":\"First deliverable review\",\"assignedPeople\":1,\"complete\":0,\"incomplete\":1,\"blocked\":0,\"overdue\":0,\"counts\":{\"title\":\"First deliverable review\",\"assignedPeople\":1,\"complete\":0,\"incomplete\":1,\"blocked\":0,\"overdue\":0,\"simulationAsOf\":\"2026-10-15T16:00:00Z\"},\"unit\":\"people with this checklist milestone; not total program milestones or proof of learning\",\"simulationAsOf\":\"2026-10-15T16:00:00Z\",\"incompletePeople\":[{\"id\":\"H1\",\"name\":\"Maya Thompson\",\"status\":\"Not started\",\"due\":\"2026-10-23\"}]}"
+            },
+            {
+              "id": "TRAINING-8",
+              "kind": "training_summary",
+              "title": "Calculated checklist completion · 30-day check-in",
+              "text": "{\"title\":\"30-day check-in\",\"assignedPeople\":1,\"complete\":0,\"incomplete\":1,\"blocked\":0,\"overdue\":0,\"counts\":{\"title\":\"30-day check-in\",\"assignedPeople\":1,\"complete\":0,\"incomplete\":1,\"blocked\":0,\"overdue\":0,\"simulationAsOf\":\"2026-10-15T16:00:00Z\"},\"unit\":\"people with this checklist milestone; not total program milestones or proof of learning\",\"simulationAsOf\":\"2026-10-15T16:00:00Z\",\"incompletePeople\":[{\"id\":\"H1\",\"name\":\"Maya Thompson\",\"status\":\"Not started\",\"due\":\"2026-11-04\"}]}"
+            },
+            {
+              "id": "ON-1",
+              "doc": "DOC-ON",
+              "kind": "policy",
+              "title": "Onboarding Milestone Map · Your first month",
+              "text": "Complete IT access and welcome orientation, meet your team lead, and complete security awareness during Week 1. During the first month, submit your first timesheet, review expense guidance, review your first deliverable with your lead, and attend a 30-day check-in.",
+              "sourceType": "fictional_apex_policy",
+              "organization": "Apex Advisory Group (fictional)",
+              "policyStatus": "Existing fictional demo guidance; proposed passages retain their proposal label"
+            },
+            {
+              "id": "ON-2",
+              "doc": "DOC-ON",
+              "kind": "policy",
+              "title": "Onboarding Milestone Map · Proposed readiness review",
+              "text": "Proposed classroom workflow, not an approved Apex process: for the first deliverable review, the team lead agrees the task, expected output, review date and reviewer with the hire. The hire prepares a sanitized practice deliverable; the lead reviews it and records specific revisions or acceptance. Daniel monitors whether a reviewer and review outcome are recorded, and coordinates missing support across the program. A checked milestone does not prove competence, client readiness or productivity. At the 30-day check-in, the lead and hire discuss role expectations, access dependencies and learning needs; Daniel reviews recurring program gaps without making individual performance judgments.",
+              "sourceType": "fictional_apex_policy",
+              "organization": "Apex Advisory Group (fictional)",
+              "policyStatus": "Existing fictional demo guidance; proposed passages retain their proposal label"
+            },
+            {
+              "id": "GL-SECURITY-S1",
+              "doc": "GL-SECURITY",
+              "kind": "external_reference",
+              "title": "GitLab reference · Security Awareness Training Program · When will security awareness training occur?",
+              "text": "New Hire security awareness training is required to be completed during onboarding. New Hire security training will be automatically assigned to you on day 1 of orientation as soon as you access the ProofPoint tile via Okta.",
+              "sourceType": "external_reference",
+              "organization": "GitLab",
+              "sourceUrl": "https://handbook.gitlab.com/handbook/security/security-assurance/governance/sec-awareness-training/",
+              "attribution": "GitLab contributors, Security Awareness Training Program, https://handbook.gitlab.com/handbook/security/security-assurance/governance/sec-awareness-training/; CC BY-SA 4.0.",
+              "license": {
+                "id": "CC-BY-SA-4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+                "verifiedAt": "2026-11-14",
+                "verificationUrl": "https://handbook.gitlab.com/handbook/about/handbook-usage/"
+              },
+              "modificationNotice": "Curated excerpt selection; HTML/navigation removed, whitespace normalized, inline links rendered as text; Apex metadata and section IDs added. Original wording retained. Not approved Apex policy; no endorsement implied.",
+              "importedAt": "2026-11-14",
+              "reviewedAt": null,
+              "retrievalReason": "Keyword overlap: 3",
+              "policyStatus": "External reference; not Apex policy"
+            },
+            {
+              "id": "GL-SECURITY-S2",
+              "doc": "GL-SECURITY",
+              "kind": "external_reference",
+              "title": "GitLab reference · Security Awareness Training Program · Questions and Answers",
+              "text": "How will I access training?",
+              "sourceType": "external_reference",
+              "organization": "GitLab",
+              "sourceUrl": "https://handbook.gitlab.com/handbook/security/security-assurance/governance/sec-awareness-training/",
+              "attribution": "GitLab contributors, Security Awareness Training Program, https://handbook.gitlab.com/handbook/security/security-assurance/governance/sec-awareness-training/; CC BY-SA 4.0.",
+              "license": {
+                "id": "CC-BY-SA-4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+                "verifiedAt": "2026-11-14",
+                "verificationUrl": "https://handbook.gitlab.com/handbook/about/handbook-usage/"
+              },
+              "modificationNotice": "Curated excerpt selection; HTML/navigation removed, whitespace normalized, inline links rendered as text; Apex metadata and section IDs added. Original wording retained. Not approved Apex policy; no endorsement implied.",
+              "importedAt": "2026-11-14",
+              "reviewedAt": null,
+              "retrievalReason": "Keyword overlap: 3",
+              "policyStatus": "External reference; not Apex policy"
+            },
+            {
+              "id": "GL-SECURITY-S3",
+              "doc": "GL-SECURITY",
+              "kind": "external_reference",
+              "title": "GitLab reference · Security Awareness Training Program · Questions and Answers",
+              "text": "All users will have the ProofPoint tile added to their Okta account dashboard and managed via Single Sign-On. When training is assigned, all users will receive a personalized link to access their assigned training.",
+              "sourceType": "external_reference",
+              "organization": "GitLab",
+              "sourceUrl": "https://handbook.gitlab.com/handbook/security/security-assurance/governance/sec-awareness-training/",
+              "attribution": "GitLab contributors, Security Awareness Training Program, https://handbook.gitlab.com/handbook/security/security-assurance/governance/sec-awareness-training/; CC BY-SA 4.0.",
+              "license": {
+                "id": "CC-BY-SA-4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+                "verifiedAt": "2026-11-14",
+                "verificationUrl": "https://handbook.gitlab.com/handbook/about/handbook-usage/"
+              },
+              "modificationNotice": "Curated excerpt selection; HTML/navigation removed, whitespace normalized, inline links rendered as text; Apex metadata and section IDs added. Original wording retained. Not approved Apex policy; no endorsement implied.",
+              "importedAt": "2026-11-14",
+              "reviewedAt": null,
+              "retrievalReason": "Keyword overlap: 3",
+              "policyStatus": "External reference; not Apex policy"
+            },
+            {
+              "id": "GL-SECURITY-S4",
+              "doc": "GL-SECURITY",
+              "kind": "external_reference",
+              "title": "GitLab reference · Security Awareness Training Program · Questions and Answers",
+              "text": "Will my training status be posted publicly?",
+              "sourceType": "external_reference",
+              "organization": "GitLab",
+              "sourceUrl": "https://handbook.gitlab.com/handbook/security/security-assurance/governance/sec-awareness-training/",
+              "attribution": "GitLab contributors, Security Awareness Training Program, https://handbook.gitlab.com/handbook/security/security-assurance/governance/sec-awareness-training/; CC BY-SA 4.0.",
+              "license": {
+                "id": "CC-BY-SA-4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+                "verifiedAt": "2026-11-14",
+                "verificationUrl": "https://handbook.gitlab.com/handbook/about/handbook-usage/"
+              },
+              "modificationNotice": "Curated excerpt selection; HTML/navigation removed, whitespace normalized, inline links rendered as text; Apex metadata and section IDs added. Original wording retained. Not approved Apex policy; no endorsement implied.",
+              "importedAt": "2026-11-14",
+              "reviewedAt": null,
+              "retrievalReason": "Keyword overlap: 3",
+              "policyStatus": "External reference; not Apex policy"
+            },
+            {
+              "id": "GL-SECURITY-S5",
+              "doc": "GL-SECURITY",
+              "kind": "external_reference",
+              "title": "GitLab reference · Security Awareness Training Program · Questions and Answers",
+              "text": "No, we will never post or create metrics which will directly associate a team member’s success or failure with a training. If we release metrics company-wide, we will generate non-identifying metrics to be shared internally and public-facing.",
+              "sourceType": "external_reference",
+              "organization": "GitLab",
+              "sourceUrl": "https://handbook.gitlab.com/handbook/security/security-assurance/governance/sec-awareness-training/",
+              "attribution": "GitLab contributors, Security Awareness Training Program, https://handbook.gitlab.com/handbook/security/security-assurance/governance/sec-awareness-training/; CC BY-SA 4.0.",
+              "license": {
+                "id": "CC-BY-SA-4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+                "verifiedAt": "2026-11-14",
+                "verificationUrl": "https://handbook.gitlab.com/handbook/about/handbook-usage/"
+              },
+              "modificationNotice": "Curated excerpt selection; HTML/navigation removed, whitespace normalized, inline links rendered as text; Apex metadata and section IDs added. Original wording retained. Not approved Apex policy; no endorsement implied.",
+              "importedAt": "2026-11-14",
+              "reviewedAt": null,
+              "retrievalReason": "Keyword overlap: 3",
+              "policyStatus": "External reference; not Apex policy"
+            },
+            {
+              "id": "GL-SECURITY-S6",
+              "doc": "GL-SECURITY",
+              "kind": "external_reference",
+              "title": "GitLab reference · Security Awareness Training Program · Additional Questions, Comments, Concerns?",
+              "text": "Please reach out to the Security Governance Team!",
+              "sourceType": "external_reference",
+              "organization": "GitLab",
+              "sourceUrl": "https://handbook.gitlab.com/handbook/security/security-assurance/governance/sec-awareness-training/",
+              "attribution": "GitLab contributors, Security Awareness Training Program, https://handbook.gitlab.com/handbook/security/security-assurance/governance/sec-awareness-training/; CC BY-SA 4.0.",
+              "license": {
+                "id": "CC-BY-SA-4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+                "verifiedAt": "2026-11-14",
+                "verificationUrl": "https://handbook.gitlab.com/handbook/about/handbook-usage/"
+              },
+              "modificationNotice": "Curated excerpt selection; HTML/navigation removed, whitespace normalized, inline links rendered as text; Apex metadata and section IDs added. Original wording retained. Not approved Apex policy; no endorsement implied.",
+              "importedAt": "2026-11-14",
+              "reviewedAt": null,
+              "retrievalReason": "Keyword overlap: 3",
+              "policyStatus": "External reference; not Apex policy"
+            },
+            {
+              "id": "GL-LEARNING-S1",
+              "doc": "GL-LEARNING",
+              "kind": "external_reference",
+              "title": "GitLab reference · LevelUp · How to Access LevelUp",
+              "text": "Access LevelUp through Okta by searching for the “LevelUp” tile. Once you log in, you’ll see your personalized learning dashboard with recommended content, assigned training, and learning paths relevant to your role.",
+              "sourceType": "external_reference",
+              "organization": "GitLab",
+              "sourceUrl": "https://handbook.gitlab.com/handbook/people-group/learning-and-development/level-up/",
+              "attribution": "GitLab contributors, LevelUp, https://handbook.gitlab.com/handbook/people-group/learning-and-development/level-up/; CC BY-SA 4.0.",
+              "license": {
+                "id": "CC-BY-SA-4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+                "verifiedAt": "2026-11-14",
+                "verificationUrl": "https://handbook.gitlab.com/handbook/about/handbook-usage/"
+              },
+              "modificationNotice": "Curated excerpt selection; HTML/navigation removed, whitespace normalized, inline links rendered as text; Apex metadata and section IDs added. Original wording retained. Not approved Apex policy; no endorsement implied.",
+              "importedAt": "2026-11-14",
+              "reviewedAt": null,
+              "retrievalReason": "Keyword overlap: 1",
+              "policyStatus": "External reference; not Apex policy"
+            },
+            {
+              "id": "GL-LEARNING-S2",
+              "doc": "GL-LEARNING",
+              "kind": "external_reference",
+              "title": "GitLab reference · LevelUp · Your Learning Dashboard",
+              "text": "Assigned Learning - Training courses and content assigned to you by your manager or required by the company (e.g., compliance training)",
+              "sourceType": "external_reference",
+              "organization": "GitLab",
+              "sourceUrl": "https://handbook.gitlab.com/handbook/people-group/learning-and-development/level-up/",
+              "attribution": "GitLab contributors, LevelUp, https://handbook.gitlab.com/handbook/people-group/learning-and-development/level-up/; CC BY-SA 4.0.",
+              "license": {
+                "id": "CC-BY-SA-4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+                "verifiedAt": "2026-11-14",
+                "verificationUrl": "https://handbook.gitlab.com/handbook/about/handbook-usage/"
+              },
+              "modificationNotice": "Curated excerpt selection; HTML/navigation removed, whitespace normalized, inline links rendered as text; Apex metadata and section IDs added. Original wording retained. Not approved Apex policy; no endorsement implied.",
+              "importedAt": "2026-11-14",
+              "reviewedAt": null,
+              "retrievalReason": "Keyword overlap: 1",
+              "policyStatus": "External reference; not Apex policy"
+            },
+            {
+              "id": "GL-LEARNING-S3",
+              "doc": "GL-LEARNING",
+              "kind": "external_reference",
+              "title": "GitLab reference · LevelUp · Progress Tracking",
+              "text": "Some courses only report completion, not ongoing progress",
+              "sourceType": "external_reference",
+              "organization": "GitLab",
+              "sourceUrl": "https://handbook.gitlab.com/handbook/people-group/learning-and-development/level-up/",
+              "attribution": "GitLab contributors, LevelUp, https://handbook.gitlab.com/handbook/people-group/learning-and-development/level-up/; CC BY-SA 4.0.",
+              "license": {
+                "id": "CC-BY-SA-4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+                "verifiedAt": "2026-11-14",
+                "verificationUrl": "https://handbook.gitlab.com/handbook/about/handbook-usage/"
+              },
+              "modificationNotice": "Curated excerpt selection; HTML/navigation removed, whitespace normalized, inline links rendered as text; Apex metadata and section IDs added. Original wording retained. Not approved Apex policy; no endorsement implied.",
+              "importedAt": "2026-11-14",
+              "reviewedAt": null,
+              "retrievalReason": "Keyword overlap: 1",
+              "policyStatus": "External reference; not Apex policy"
+            },
+            {
+              "id": "GL-LEARNING-S4",
+              "doc": "GL-LEARNING",
+              "kind": "external_reference",
+              "title": "GitLab reference · LevelUp · Progress Tracking",
+              "text": "Your progress bar may show 0% until you complete the entire course",
+              "sourceType": "external_reference",
+              "organization": "GitLab",
+              "sourceUrl": "https://handbook.gitlab.com/handbook/people-group/learning-and-development/level-up/",
+              "attribution": "GitLab contributors, LevelUp, https://handbook.gitlab.com/handbook/people-group/learning-and-development/level-up/; CC BY-SA 4.0.",
+              "license": {
+                "id": "CC-BY-SA-4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+                "verifiedAt": "2026-11-14",
+                "verificationUrl": "https://handbook.gitlab.com/handbook/about/handbook-usage/"
+              },
+              "modificationNotice": "Curated excerpt selection; HTML/navigation removed, whitespace normalized, inline links rendered as text; Apex metadata and section IDs added. Original wording retained. Not approved Apex policy; no endorsement implied.",
+              "importedAt": "2026-11-14",
+              "reviewedAt": null,
+              "retrievalReason": "Keyword overlap: 1",
+              "policyStatus": "External reference; not Apex policy"
+            },
+            {
+              "id": "GL-LEARNING-S5",
+              "doc": "GL-LEARNING",
+              "kind": "external_reference",
+              "title": "GitLab reference · LevelUp · Progress Tracking",
+              "text": "Once you finish the course, your transcript will reflect completion",
+              "sourceType": "external_reference",
+              "organization": "GitLab",
+              "sourceUrl": "https://handbook.gitlab.com/handbook/people-group/learning-and-development/level-up/",
+              "attribution": "GitLab contributors, LevelUp, https://handbook.gitlab.com/handbook/people-group/learning-and-development/level-up/; CC BY-SA 4.0.",
+              "license": {
+                "id": "CC-BY-SA-4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+                "verifiedAt": "2026-11-14",
+                "verificationUrl": "https://handbook.gitlab.com/handbook/about/handbook-usage/"
+              },
+              "modificationNotice": "Curated excerpt selection; HTML/navigation removed, whitespace normalized, inline links rendered as text; Apex metadata and section IDs added. Original wording retained. Not approved Apex policy; no endorsement implied.",
+              "importedAt": "2026-11-14",
+              "reviewedAt": null,
+              "retrievalReason": "Keyword overlap: 1",
+              "policyStatus": "External reference; not Apex policy"
+            },
+            {
+              "id": "GL-LEARNING-S9",
+              "doc": "GL-LEARNING",
+              "kind": "external_reference",
+              "title": "GitLab reference · LevelUp · Getting Started",
+              "text": "Q: I’m new to GitLab. Where should I start in LevelUp?",
+              "sourceType": "external_reference",
+              "organization": "GitLab",
+              "sourceUrl": "https://handbook.gitlab.com/handbook/people-group/learning-and-development/level-up/",
+              "attribution": "GitLab contributors, LevelUp, https://handbook.gitlab.com/handbook/people-group/learning-and-development/level-up/; CC BY-SA 4.0.",
+              "license": {
+                "id": "CC-BY-SA-4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+                "verifiedAt": "2026-11-14",
+                "verificationUrl": "https://handbook.gitlab.com/handbook/about/handbook-usage/"
+              },
+              "modificationNotice": "Curated excerpt selection; HTML/navigation removed, whitespace normalized, inline links rendered as text; Apex metadata and section IDs added. Original wording retained. Not approved Apex policy; no endorsement implied.",
+              "importedAt": "2026-11-14",
+              "reviewedAt": null,
+              "retrievalReason": "Keyword overlap: 1",
+              "policyStatus": "External reference; not Apex policy"
+            },
+            {
+              "id": "GL-LEARNING-S10",
+              "doc": "GL-LEARNING",
+              "kind": "external_reference",
+              "title": "GitLab reference · LevelUp · Getting Started",
+              "text": "A: Start with any assigned learning that appears on your dashboard. You can also browse the onboarding Pathways or ask your manager for recommendations.",
+              "sourceType": "external_reference",
+              "organization": "GitLab",
+              "sourceUrl": "https://handbook.gitlab.com/handbook/people-group/learning-and-development/level-up/",
+              "attribution": "GitLab contributors, LevelUp, https://handbook.gitlab.com/handbook/people-group/learning-and-development/level-up/; CC BY-SA 4.0.",
+              "license": {
+                "id": "CC-BY-SA-4.0",
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+                "verifiedAt": "2026-11-14",
+                "verificationUrl": "https://handbook.gitlab.com/handbook/about/handbook-usage/"
+              },
+              "modificationNotice": "Curated excerpt selection; HTML/navigation removed, whitespace normalized, inline links rendered as text; Apex metadata and section IDs added. Original wording retained. Not approved Apex policy; no endorsement implied.",
+              "importedAt": "2026-11-14",
+              "reviewedAt": null,
+              "retrievalReason": "Keyword overlap: 1",
+              "policyStatus": "External reference; not Apex policy"
+            },
+            {
+              "id": "GAP-KNOWLEDGE",
+              "kind": "gap",
+              "title": "Reference collection boundary",
+              "text": "GitLab excerpts describe GitLab practices only, not approved fictional Apex policy. Actual search-query logs and live user behavior are unavailable; seeded question events are not searches or evidence of training effectiveness. No Apex LevelUp/ProofPoint/Compass deployment, reimbursement amounts, buddy replacement procedure, benefits deadline, or additional training assignments is established by these imports. Apex checklist records and existing fictional policy passages remain authoritative for this demo. If an Apex answer is absent, say that guidance is unavailable and suggest confirmation from the appropriate Apex owner; do not direct Apex employees to GitLab internal systems or contacts."
+            }
+          ],
+          "inferenceAttempted": true,
+          "citationWarning": "The generated answer was withheld because its source references, excerpts or claim support could not be established after one repair attempt. Showing retrieved evidence instead; no supported model answer was established.",
+          "permissionMode": "demo-only",
+          "interactionId": "b04b1091-8e38-4f0c-850b-5bde8b188703",
+          "logging": {
+            "status": "saved",
+            "notice": "Saved privately for this signed-in account or browser session for up to 30 days. Demo role selection does not grant access to anyone else’s conversation."
+          }
+        }
+      },
+      "stored": {
+        "interaction": {
+          "id": "b04b1091-8e38-4f0c-850b-5bde8b188703",
+          "createdAt": "2026-11-14T23:31:49.248Z",
+          "role": "new_hire",
+          "context": {
+            "permissionMode": "demo-only",
+            "identityMode": "anonymous-browser",
+            "roleTrust": "Selected demo persona, not verified employment role",
+            "practice": "Strategy",
+            "stage": "First 30 Days",
+            "cohort": "October Consulting Intake"
+          },
+          "question": "Have I completed security awareness training?",
+          "category": "training",
+          "provenance": "synthetic_test",
+          "status": "preview",
+          "result": {
+            "response": null,
+            "displayedAnswer": null,
+            "drafts": [],
+            "sources": [
+              {
+                "id": "H1",
+                "kind": "hire",
+                "doc": null,
+                "sourceUrl": null,
+                "license": null
+              },
+              {
+                "id": "TS-1",
+                "kind": "policy",
+                "doc": "DOC-TS",
+                "sourceUrl": null,
+                "license": null
+              },
+              {
+                "id": "TS-2",
+                "kind": "policy",
+                "doc": "DOC-TS",
+                "sourceUrl": null,
+                "license": null
+              },
+              {
+                "id": "IT-1",
+                "kind": "policy",
+                "doc": "DOC-IT",
+                "sourceUrl": null,
+                "license": null
+              },
+              {
+                "id": "TRAINING-1",
+                "kind": "training_summary",
+                "doc": null,
+                "sourceUrl": null,
+                "license": null
+              },
+              {
+                "id": "TRAINING-2",
+                "kind": "training_summary",
+                "doc": null,
+                "sourceUrl": null,
+                "license": null
+              },
+              {
+                "id": "TRAINING-3",
+                "kind": "training_summary",
+                "doc": null,
+                "sourceUrl": null,
+                "license": null
+              },
+              {
+                "id": "TRAINING-4",
+                "kind": "training_summary",
+                "doc": null,
+                "sourceUrl": null,
+                "license": null
+              },
+              {
+                "id": "TRAINING-5",
+                "kind": "training_summary",
+                "doc": null,
+                "sourceUrl": null,
+                "license": null
+              },
+              {
+                "id": "TRAINING-6",
+                "kind": "training_summary",
+                "doc": null,
+                "sourceUrl": null,
+                "license": null
+              },
+              {
+                "id": "TRAINING-7",
+                "kind": "training_summary",
+                "doc": null,
+                "sourceUrl": null,
+                "license": null
+              },
+              {
+                "id": "TRAINING-8",
+                "kind": "training_summary",
+                "doc": null,
+                "sourceUrl": null,
+                "license": null
+              },
+              {
+                "id": "ON-1",
+                "kind": "policy",
+                "doc": "DOC-ON",
+                "sourceUrl": null,
+                "license": null
+              },
+              {
+                "id": "ON-2",
+                "kind": "policy",
+                "doc": "DOC-ON",
+                "sourceUrl": null,
+                "license": null
+              },
+              {
+                "id": "GL-SECURITY-S1",
+                "kind": "external_reference",
+                "doc": "GL-SECURITY",
+                "sourceUrl": "https://handbook.gitlab.com/handbook/security/security-assurance/governance/sec-awareness-training/",
+                "license": "CC-BY-SA-4.0"
+              },
+              {
+                "id": "GL-SECURITY-S2",
+                "kind": "external_reference",
+                "doc": "GL-SECURITY",
+                "sourceUrl": "https://handbook.gitlab.com/handbook/security/security-assurance/governance/sec-awareness-training/",
+                "license": "CC-BY-SA-4.0"
+              },
+              {
+                "id": "GL-SECURITY-S3",
+                "kind": "external_reference",
+                "doc": "GL-SECURITY",
+                "sourceUrl": "https://handbook.gitlab.com/handbook/security/security-assurance/governance/sec-awareness-training/",
+                "license": "CC-BY-SA-4.0"
+              },
+              {
+                "id": "GL-SECURITY-S4",
+                "kind": "external_reference",
+                "doc": "GL-SECURITY",
+                "sourceUrl": "https://handbook.gitlab.com/handbook/security/security-assurance/governance/sec-awareness-training/",
+                "license": "CC-BY-SA-4.0"
+              },
+              {
+                "id": "GL-SECURITY-S5",
+                "kind": "external_reference",
+                "doc": "GL-SECURITY",
+                "sourceUrl": "https://handbook.gitlab.com/handbook/security/security-assurance/governance/sec-awareness-training/",
+                "license": "CC-BY-SA-4.0"
+              },
+              {
+                "id": "GL-SECURITY-S6",
+                "kind": "external_reference",
+                "doc": "GL-SECURITY",
+                "sourceUrl": "https://handbook.gitlab.com/handbook/security/security-assurance/governance/sec-awareness-training/",
+                "license": "CC-BY-SA-4.0"
+              },
+              {
+                "id": "GL-LEARNING-S1",
+                "kind": "external_reference",
+                "doc": "GL-LEARNING",
+                "sourceUrl": "https://handbook.gitlab.com/handbook/people-group/learning-and-development/level-up/",
+                "license": "CC-BY-SA-4.0"
+              },
+              {
+                "id": "GL-LEARNING-S2",
+                "kind": "external_reference",
+                "doc": "GL-LEARNING",
+                "sourceUrl": "https://handbook.gitlab.com/handbook/people-group/learning-and-development/level-up/",
+                "license": "CC-BY-SA-4.0"
+              },
+              {
+                "id": "GL-LEARNING-S3",
+                "kind": "external_reference",
+                "doc": "GL-LEARNING",
+                "sourceUrl": "https://handbook.gitlab.com/handbook/people-group/learning-and-development/level-up/",
+                "license": "CC-BY-SA-4.0"
+              },
+              {
+                "id": "GL-LEARNING-S4",
+                "kind": "external_reference",
+                "doc": "GL-LEARNING",
+                "sourceUrl": "https://handbook.gitlab.com/handbook/people-group/learning-and-development/level-up/",
+                "license": "CC-BY-SA-4.0"
+              },
+              {
+                "id": "GL-LEARNING-S5",
+                "kind": "external_reference",
+                "doc": "GL-LEARNING",
+                "sourceUrl": "https://handbook.gitlab.com/handbook/people-group/learning-and-development/level-up/",
+                "license": "CC-BY-SA-4.0"
+              },
+              {
+                "id": "GL-LEARNING-S9",
+                "kind": "external_reference",
+                "doc": "GL-LEARNING",
+                "sourceUrl": "https://handbook.gitlab.com/handbook/people-group/learning-and-development/level-up/",
+                "license": "CC-BY-SA-4.0"
+              },
+              {
+                "id": "GL-LEARNING-S10",
+                "kind": "external_reference",
+                "doc": "GL-LEARNING",
+                "sourceUrl": "https://handbook.gitlab.com/handbook/people-group/learning-and-development/level-up/",
+                "license": "CC-BY-SA-4.0"
+              },
+              {
+                "id": "GAP-KNOWLEDGE",
+                "kind": "gap",
+                "doc": null,
+                "sourceUrl": null,
+                "license": null
+              }
+            ],
+            "citations": [],
+            "modelIdentifier": "Qwen/Qwen3-14B:deepinfra",
+            "modelVersion": null,
+            "modelVersionNote": "Provider does not expose an immutable model revision; returned model identifiers are recorded per call.",
+            "provider": "deepinfra",
+            "latencyMs": 7137,
+            "calls": [
+              {
+                "stage": "generation",
+                "status": "ok",
+                "elapsedMs": 4113,
+                "returnedModel": "Qwen/Qwen3-14B",
+                "inputTokens": 12060,
+                "outputTokens": 66,
+                "errorType": null,
+                "httpStatus": null
+              },
+              {
+                "stage": "generation",
+                "status": "ok",
+                "elapsedMs": 2926,
+                "returnedModel": "Qwen/Qwen3-14B",
+                "inputTokens": 12199,
+                "outputTokens": 66,
+                "errorType": null,
+                "httpStatus": null
+              }
+            ],
+            "inputTokens": 24259,
+            "outputTokens": 132,
+            "knownInputTokens": 24259,
+            "knownOutputTokens": 132,
+            "usageComplete": true,
+            "mode": "preview",
+            "error": null,
+            "fallback": true,
+            "repairUsed": false,
+            "citationStatus": null,
+            "sourceGap": true,
+            "gapNote": "Heuristic review signal; presence of the general reference-boundary document alone is not counted as a gap.",
+            "redactionApplied": false
+          },
+          "reviewStatus": "unreviewed",
+          "feedback": null,
+          "expiresAt": "2026-12-14T23:31:49.248Z"
+        }
+      }
+    },
+    {
+      "question": "When is the timesheet deadline?",
+      "response": {
+        "status": 200,
+        "data": {
+          "mode": "live",
+          "model": "Qwen/Qwen3-14B:deepinfra",
+          "answer": "Answer\nThe timesheet milestone for Maya Thompson is due on October 14, 2026, but it is currently blocked due to a missing client engagement code. [H1]\n\nAccording to the timesheet submission policy, timesheets should be submitted by Friday at 5 PM, but this is a general guideline. Individual milestones may have their own configured deadlines. [TS-2]\n\nSuggested next step · for you to review\nAsk Finance Operations for a status update on ticket FIN-2041 and confirm the approved engagement code with the engagement lead. [CASE-TS-001]",
+          "drafts": [],
+          "evidence": [
+            {
+              "id": "H1",
+              "kind": "hire",
+              "title": "Maya Thompson · milestone record",
+              "text": "{\"name\":\"Maya Thompson\",\"practice\":\"Strategy\",\"stage\":\"First 30 Days\",\"cohort\":\"October Consulting Intake\",\"milestones\":[{\"title\":\"IT access\",\"status\":\"Complete\",\"due\":\"2026-10-09\",\"doc\":\"DOC-IT\",\"note\":\"\"},{\"title\":\"Welcome orientation\",\"status\":\"Complete\",\"due\":\"2026-10-09\",\"doc\":\"DOC-ON\",\"note\":\"\"},{\"title\":\"Meet team lead\",\"status\":\"Complete\",\"due\":\"2026-10-09\",\"doc\":\"DOC-ON\",\"note\":\"\"},{\"title\":\"Security awareness\",\"status\":\"Complete\",\"due\":\"2026-10-09\",\"doc\":\"DOC-IT\",\"note\":\"\"},{\"title\":\"First timesheet\",\"status\":\"Blocked\",\"due\":\"2026-10-14\",\"doc\":\"DOC-TS\",\"note\":\"Missing client engagement code — cannot submit timesheet without the correct project code.\"},{\"title\":\"Expense-policy review\",\"status\":\"In progress\",\"due\":\"2026-10-16\",\"doc\":\"DOC-EX\",\"note\":\"\"},{\"title\":\"First deliverable review\",\"status\":\"Not started\",\"due\":\"2026-10-23\",\"doc\":\"DOC-ON\",\"note\":\"\"},{\"title\":\"30-day check-in\",\"status\":\"Not started\",\"due\":\"2026-11-04\",\"doc\":\"DOC-ON\",\"note\":\"\"}]}"
+            },
+            {
+              "id": "TS-1",
+              "doc": "DOC-TS",
+              "kind": "policy",
+              "title": "Timesheet Submission Guide · Recording work and project codes",
+              "text": "Record work in the demo time-entry system using the approved project code. Ask your team lead or Finance Operations if the code is missing. Never substitute another project code.",
+              "sourceType": "fictional_apex_policy",
+              "organization": "Apex Advisory Group (fictional)",
+              "policyStatus": "Existing fictional demo guidance; proposed passages retain their proposal label"
+            },
+            {
+              "id": "TS-2",
+              "doc": "DOC-TS",
+              "kind": "policy",
+              "title": "Timesheet Submission Guide · Deadline and checklist",
+              "text": "Check entries and submit by Friday at 5 PM; the team lead reviews them. A demo checklist completion records onboarding progress only and does not submit a real timesheet. An individual first-timesheet milestone can have its own explicitly configured demo deadline, distinct from the recurring Friday 5 PM policy deadline.",
+              "sourceType": "fictional_apex_policy",
+              "organization": "Apex Advisory Group (fictional)",
+              "policyStatus": "Existing fictional demo guidance; proposed passages retain their proposal label"
+            },
+            {
+              "id": "CASE-TS-001",
+              "kind": "case",
+              "title": "Maya Thompson · Missing client engagement code (Blocked)",
+              "text": "{\"simulated\":true,\"simulationAsOf\":\"2026-10-15T16:00:00Z\",\"hireId\":\"H1\",\"status\":\"Blocked\",\"openedAt\":\"2026-10-13T14:10:00Z\",\"responsibleTeam\":\"Finance Operations\",\"supportedFindings\":[\"The timesheet milestone is blocked by the unavailable approved engagement code.\",\"Finance Operations needs to confirm or provision the assignment before submission.\"],\"unknowns\":[\"Actual engagement code\",\"Whether any real timesheet was submitted after the snapshot\"],\"suggestedHumanNextStep\":\"Ask Finance Operations for a status update on FIN-2041; confirm the approved code with the engagement lead.\",\"supportingEvidenceIds\":[\"EV-TS-001\",\"EV-TS-002\",\"EV-TS-003\"],\"proposedWorkflow\":{\"title\":\"Client engagement setup and first time entry\",\"businessContext\":\"A new consultant has started assigned client work but cannot select the approved engagement; a submission dependency, not a motivation or training problem.\",\"decisionOwner\":\"Finance Operations provisions the engagement after the engagement lead confirms the assignment.\",\"danielAction\":\"Daniel checks who is affected, records the dependency and owner, and requests a status update; he cannot create or substitute a project code.\",\"closureEvidence\":\"Engagement lead confirms the assignment; Finance confirms code visibility; the hire reports a successful entry or provides a redacted submission confirmation. Checklist completion alone is insufficient.\",\"timingAndEscalation\":\"Prioritize before the configured timesheet due date; if it is already overdue, request a named owner and next update time. No response-time SLA is established.\",\"programImprovement\":\"If several hires share the setup gap, review the pre-start assignment checklist with Finance rather than send each hire the same generic policy.\",\"status\":\"Proposed operational playbook for classroom testing; not an approved Apex procedure, real handoff, or implemented integration.\"},\"metricScope\":\"Supplemental synthetic case file; not a new question-count event\"}"
+            },
+            {
+              "id": "EV-TS-001",
+              "kind": "case_evidence",
+              "title": "Maya Thompson · employee question · 2026-10-13",
+              "text": "{\"simulated\":true,\"caseId\":\"CASE-TS-001\",\"hireId\":\"H1\",\"eventAt\":\"2026-10-13T14:10:00Z\",\"sourceType\":\"employee_question\",\"source\":\"Synthetic help-desk intake\",\"reportedContent\":\"I can sign in to the time-entry system, but the Northstar rollout engagement is not in my approved project-code list. Which code should I use?\",\"evidentiaryLimit\":\"Fictional scenario record. Questions are reports; milestones are progress logs, not proof of submitted timesheets or employee performance.\"}"
+            },
+            {
+              "id": "EV-TS-002",
+              "kind": "case_evidence",
+              "title": "Maya Thompson · service ticket · 2026-10-14",
+              "text": "{\"simulated\":true,\"caseId\":\"CASE-TS-001\",\"hireId\":\"H1\",\"eventAt\":\"2026-10-14T09:25:00Z\",\"sourceType\":\"service_ticket\",\"source\":\"Synthetic Finance Operations ticket\",\"reportedContent\":\"Ticket FIN-2041 triaged: employee time-entry access confirmed; missing engagement assignment remains unresolved. Finance Operations requested engagement owner confirmation. Do not use a substitute code.\",\"evidentiaryLimit\":\"Fictional scenario record. Questions are reports; milestones are progress logs, not proof of submitted timesheets or employee performance.\"}"
+            },
+            {
+              "id": "EV-TS-003",
+              "kind": "case_evidence",
+              "title": "Maya Thompson · milestone · 2026-10-14",
+              "text": "{\"simulated\":true,\"caseId\":\"CASE-TS-001\",\"hireId\":\"H1\",\"eventAt\":\"2026-10-14T15:00:00Z\",\"sourceType\":\"milestone\",\"source\":\"Synthetic onboarding checklist\",\"reportedContent\":\"First timesheet onboarding milestone marked Blocked. This checklist does not establish whether any real timesheet has been filed.\",\"evidentiaryLimit\":\"Fictional scenario record. Questions are reports; milestones are progress logs, not proof of submitted timesheets or employee performance.\"}"
+            },
+            {
+              "id": "GAP-KNOWLEDGE",
+              "kind": "gap",
+              "title": "Reference collection boundary",
+              "text": "GitLab excerpts describe GitLab practices only, not approved fictional Apex policy. Actual search-query logs and live user behavior are unavailable; seeded question events are not searches or evidence of training effectiveness. No Apex LevelUp/ProofPoint/Compass deployment, reimbursement amounts, buddy replacement procedure, benefits deadline, or additional training assignments is established by these imports. Apex checklist records and existing fictional policy passages remain authoritative for this demo. If an Apex answer is absent, say that guidance is unavailable and suggest confirmation from the appropriate Apex owner; do not direct Apex employees to GitLab internal systems or contacts."
+            }
+          ],
+          "citedExcerpts": [
+            {
+              "id": "H1",
+              "title": "Maya Thompson · milestone record",
+              "quote": "{\"title\":\"First timesheet\",\"status\":\"Blocked\",\"due\":\"2026-10-14\",\"doc\":\"DOC-TS\",\"note\":\"Missing client engagement code — cannot submit timesheet without the correct project code.\"}"
+            },
+            {
+              "id": "TS-2",
+              "title": "Timesheet Submission Guide · Deadline and checklist",
+              "quote": "Check entries and submit by Friday at 5 PM; the team lead reviews them. A demo checklist completion records onboarding progress only and does not submit a real timesheet. An individual first-timesheet milestone can have its own explicitly configured demo deadline, distinct from the recurring Friday 5 PM policy deadline."
+            },
+            {
+              "id": "CASE-TS-001",
+              "title": "Maya Thompson · Missing client engagement code (Blocked)",
+              "quote": "Ask Finance Operations for a status update on FIN-2041; confirm the approved code with the engagement lead."
+            }
+          ],
+          "citationWarning": null,
+          "citationStatus": "Source references matched and an additional model check found the cited excerpts supportive. Review the interpretation; model checks do not guarantee accuracy.",
+          "citationRepairUsed": false,
+          "permissionMode": "demo-only",
+          "interactionId": "7656adba-2355-4b70-a765-eb94db333e42",
+          "logging": {
+            "status": "saved",
+            "notice": "Saved privately for this signed-in account or browser session for up to 30 days. Demo role selection does not grant access to anyone else’s conversation."
+          }
+        }
+      },
+      "stored": {
+        "interaction": {
+          "id": "7656adba-2355-4b70-a765-eb94db333e42",
+          "createdAt": "2026-11-14T23:31:57.979Z",
+          "role": "new_hire",
+          "context": {
+            "permissionMode": "demo-only",
+            "identityMode": "anonymous-browser",
+            "roleTrust": "Selected demo persona, not verified employment role",
+            "practice": "Strategy",
+            "stage": "First 30 Days",
+            "cohort": "October Consulting Intake"
+          },
+          "question": "When is the timesheet deadline?",
+          "category": "timesheets",
+          "provenance": "synthetic_test",
+          "status": "live",
+          "result": {
+            "response": "Answer\nThe timesheet milestone for Maya Thompson is due on October 14, 2026, but it is currently blocked due to a missing client engagement code. [H1]\n\nAccording to the timesheet submission policy, timesheets should be submitted by Friday at 5 PM, but this is a general guideline. Individual milestones may have their own configured deadlines. [TS-2]\n\nSuggested next step · for you to review\nAsk Finance Operations for a status update on ticket FIN-2041 and confirm the approved engagement code with the engagement lead. [CASE-TS-001]",
+            "displayedAnswer": "Answer\nThe timesheet milestone for Maya Thompson is due on October 14, 2026, but it is currently blocked due to a missing client engagement code. [H1]\n\nAccording to the timesheet submission policy, timesheets should be submitted by Friday at 5 PM, but this is a general guideline. Individual milestones may have their own configured deadlines. [TS-2]\n\nSuggested next step · for you to review\nAsk Finance Operations for a status update on ticket FIN-2041 and confirm the approved engagement code with the engagement lead. [CASE-TS-001]",
+            "drafts": [],
+            "sources": [
+              {
+                "id": "H1",
+                "kind": "hire",
+                "doc": null,
+                "sourceUrl": null,
+                "license": null
+              },
+              {
+                "id": "TS-1",
+                "kind": "policy",
+                "doc": "DOC-TS",
+                "sourceUrl": null,
+                "license": null
+              },
+              {
+                "id": "TS-2",
+                "kind": "policy",
+                "doc": "DOC-TS",
+                "sourceUrl": null,
+                "license": null
+              },
+              {
+                "id": "CASE-TS-001",
+                "kind": "case",
+                "doc": null,
+                "sourceUrl": null,
+                "license": null
+              },
+              {
+                "id": "EV-TS-001",
+                "kind": "case_evidence",
+                "doc": null,
+                "sourceUrl": null,
+                "license": null
+              },
+              {
+                "id": "EV-TS-002",
+                "kind": "case_evidence",
+                "doc": null,
+                "sourceUrl": null,
+                "license": null
+              },
+              {
+                "id": "EV-TS-003",
+                "kind": "case_evidence",
+                "doc": null,
+                "sourceUrl": null,
+                "license": null
+              },
+              {
+                "id": "GAP-KNOWLEDGE",
+                "kind": "gap",
+                "doc": null,
+                "sourceUrl": null,
+                "license": null
+              }
+            ],
+            "citations": [
+              {
+                "id": "H1",
+                "quote": "{\"title\":\"First timesheet\",\"status\":\"Blocked\",\"due\":\"2026-10-14\",\"doc\":\"DOC-TS\",\"note\":\"Missing client engagement code — cannot submit timesheet without the correct project code.\"}",
+                "sourceUrl": null,
+                "license": null
+              },
+              {
+                "id": "TS-2",
+                "quote": "Check entries and submit by Friday at 5 PM; the team lead reviews them. A demo checklist completion records onboarding progress only and does not submit a real timesheet. An individual first-timesheet milestone can have its own explicitly configured demo deadline, distinct from the recurring Friday 5 PM policy deadline.",
+                "sourceUrl": null,
+                "license": null
+              },
+              {
+                "id": "CASE-TS-001",
+                "quote": "Ask Finance Operations for a status update on FIN-2041; confirm the approved code with the engagement lead.",
+                "sourceUrl": null,
+                "license": null
+              }
+            ],
+            "modelIdentifier": "Qwen/Qwen3-14B:deepinfra",
+            "modelVersion": null,
+            "modelVersionNote": "Provider does not expose an immutable model revision; returned model identifiers are recorded per call.",
+            "provider": "deepinfra",
+            "latencyMs": 6950,
+            "calls": [
+              {
+                "stage": "generation",
+                "status": "ok",
+                "elapsedMs": 4661,
+                "returnedModel": "Qwen/Qwen3-14B",
+                "inputTokens": 5511,
+                "outputTokens": 161,
+                "errorType": null,
+                "httpStatus": null
+              },
+              {
+                "stage": "validation",
+                "status": "ok",
+                "elapsedMs": 2190,
+                "returnedModel": "Qwen/Qwen3-14B",
+                "inputTokens": 684,
+                "outputTokens": 75,
+                "errorType": null,
+                "httpStatus": null
+              }
+            ],
+            "inputTokens": 6195,
+            "outputTokens": 236,
+            "knownInputTokens": 6195,
+            "knownOutputTokens": 236,
+            "usageComplete": true,
+            "mode": "live",
+            "error": null,
+            "fallback": false,
+            "repairUsed": false,
+            "citationStatus": "Source references matched and an additional model check found the cited excerpts supportive. Review the interpretation; model checks do not guarantee accuracy.",
+            "sourceGap": false,
+            "gapNote": "Heuristic review signal; presence of the general reference-boundary document alone is not counted as a gap.",
+            "redactionApplied": false
+          },
+          "reviewStatus": "unreviewed",
+          "feedback": null,
+          "expiresAt": "2026-12-14T23:31:57.979Z"
+        }
+      }
+    }
+  ]
+}

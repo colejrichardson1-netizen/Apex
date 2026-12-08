@@ -1,0 +1,14 @@
+{
+  "selectedModel": "Qwen/Qwen3-14B:deepinfra",
+  "productionModelChanged": false,
+  "decision": "Retain baseline; candidate cheaper and more available but quality not clearly superior; material factual errors persist.",
+  "baselineSourceCommit": "782f744f4e558fa0e79198eafd46ce0293a789ef",
+  "evaluationSourceCommit": "d7daf2a859a9ef3a67138ef5c2bdfd3a04b7c119",
+  "controlledRequests": 90,
+  "compatibilityRequests": 3,
+  "regressionTestsPassed": 40,
+  "apiRegressionChecksPassed": 6,
+  "temporaryEvaluationKeyRemoved": true,
+  "evaluationRequiresExplicitOptIn": true,
+  "finalEvaluationEnabled": false
+}

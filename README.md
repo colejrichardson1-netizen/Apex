@@ -1,56 +1,27 @@
-# Apex Onboard — Daniel’s Workspace
+# Apex Onboard
 
-Reconstruction of the public Base44 prototype, scoped to Daniel Rodriguez, Manager of Talent Development. Source app inspected October 21, 2026. This is an independent implementation, not an export of Base44 code or data.
+Apex Onboard is a three-role classroom prototype for a fictional consulting firm. Open the [published application](https://apex-daniel-workspace.colejrichardson1.chatgpt.site/) and use the role switcher to move between Daniel’s program dashboard, an employee checklist and a manager’s team. The sample contains 12 hires and 96 assigned milestones. Completing a milestone changes the checklist count, not a measure of competence.
 
-## How this repository is used
+## Setup
 
-**GitHub is an owner-maintained reference snapshot**, not the place where every teammate must build a vertical slice. After an Apex coding session, request **"Sync Apex to GitHub now"** in the session that has the updated source. Verify that the final code is committed to `main` and checks pass. Ending a chat or updating the live Site does **not** automatically update this repository.
+Use Node 22.13 or later, the pinned pnpm version in package.json and an environment with GNU timeout. Run `npm run install:ci`, then `npm run dev`. For deployment use the Sites build workflow with the D1 binding named DB and apply the migrations in drizzle/ in order. Configure the Worker variables shown in .env.example. A plain .env file alone does not provision a database or supply platform identity headers.
 
-See [session-end instructions](AGENTS.md) and [reference/sync guide](docs/TEAM_COLLABORATION_SETUP.md). The private personal repository cannot grant read-only collaborator access; use a team organization with Read permissions or a restricted shared copy for read-only access.
+Set HF_MODEL to Qwen/Qwen3-14B:deepinfra. Supply HF_TOKEN as a Worker secret, or configure a stable base64-encoded 32-byte HF_SECRET_KEY and SITE_OWNER_EMAIL and use the signed-in owner's integration form. The form tests and encrypts its token in D1. The same stable key is used by interaction logging. Keep credentials outside source control. Leave the controlled model-evaluation endpoint disabled during normal use.
 
-## Included
+## Ask Apex and logs
 
-Overview with calculated cohort progress, filters, individual milestone records, local status/context edits, issue evidence, follow-up actions, CSV export, knowledge sources, and Ask Apex with retrieved evidence. Browser-local records persist across reloads. There is no shared database and no employee-facing workspace. Nothing sends messages or updates HR systems.
+The three Ask Apex endpoints retrieve role-scoped evidence and send it to Hugging Face. Successful model answers pass source and excerpt checks plus a second model review. An explicit temporary upstream rejection can be retried once per question when the provider allows a short retry. Each attempt is included in telemetry. A withheld answer or provider failure is displayed as a status. Demo roles restrict evidence in synthetic scenarios. They are selectable personas. Checklist updates and simulated manager actions persist within the same browser.
 
-The 12 hire names, aggregate 52/96 completion, and two central issues follow the observed public UI. Question events, access activity, dates, supporting profile fields, and most policies are reconstructed fictional fixtures. The timesheet policy was transcribed from the public source modal. Other policy text is explicitly labeled reconstructed. Seed “answered” events describe fictional history, not successful live inference runs in this version.
+Open Ask Apex and expand the saved interaction history to see the current account’s or browser’s questions. D1 stores responses, citation references, token usage when returned, latency and feedback for up to 30 days. New hires can share an individual question and its displayed answer with their assigned manager and withdraw it later. Open Ask Apex in the manager view to see shared team questions. Daniel’s Overview shows topic counts and possible gaps for the demo session. Site owners can also load program-wide aggregates. Talent Development review and manager sharing are separate choices. Seeded questions and synthetic QA traffic are distinct from observed activity. Follow-ups for knowledge owners should lead to reviewed source changes and repeat tests.
 
-## Run and model configuration
+## Checks
 
-Use the project package manager to install dependencies and run the `dev` script. Sites hosting uses the retained Vinext/Cloudflare build. Set `HF_TOKEN` (secret, inference permissions) and `HF_MODEL` (exact supported model/provider ID) in the server runtime, then redeploy. Do not put a token in browser code, source control, `.openai/hosting.json`, or a user-facing form. `HF_MODEL` intentionally has no default: select an available open-weight instruction model and verify its provider, license, and account access.
+Run `node --test tests/*.test.mjs app/manager/*.test.mjs`, `npx tsc --noEmit` and `npm run build`. For a rehearsal that should be excluded from aggregate usage, open each role with the interactionTest=1 query parameter. See docs/THREE_ROLE_INTEGRATION.md for historical integration results.
 
-`GET /api/status` reports configuration presence only. `POST /api/ask` with `mode: "preview"` retrieves deterministic evidence; no model runs. `mode: "live"` calls `https://router.huggingface.co/v1/chat/completions` and never substitutes a simulated answer on failure. Missing configuration, invalid requests, provider errors, and timeout states are explicit. Tokens stay server-side. Browser-edited records are demo data, not trusted HR records. The published Site starts owner-private; authentication is provided by the hosting platform.
+Before a live demo, run one question through each view with the following short check. It performs actual inference and validates citations and expected answers against the synthetic fixture. Omit the three case IDs to run the full suggestion and paraphrase suite.
 
-## How the AI workflow works
+```sh
+node scripts/validate-demo-questions.mjs https://apex-daniel-workspace.colejrichardson1.chatgpt.site p-h manager-1 p-d
+```
 
-1. Filter the fictional records by cohort, practice, and stage. Activity windows affect questions and access, not milestone due dates.
-2. Identify an explicitly named hire when present; reject an out-of-scope hire instead of silently widening scope.
-3. Compute progress counts in code. Retrieve relevant issue records and policy passages with simple explainable keyword rules.
-4. Send the question, exact evidence IDs, calculated totals, and grounding instructions to the model.
-5. Display the generated answer and retrieved evidence separately. Unknown or absent source citations trigger a warning; source-ID checks do not prove every claim is correct.
-6. Daniel can record a follow-up separately. No model action automatically changes records or sends messages.
-
-This is small-set explainable retrieval, not an embedding/vector search system. Retrieval coverage and model faithfulness must be evaluated with varied paraphrases before expanding the demo. No model has been chosen, connected, or validated in the initial unconfigured build.
-
-## Presentation journey
-
-Problem: Daniel must inspect fragmented onboarding guidance and records to identify and explain cohort blockers.
-AI contribution: synthesize the recorded blocker and relevant policy into a short, source-linked explanation and a suggested human next step.
-Demo: Overview → Need support → Maya Thompson → Ask Apex → inspect H1, I1, TS-1 and TS-2 → create a follow-up owned by Finance Operations. Follow-up creation does not complete the timesheet. Clear the recorded blocker before resolving the issue.
-
-Before demonstrating live model results, configure the server and run at least two actual requests. Do not present the evidence preview as an LLM result.
-
-## Proposed brief update (not a recorded team approval)
-
-Decision: Preserve Daniel-only scope and replace scripted analysis with evidence-grounded Hugging Face generation.
-Evidence: Published scripted assistant returned general timesheet policy to the question about Maya’s specific blocker; her profile contains an explicit missing-client-code note.
-Scope: No employee workspace. Local demo actions retained. No external HR writes or message delivery.
-Open question: Which open-weight model/provider and account budget will the team use?
-Next step: Configure server credentials, test supported and missing-information questions, then record observed model results for class.
-
-## Owner connection form
-
-Integration setup now offers an owner-only password input for the Hugging Face token. The server validates it with one small Qwen inference request, then encrypts it with AES-256-GCM and stores the encrypted envelope in D1 (`integration_secrets`). The encryption key and authorized owner email are native hosted secrets `HF_SECRET_KEY` and `SITE_OWNER_EMAIL`. Token values are not logged, returned, or stored in browser storage. The original `HF_TOKEN` runtime secret remains supported and takes precedence if an operator configures it. Teammates can use the shared server connection after access is granted, but only the owner can replace it. Authorization uses the hosting platform's authenticated email and user ID headers; private Site access remains required. Preserve HF_SECRET_KEY across deployments to retain access to the encrypted token.
-
-The previously named `HF_TOKEN` setup instructions describe the original operator configuration path; the owner connection form is the default user workflow now. A successful connection test validates transport, account/provider access, and one model response; it does not validate onboarding answer quality. Test sourced questions separately.
-
-The hire-profile Ask Apex button opens an empty conversation with a visible, removable hire-context banner. It does not submit a preset question. The input receives focus, and live mode is selected when an existing model connection is configured. Only an explicit Send/Enter action submits a question. Retrieval uses the selected hire when the question has no explicit hire name; an explicit name overrides that context, while global scope boundaries still apply.
+For a presentation on one laptop, use the role switcher in the same browser so Sarah can open the item Maya chose to share. For separate signed-in accounts, provision the server-side roster documented under APEX_TEAM_IDENTITIES in .env.example.

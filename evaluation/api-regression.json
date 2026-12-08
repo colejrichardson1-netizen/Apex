@@ -1,0 +1,12 @@
+{
+  "at": "2026-11-14T21:28:21.844Z",
+  "checks": [
+    "Production model and saved connection preserved",
+    "Evaluation denies requests without secret",
+    "Ask rejects missing Origin",
+    "Scope recovery reveals no out-of-scope records",
+    "Original seed and preview totals preserved",
+    "Explicitly labelled two-draft fallback preserved"
+  ],
+  "passed": 6
+}
